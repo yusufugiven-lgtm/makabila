@@ -1,324 +1,1137 @@
+
 <!DOCTYPE html>
 <html lang="sw">
 <head>
-    <title>Historical Sites</title>
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            background-color: #f4f6f9;
-            color: #333;
-            padding: 20px;
-        }
+<title>Historia ya Makabila Mengine | Tanzania</title>
+<meta name="description" content="Jifunze historia, mila, lugha, maisha na utamaduni wa makabila mbalimbali ya Tanzania.">
 
-        /* MAIN WRAPPER */
-        .wrapper{
-            max-width: 1200px;
-            margin: 0 auto;
-        }
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
-        header {
-            text-align: center;
-            padding: 40px 20px;
-            background: green;
-            color: #fff;
-            border-radius: 8px;
-            margin-bottom: 20px;
-        }
-
-        header h1 {
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-
-        nav{
-            background:#222;
-            text-align:center;
-            margin-bottom:20px;
-        }
-
-        nav a{
-            color:white;
-            text-decoration:none;
-            padding:15px 20px;
-            display:inline-block;
-            font-weight:bold;
-        }
-
-        nav a:hover{
-            background:#006400;
-        }
-
-        /* LAYOUT */
-        .layout{
-            display:flex;
-            gap:20px;
-        }
-
-        .sidebar{
-            width:260px;
-            background:green;
-            border-radius:10px;
-            padding:20px;
-            position: sticky;
-            top: 20px;
-            height: fit-content;
-        }
-
-        .sidebar h2{
-            color:white;
-            text-align:center;
-            margin-bottom:15px;
-        }
-
-        .sidebar ul{
-            list-style:none;
-        }
-
-        .sidebar ul li a{
-            display:block;
-            padding:10px;
-            color:white;
-            text-decoration:none;
-            border-radius:5px;
-        }
-
-        .sidebar ul li a:hover{
-            background:#004d00;
-        }
-
-        /* CONTENT */
-        .content{
-            flex:1;
-        }
-
-        .category-title {
-            font-size: 1.8rem;
-            color: #1e3c72;
-            margin: 30px 0 15px;
-            border-bottom: 3px solid #2a5298;
-            padding-bottom: 8px;
-        }
-
-        .grid {
-            display: table;
-            width: 100%;
-            table-layout: fixed;
-            border-spacing: 20px;
-        }
-
-        .row {
-            display: table-row;
-        }
-
-        .card {
-            display: table-cell;
-            background: #fff;
-            border-radius: 8px;
-            overflow: hidden;
-        }
-
-        .card-img-container img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-        }
-
-        .card-content {
-            padding: 15px;
-        }
-
-        .location {
-            background: #e1e7f5;
-            padding: 3px 8px;
-            border-radius: 4px;
-            font-size: 0.8rem;
-        }
-
-        footer{
-    background:#006400;
-    color:white;
-    text-align:center;
-    padding:20px;
-    margin-top:30px;
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
 }
 
+:root{
+    --green:#075b35;
+    --dark:#10251a;
+    --gold:#e8b923;
+    --light:#f5f8f4;
+    --white:#fff;
+}
 
-        /* RESPONSIVE */
-        @media(max-width:768px){
-            .layout{
-                flex-direction:column;
-            }
-            .sidebar{
-                width:100%;
-                position:static;
-            }
-        }
-    </style>
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--light);
+    color:#26352b;
+    line-height:1.8;
+}
+
+/* HEADER */
+header{
+    min-height:330px;
+    background:
+    linear-gradient(rgba(0,35,20,.78),rgba(0,35,20,.82)),
+    url("https://commons.wikimedia.org/wiki/Special:FilePath/A%20Datoga%20tribe%20household%20in%20Manyara%20region%2C%20Tanzania.png")
+    center/cover;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header .small-title{
+    color:var(--gold);
+    letter-spacing:4px;
+    font-size:13px;
+    font-weight:700;
+}
+
+header h1{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(30px,6vw,58px);
+    line-height:1.2;
+    margin:15px 0;
+}
+
+header p{
+    max-width:750px;
+    font-size:15px;
+    color:#e8eee9;
+}
+
+/* NAVIGATION */
+nav{
+    background:var(--dark);
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 15px #0002;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+nav a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px 17px;
+    font-size:12px;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover,
+nav a.active{
+    background:var(--green);
+    color:var(--gold);
+}
+
+/* INTRO */
+.intro{
+    max-width:1100px;
+    margin:40px auto;
+    padding:0 20px;
+    text-align:center;
+}
+
+.intro h2{
+    color:var(--green);
+    font-family:'Playfair Display',serif;
+    font-size:30px;
+    margin-bottom:12px;
+}
+
+.intro p{
+    color:#647166;
+    font-size:14px;
+}
+
+/* CONTENT */
+.container{
+    width:94%;
+    max-width:1250px;
+    margin:auto;
+}
+
+/* TRIBE NAVIGATION CARDS */
+.tribe-menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+    margin:30px 0 50px;
+}
+
+.tribe-menu a{
+    background:white;
+    border-radius:12px;
+    padding:18px 12px;
+    text-align:center;
+    text-decoration:none;
+    color:var(--green);
+    font-weight:700;
+    box-shadow:0 4px 15px #0000000d;
+    border-bottom:3px solid var(--gold);
+    transition:.3s;
+}
+
+.tribe-menu a:hover{
+    transform:translateY(-5px);
+    background:var(--green);
+    color:white;
+}
+
+/* TRIBE SECTIONS */
+.tribe-section{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    margin:35px 0;
+    box-shadow:0 7px 25px #0000000c;
+    scroll-margin-top:85px;
+}
+
+.tribe-heading{
+    background:linear-gradient(120deg,#064e2b,#087d43);
+    color:white;
+    padding:28px;
+    position:relative;
+}
+
+.tribe-heading span{
+    color:var(--gold);
+    font-size:12px;
+    letter-spacing:2px;
+    font-weight:700;
+}
+
+.tribe-heading h2{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(25px,4vw,36px);
+    margin-top:5px;
+}
+
+.tribe-content{
+    padding:25px;
+}
+
+.tribe-content h3{
+    color:var(--green);
+    font-size:18px;
+    margin:22px 0 8px;
+}
+
+.tribe-content p{
+    font-size:14px;
+    margin-bottom:12px;
+    color:#4e5c52;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:12px;
+    margin:20px 0;
+}
+
+.info-box{
+    background:#f0f7f1;
+    border-left:4px solid var(--gold);
+    padding:15px;
+    border-radius:7px;
+}
+
+.info-box strong{
+    display:block;
+    color:var(--green);
+    font-size:13px;
+}
+
+.info-box span{
+    font-size:12px;
+    color:#58665b;
+}
+
+/* IMAGE GALLERY */
+.photo-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+    margin:22px 0;
+}
+
+.photo-card{
+    background:#f4f7f4;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.photo-card img{
+    display:block;
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    cursor:pointer;
+    transition:.4s;
+}
+
+.photo-card img:hover{
+    transform:scale(1.04);
+}
+
+.photo-card p{
+    padding:10px;
+    font-size:12px;
+    margin:0;
+    text-align:center;
+}
+
+/* CULTURE NOTE */
+.culture-note{
+    background:#fff9e9;
+    border-left:4px solid var(--gold);
+    padding:18px;
+    margin:20px 0;
+    border-radius:8px;
+    font-size:13px;
+}
+
+/* TIMELINE */
+.timeline{
+    border-left:3px solid var(--gold);
+    margin:20px 0 20px 10px;
+    padding-left:20px;
+}
+
+.timeline p{
+    margin-bottom:14px;
+}
+
+/* SOURCES */
+.sources{
+    background:#eaf2eb;
+    padding:25px;
+    border-radius:15px;
+    margin:40px 0;
+}
+
+.sources h2{
+    color:var(--green);
+    margin-bottom:12px;
+}
+
+.sources a{
+    color:#075b35;
+    font-size:13px;
+    display:block;
+    margin:8px 0;
+    overflow-wrap:anywhere;
+}
+
+/* FOOTER */
+footer{
+    background:#10251a;
+    color:white;
+    text-align:center;
+    padding:35px 15px;
+    margin-top:50px;
+}
+
+footer h2{
+    color:var(--gold);
+    font-family:'Playfair Display',serif;
+}
+
+footer p{
+    color:#cbd5cc;
+    font-size:12px;
+    margin:7px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+    margin:0 8px;
+    font-size:12px;
+}
+
+/* BACK TO TOP */
+.back-top{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:var(--green);
+    color:white;
+    text-decoration:none;
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:22px;
+    z-index:900;
+}
+
+/* IMAGE VIEWER */
+.viewer{
+    position:fixed;
+    inset:0;
+    background:#000e;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    z-index:3000;
+    padding:20px;
+}
+
+.viewer.show{
+    display:flex;
+}
+
+.viewer img{
+    max-width:95%;
+    max-height:85vh;
+    object-fit:contain;
+    border-radius:10px;
+}
+
+.viewer button{
+    position:absolute;
+    top:15px;
+    right:25px;
+    background:none;
+    border:0;
+    color:white;
+    font-size:40px;
+    cursor:pointer;
+}
+
+/* MOBILE */
+@media(max-width:700px){
+    nav{
+        position:relative;
+    }
+
+    nav a{
+        padding:12px 9px;
+        font-size:10px;
+    }
+
+    .tribe-content{
+        padding:17px;
+    }
+
+    .photo-grid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:10px;
+    }
+
+    .photo-card img{
+        height:160px;
+    }
+
+    .tribe-heading{
+        padding:22px;
+    }
+}
+
+@media(max-width:400px){
+    .photo-grid{
+        grid-template-columns:1fr;
+    }
+
+    .photo-card img{
+        height:230px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-<div class="wrapper">
+<!-- HEADER -->
+<header>
+    <div class="small-title">UTAMADUNI WETU • URITHI WETU</div>
+    <h1>HISTORIA YA MAKABILA MENGINE YA TANZANIA</h1>
+    <p>
+        Safari ya kujifunza historia, maisha, lugha, mila,
+        desturi na urithi wa jamii mbalimbali za Tanzania.
+    </p>
+</header>
 
-    <header>
-        <h1>Maeneo ya Kihistoria Tanzania</h1>
-        <p>Urithi wa Taifa</p>
-    </header>
+<!-- NAVIGATION -->
+<nav>
+<ul>
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="about.html">ABOUT</a></li>
+    <li><a href="historia.html" class="active">HISTORIA</a></li>
+    <li><a href="gallery.html">GALLERY</a></li>
+    <li><a href="contact.html">CONTACT</a></li>
+</ul>
+</nav>
 
-    <nav>
-<a href="index.html">HOME</a>
-        <a href="about.html">ABOUT</a>
-        <a href="tribes.html">TRIBES</a>
-        <a href="contact.html">CONTACT</a>
-        <a href="gallery.html">GALLERY</a>
-    </nav>
+<!-- INTRODUCTION -->
+<section class="intro">
+    <h2>Hazina ya Historia ya Tanzania</h2>
+    <p>
+        Tanzania ina jamii nyingi zenye historia na urithi
+        tofauti. Ukurasa huu unaangazia baadhi ya jamii ambazo
+        hazijaelezwa kwenye kurasa zetu nyingine. Taarifa hizi
+        ni utangulizi wa kujifunza na kuheshimu tofauti za
+        kitamaduni.
+    </p>
+</section>
 
-    <div class="layout">
+<main class="container">
 
-        <!-- SIDEBAR -->
-        <aside class="sidebar">
-            <h2>MAKABILA</h2>
-            <ul>
-                <li><a href="wachaga.html">Wachaga</a></li>
-                <li><a href="wahaya.html">Wahaya</a></li>
-                <li><a href="wasukuma.html">Wasukuma</a></li>
-                <li><a href="wahehe.html">Wahehe</a></li>
-                <li><a href="wangoni.html">Wangoni</a></li>
-                <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
-                <li><a href="wahehe.html">wahehe</a></li>
-                <li><a href="wamakonde.html">Wamakonde</a></li>
-                <li><a href="wandali.html">Wandali</a></li>
-                <li><a href="wasafwa.html">Wasafwa</a></li>
-                <li><a href="wakinga.html">Wakinga</a></li>
-                <li><a href="wazaramo.html">Wazaramo</a></li>
-            </ul>
-        </aside>
-        <div class="content">
-    <div class="category-title"> Chimbuko la Binadamu & Akiolojia</div>
-    <div class="grid">
-        <div class="row">
-            <div class="card">
-                <div class="card-img-container">
-                    <img src="old23.jpg">
-                </div>
-                <div class="card-content">
-                    <span class="location">Arusha</span>
-                    <h3>Bonde la Olduvai</h3>
-                    <p>Moja kati ya maeneo muhimu zaidi ya kiakiolojia duniani. Hapa ndipo Dkt. Louis na Mary Leakey walipogundua fuvu la binadamu wa kale (Zinjanthropus) aliyeyoishi mamilioni ya miaka iliyopita.</p>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-img-container">
-                    <img src="isimi2.jpg">
-                </div>
-                <div class="card-content">
-                    <span class="location">Iringa</span>
-                    <h3>Isimila Stone Age Site</h3>
-                    <p>Eneo maarufu lenye zana nyingi za mawe kutoka zama za kale. Linalovutia zaidi ni uwepo wa nguo na nguzo kubwa za asili za udongo zilizosimama zilizotengenezwa kwa mmomonyoko wa udongo.</p>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-img-container">
-                    <img src="micho2.jpg">
-                </div>
-                <div class="card-content">
-                    <span class="location">Dodoma</span>
-                    <h3>Michoro ya Kondoa Irangi</h3>
-                    <p>Mapango yaliyopo kwenye miamba yenye michoro ya kale ya miambani iliyochorwa kwa rangi nyekundu na nyeupe na wawindaji wa zamani, ikionesha maisha yao na wanyama wa kale.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="category-title">Magofu ya Pwani & Miji ya Kale</div>
-    <div class="grid">
-        <div class="row">
-            <div class="card">
-                <div class="card-img-container">
-                    <img src="kilwa2.jpg" alt="Kilwa Kisiwani">
-                </div>
-                <div class="card-content">
-                    <span class="location">Lindi</span>
-                    <h3>Kilwa Kisiwani & Songo Mnara</h3>
-                    <p>Mji mkuu wa kibiashara wa kale wa Waswahili uliokuwa na nguvu kubwa ya kiuchumi Bahari ya Hindi. Unajumuisha magofu ya Msikiti Mkuu na Ikulu ya kifahari ya Husuni Kubwa.</p>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-img-container">
-                    <img src="bagamoy.jpg" alt="Bagamoyo">
-                </div>
-                <div class="card-content">
-                    <span class="location">Pwani</span>
-                    <h3>Mji Mkongwe wa Bagamoyo</h3>
-                    <p>Kituo kikuu cha biashara ya watumwa na pembe za ndovu katika karne ya 18 na 19. Pia ni lango kuu la kihistoria walilopita wamisionari na wagunduzi wa kwanza wa Kizungu kuelekea bara.</p>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-img-container">
-                    <img src="ston.jpg" alt="Stone Town">
-                </div>
-                <div class="card-content">
-                    <span class="location">Zanzibar</span>
-                    <h3>Mji Mkongwe (Stone Town)</h3>
-                    <p>Mji wa kihistoria ulio hai wenye usanifu wa kipekee unaochanganya tamaduni za Kiarabu, Kihindi, Kiafrika na Kizungu. Maarufu kwa majengo kama House of Wonders na soko la kale la watumwa.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="category-title"> Utawala wa Ndani & Urithi Mwengine</div>
-    <div class="grid">
-        <div class="row">
-            <div class="card">
-                <div class="card-img-container">
-                    <img src="chief.jpg" alt="Kalenga">
-                </div>
-                <div class="card-content">
-                    <span class="location">Iringa</span>
-                    <h3>Kalenga (Ngome ya Mkwawa)</h3>
-                    <p>Makao makuu ya Chifu Mkwawa wa Wahehe, ambapo aliongoza mapambano ya kihistoria na ya kijasiri dhidi ya utawala wa kikoloni wa Wajerumani mwishoni mwa karne ya 19.</p>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-img-container">
-                    <img src="kigom.jpg" alt="Ujiji">
-                </div>
-                <div class="card-content">
-                    <span class="location">Kigoma</span>
-                    <h3>Ujiji (Livingstone Site)</h3>
-                    <p>Mji mkongwe kwenye kingo za Ziwa Tanganyika. Ni mahali pa kihistoria ambapo mtafiti Dkt. David Livingstone alikutana na Henry Morton Stanley mwaka 1871 baada ya kupotea kwa muda mrefu.</p>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-img-container">
-                    <img src="makumb1.jpg" alt="Kimondo cha Mbozi">
-                </div>
-                <div class="card-content">
-                    <span class="location">Mbeya</span>
-                    <h3>Kimondo cha Mbozi</h3>
-                    <p>Kituo cha kipekee cha urithi wa asili na anga. Ni moja kati ya vimondo vikubwa zaidi vya chuma vilivyowahi kuanguka duniani kutoka angani, kikiwa na uzito wa takriban tani 12.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-   <footer>
-    &copy; 2026 Makabila ya Tanzania 
-</footer>
+<!-- QUICK MENU -->
+<div class="tribe-menu">
+    <a href="#hadzabe">WAHADZABE</a>
+    <a href="#datoga">WADATOGA</a>
+    <a href="#iraqw">WAIRAQW</a>
+    <a href="#nyamwezi">WANYAMWEZI</a>
+    <a href="#gogo">WAGOGO</a>
 </div>
+
+<!-- HADZABE -->
+<section class="tribe-section" id="hadzabe">
+
+    <div class="tribe-heading">
+        <span>JAMII YA KIHISTORIA</span>
+        <h2>1. WAHADZABE (HADZA)</h2>
+    </div>
+
+    <div class="tribe-content">
+
+        <div class="info-grid">
+            <div class="info-box">
+                <strong>Maeneo</strong>
+                <span>Karibu na Ziwa Eyasi, kaskazini mwa Tanzania.</span>
+            </div>
+            <div class="info-box">
+                <strong>Lugha</strong>
+                <span>Hadzane.</span>
+            </div>
+            <div class="info-box">
+                <strong>Shughuli za jadi</strong>
+                <span>Uwindaji na ukusanyaji wa vyakula vya porini.</span>
+            </div>
+        </div>
+
+        <h3>Historia ya Wahadzabe</h3>
+        <p>
+            Wahadzabe ni jamii ya kihistoria inayopatikana
+            hasa katika maeneo yanayozunguka Ziwa Eyasi,
+            kaskazini mwa Tanzania. Wanajulikana kwa historia
+            yao ndefu ya kuishi kwa kutegemea rasilimali za
+            mazingira yao.
+        </p>
+
+        <p>
+            Kwa muda mrefu, baadhi ya makundi ya Wahadzabe
+            yameendeleza maisha ya uwindaji na ukusanyaji wa
+            vyakula vya porini. Maarifa yao kuhusu mimea,
+            matunda, mizizi, asali na mazingira ni sehemu
+            muhimu ya urithi wao.
+        </p>
+
+        <h3>Lugha na mawasiliano</h3>
+        <p>
+            Wanazungumza lugha ya Hadzane, ambayo ina sauti
+            maalumu za mibofyo. Kiswahili pia hutumika katika
+            mawasiliano na watu kutoka jamii nyingine.
+        </p>
+
+        <h3>Mila na desturi</h3>
+        <p>
+            Hadithi, nyimbo, maarifa ya mazingira na kushirikiana
+            katika shughuli za kila siku ni sehemu ya urithi
+            wa jamii hii. Maisha yao yamekuwa yakibadilika
+            kutokana na elimu, huduma za jamii na mabadiliko
+            ya matumizi ya ardhi.
+        </p>
+
+        <h3>Shughuli za kiuchumi</h3>
+        <p>
+            Shughuli za jadi zinahusisha uwindaji, ukusanyaji
+            wa asali, matunda, mizizi na vyakula vingine vya
+            porini. Baadhi ya watu pia hujihusisha na shughuli
+            nyingine za kisasa.
+        </p>
+
+        <div class="culture-note">
+            <strong>Jambo la kujifunza:</strong>
+            Maarifa ya Wahadzabe kuhusu mimea na mazingira
+            yanaonyesha umuhimu wa kuhifadhi maarifa ya
+            jadi na mazingira ya asili.
+        </div>
+
+        <h3>Picha za Wahadzabe</h3>
+
+        <div class="photo-grid">
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20HADZABE%20boy%20inside%20a%20Baobab%20tree.jpg"
+                alt="Mtoto wa jamii ya Hadzabe"
+                onclick="viewImage(this)">
+                <p>Maisha ya Wahadzabe</p>
+            </div>
+
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Hadzabe%20child%20outside%20their%20home.jpg"
+                alt="Mtoto wa Hadzabe"
+                onclick="viewImage(this)">
+                <p>Maisha ya kila siku</p>
+            </div>
+
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20hunter%20in%20Tanzania.jpg"
+                alt="Picha ya shughuli za uwindaji"
+                onclick="viewImage(this)">
+                <p>Uwindaji wa jadi</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- DATOGA -->
+<section class="tribe-section" id="datoga">
+
+    <div class="tribe-heading">
+        <span>WAFUGAJI NA UJUZI WA UFUNDI</span>
+        <h2>2. WADATOGA NA WABARABAIG</h2>
+    </div>
+
+    <div class="tribe-content">
+
+        <div class="info-grid">
+            <div class="info-box">
+                <strong>Maeneo</strong>
+                <span>Manyara, karibu na Ziwa Eyasi na maeneo ya jirani.</span>
+            </div>
+            <div class="info-box">
+                <strong>Lugha</strong>
+                <span>Lugha ya Datooga.</span>
+            </div>
+            <div class="info-box">
+                <strong>Shughuli za jadi</strong>
+                <span>Ufugaji na uhunzi wa vyuma.</span>
+            </div>
+        </div>
+
+        <h3>Historia ya Wadatoga</h3>
+        <p>
+            Wadatoga ni jamii inayopatikana hasa kaskazini mwa
+            Tanzania. Historia yao inahusishwa na maisha ya
+            ufugaji na uhamaji wa jamii katika maeneo ya
+            nyanda za juu na bonde la ufa.
+        </p>
+
+        <p>
+            Kwa mujibu wa taarifa za Ngorongoro Lengai Geopark,
+            Wadatoga waliishi katika maeneo mbalimbali ya
+            nyanda za juu za Ngorongoro kabla ya kuhamia
+            maeneo ya kusini mwa Ziwa Eyasi.
+        </p>
+
+        <h3>Wabarabaig ni nani?</h3>
+        <p>
+            Wabarabaig ni kundi linalohusishwa na jamii ya
+            Datooga. Wanajulikana kwa utamaduni wa ufugaji
+            na uhusiano wao na maeneo ya Manyara na maeneo
+            mengine ya Tanzania ya kati na kaskazini.
+        </p>
+
+        <h3>Ufugaji na uchumi</h3>
+        <p>
+            Ufugaji wa ng'ombe, mbuzi, kondoo na punda ni
+            sehemu muhimu ya maisha ya baadhi ya Wadatoga.
+            Mifugo ina nafasi katika uchumi wa familia na
+            katika mahusiano ya kijamii.
+        </p>
+
+        <h3>Uhunzi na ufundi</h3>
+        <p>
+            Baadhi ya Wadatoga wana ujuzi wa kutengeneza
+            vifaa vya chuma, mapambo na zana mbalimbali.
+            Ujuzi huu unahusisha kuyeyusha na kufua vyuma
+            ili kutengeneza bidhaa zinazotumika katika
+            maisha ya kila siku.
+        </p>
+
+        <h3>Mavazi na mapambo</h3>
+        <p>
+            Mavazi ya ngozi, shanga na mapambo ya aina
+            mbalimbali ni sehemu ya utamaduni unaohusishwa
+            na jamii hii. Mitindo inaweza kutofautiana
+            kulingana na eneo, familia na mabadiliko ya
+            maisha ya kisasa.
+        </p>
+
+        <div class="culture-note">
+            <strong>Jambo la kujifunza:</strong>
+            Uhunzi wa Wadatoga unaonyesha namna maarifa
+            ya jadi yanavyoweza kuwa chanzo cha ujuzi,
+            biashara na utambulisho wa jamii.
+        </div>
+
+        <h3>Picha za Wadatoga</h3>
+
+        <div class="photo-grid">
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Datoga%20tribe%20girl%20at%20home.png"
+                alt="Msichana wa Datoga"
+                onclick="viewImage(this)">
+                <p>Maisha ya jamii ya Datoga</p>
+            </div>
+
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Datoga%20Blacksmith.jpg"
+                alt="Fundi mhunzi wa Datoga"
+                onclick="viewImage(this)">
+                <p>Uhunzi wa jadi</p>
+            </div>
+
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Datoga%27s%20tribe%20livestock%20Boma.jpg"
+                alt="Mifugo ya Datoga"
+                onclick="viewImage(this)">
+                <p>Ufugaji wa mifugo</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- IRAQW -->
+<section class="tribe-section" id="iraqw">
+
+    <div class="tribe-heading">
+        <span>JAMII YA WAKULIMA NA WAFUGAJI</span>
+        <h2>3. WAIRAQW (WAMBULU)</h2>
+    </div>
+
+    <div class="tribe-content">
+
+        <div class="info-grid">
+            <div class="info-box">
+                <strong>Maeneo</strong>
+                <span>Mbulu, Karatu na maeneo ya Manyara.</span>
+            </div>
+            <div class="info-box">
+                <strong>Lugha</strong>
+                <span>Kiiraqw, lugha ya familia ya Kikushi.</span>
+            </div>
+            <div class="info-box">
+                <strong>Shughuli za jadi</strong>
+                <span>Ukilimo na ufugaji.</span>
+            </div>
+        </div>
+
+        <h3>Historia ya Wairaqw</h3>
+        <p>
+            Wairaqw ni jamii inayopatikana kaskazini mwa
+            Tanzania, hasa katika maeneo ya Mbulu na Karatu.
+            Pia huitwa Wambulu katika baadhi ya maandiko.
+        </p>
+
+        <p>
+            Historia zao za uhamaji zinaeleza kuwa mababu
+            zao walihamia maeneo wanayoishi sasa baada ya
+            migogoro na jamii za wafugaji zilizokuwa katika
+            maeneo ya nyanda za juu za Ngorongoro.
+        </p>
+
+        <h3>Uhusiano na Engaruka</h3>
+        <p>
+            Eneo la kihistoria la Engaruka kaskazini mwa
+            Tanzania linahusishwa katika baadhi ya simulizi
+            na mababu wa Wairaqw. Eneo hilo lina mabaki ya
+            mifumo ya zamani ya kilimo, matuta na miundombinu
+            ya maji inayovutia watafiti wa historia.
+        </p>
+
+        <h3>Lugha na maisha ya jamii</h3>
+        <p>
+            Wairaqw huzungumza Kiiraqw, lugha ya familia
+            ya Kikushi. Lugha hii ni sehemu muhimu ya
+            utambulisho na urithi wa jamii.
+        </p>
+
+        <h3>Ukilimo na ufugaji</h3>
+        <p>
+            Kilimo ni shughuli muhimu katika maisha ya
+            Wairaqw. Mazao kama mahindi, maharage, mtama
+            na mazao mengine hulimwa kulingana na mazingira
+            na hali ya hewa.
+        </p>
+
+        <p>
+            Ufugaji wa ng'ombe, mbuzi na kondoo pia ni
+            sehemu ya shughuli za familia nyingi.
+        </p>
+
+        <h3>Makazi na utamaduni</h3>
+        <p>
+            Nyumba za jadi za Wairaqw zimehusisha matumizi
+            ya udongo, miti na nyasi. Muundo wa nyumba
+            umebadilika kadiri muda ulivyopita kutokana
+            na mabadiliko ya maisha na teknolojia.
+        </p>
+
+        <div class="culture-note">
+            <strong>Jambo la kujifunza:</strong>
+            Historia ya Engaruka inaonyesha umuhimu wa
+            kuhifadhi maeneo ya kale yanayotusaidia kuelewa
+            maendeleo ya kilimo na makazi ya binadamu.
+        </div>
+
+        <h3>Picha za maeneo ya kihistoria</h3>
+
+        <div class="photo-grid">
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20Boma%20%28house%20hold%29.jpg"
+                alt="Makazi ya jadi Tanzania"
+                onclick="viewImage(this)">
+                <p>Makazi ya jadi Tanzania (picha ya mfano)</p>
+            </div>
+
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/African%20Village%20life.jpg"
+                alt="Maisha ya kijijini Tanzania"
+                onclick="viewImage(this)">
+                <p>Maisha ya vijijini (picha ya mfano)</p>
+            </div>
+
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Small%20Datoga%20Village.jpg"
+                alt="Kijiji cha kaskazini mwa Tanzania"
+                onclick="viewImage(this)">
+                <p>Mandhari ya vijijini (picha ya mfano)</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- NYAMWEZI -->
+<section class="tribe-section" id="nyamwezi">
+
+    <div class="tribe-heading">
+        <span>JAMII YA BIASHARA NA KILIMO</span>
+        <h2>4. WANYAMWEZI</h2>
+    </div>
+
+    <div class="tribe-content">
+
+        <div class="info-grid">
+            <div class="info-box">
+                <strong>Maeneo</strong>
+                <span>Tabora na maeneo ya jirani ya Tanzania ya magharibi.</span>
+            </div>
+            <div class="info-box">
+                <strong>Lugha</strong>
+                <span>Kinyamwezi.</span>
+            </div>
+            <div class="info-box">
+                <strong>Shughuli za jadi</strong>
+                <span>Biashara, kilimo na ufugaji.</span>
+            </div>
+        </div>
+
+        <h3>Historia ya Wanyamwezi</h3>
+        <p>
+            Wanyamwezi ni mojawapo ya jamii kubwa za
+            kihistoria nchini Tanzania. Makazi yao ya
+            kihistoria yanahusishwa hasa na eneo la Tabora
+            na maeneo mengine ya magharibi mwa nchi.
+        </p>
+
+        <p>
+            Jina Wanyamwezi limekuwa likihusishwa katika
+            historia ya biashara ya Afrika Mashariki.
+            Wafanyabiashara kutoka jamii hii walishiriki
+            katika safari za biashara zilizounganisha
+            maeneo ya bara na pwani.
+        </p>
+
+        <h3>Biashara za kihistoria</h3>
+        <p>
+            Katika karne zilizopita, wafanyabiashara
+            Wanyamwezi walishiriki katika safari za
+            masafa marefu. Safari hizo ziliunganisha
+            maeneo ya ndani ya Afrika Mashariki na
+            vituo vya biashara vya pwani.
+        </p>
+
+        <p>
+            Biashara za kihistoria zilihusisha bidhaa
+            mbalimbali na zilichangia mwingiliano wa
+            watu, lugha na tamaduni.
+        </p>
+
+        <h3>Lugha na utamaduni</h3>
+        <p>
+            Wanyamwezi huzungumza Kinyamwezi. Kiswahili
+            pia hutumika sana katika mawasiliano ya
+            kila siku na shughuli za kijamii.
+        </p>
+
+        <h3>Ukilimo na shughuli za kiuchumi</h3>
+        <p>
+            Kilimo ni shughuli muhimu kwa jamii nyingi
+            za Wanyamwezi. Mazao hulimwa kwa matumizi
+            ya familia na biashara. Ufugaji na biashara
+            pia huchangia maisha ya watu.
+        </p>
+
+        <h3>Urithi wa kihistoria</h3>
+        <p>
+            Historia ya Wanyamwezi inatukumbusha nafasi
+            ya biashara ya ndani katika kuunganisha jamii
+            za Afrika Mashariki kabla na wakati wa
+            mabadiliko ya ukoloni.
+        </p>
+
+        <div class="culture-note">
+            <strong>Jambo la kujifunza:</strong>
+            Wanyamwezi wana nafasi muhimu katika historia
+            ya biashara na mawasiliano ya Afrika Mashariki.
+        </div>
+
+        <h3>Picha za Wanyamwezi</h3>
+
+        <div class="photo-grid">
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Wanyamwezi-1860.jpg"
+                alt="Picha ya kihistoria ya Wanyamwezi"
+                onclick="viewImage(this)">
+                <p>Picha ya kihistoria ya Wanyamwezi</p>
+            </div>
+
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/NYAMWEZI%20HAIR%20STYLES%20AND%20HEAD%20DRESSES.jpg"
+                alt="Mitindo ya nywele ya Wanyamwezi"
+                onclick="viewImage(this)">
+                <p>Mitindo ya nywele na mapambo</p>
+            </div>
+
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv%20Bild%20105-DOA0243%2C%20Deutsch-Ostafrika%2C%20Einheimische%20aus%20Urambi.jpg"
+                alt="Picha ya kihistoria ya jamii za Tanzania"
+                onclick="viewImage(this)">
+                <p>Picha ya kihistoria ya eneo la Urambi</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- GOGO -->
+<section class="tribe-section" id="gogo">
+
+    <div class="tribe-heading">
+        <span>URITHI WA MUZIKI NA SANAA</span>
+        <h2>5. WAGOGO</h2>
+    </div>
+
+    <div class="tribe-content">
+
+        <div class="info-grid">
+            <div class="info-box">
+                <strong>Maeneo</strong>
+                <span>Dodoma na maeneo ya jirani.</span>
+            </div>
+            <div class="info-box">
+                <strong>Lugha</strong>
+                <span>Chigogo.</span>
+            </div>
+            <div class="info-box">
+                <strong>Shughuli za jadi</strong>
+                <span>Ukilimo, ufugaji, muziki na sanaa.</span>
+            </div>
+        </div>
+
+        <h3>Historia ya Wagogo</h3>
+        <p>
+            Wagogo ni jamii inayopatikana hasa katika
+            Mkoa wa Dodoma, katikati ya Tanzania.
+            Historia yao inahusishwa na maisha katika
+            mazingira ya ukame wa msimu na shughuli
+            za kilimo na ufugaji.
+        </p>
+
+        <h3>Lugha ya Chigogo</h3>
+        <p>
+            Wagogo huzungumza Chigogo, lugha ya Kibantu.
+            Lugha hii hutumika katika mawasiliano,
+            nyimbo, simulizi na urithishaji wa maarifa
+            kutoka kizazi kimoja hadi kingine.
+        </p>
+
+        <h3>Muziki na ngoma</h3>
+        <p>
+            Wagogo wana utajiri wa muziki wa jadi.
+            Vyombo vya muziki, nyimbo na ngoma hutumika
+            katika matukio mbalimbali ya kijamii na
+            sherehe za kitamaduni.
+        </p>
+
+        <p>
+            Zeze ni mojawapo ya vyombo vya muziki
+            vinavyohusishwa na utamaduni wa muziki
+            wa baadhi ya jamii za Tanzania, ikiwemo
+            Wagogo.
+        </p>
+
+        <h3>Ukilimo na ufugaji</h3>
+        <p>
+            Mazingira ya Dodoma yameathiri namna
+            jamii inavyoendesha shughuli zake za
+            kiuchumi. Kilimo cha mazao yanayostahimili
+            mazingira ya ukame na ufugaji ni sehemu
+            ya maisha ya familia nyingi.
+        </p>
+
+        <h3>Mila na urithi</h3>
+        <p>
+            Nyimbo, hadithi, sanaa, ngoma na maarifa
+            ya jadi ni sehemu muhimu ya utambulisho
+            wa Wagogo. Urithi huu unaendelea kurithishwa
+            na kuendelezwa katika mazingira ya kisasa.
+        </p>
+
+        <div class="culture-note">
+            <strong>Jambo la kujifunza:</strong>
+            Muziki na sanaa ni njia muhimu za kuhifadhi
+            historia na kumbukumbu za jamii.
+        </div>
+
+        <h3>Picha za Wagogo</h3>
+
+        <div class="photo-grid">
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20group%20of%20Gogo%20tribe%20singing%20and%20Dance.jpg"
+                alt="Wagogo wakiimba na kucheza"
+                onclick="viewImage(this)">
+                <p>Ngoma na nyimbo za Wagogo</p>
+            </div>
+
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Man%20from%20Gogo%20tribe%20playing%20Gogo%20Marimba.jpg"
+                alt="Mwanamuziki wa Wagogo"
+                onclick="viewImage(this)">
+                <p>Muziki wa jadi wa Wagogo</p>
+            </div>
+
+            <div class="photo-card">
+                <img loading="lazy"
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/GOGO%20HERITAGE%20DANCE.jpg"
+                alt="Ngoma ya urithi wa Wagogo"
+                onclick="viewImage(this)">
+                <p>Ngoma ya urithi wa Wagogo</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SOURCES -->
+<section class="sources">
+    <h2>Vyanzo vya Kujifunza Zaidi</h2>
+
+    <p>
+        Taarifa za ukurasa huu ni muhtasari wa kielimu.
+        Kwa utafiti wa kina, tembelea vyanzo vifuatavyo:
+    </p>
+
+    <a href="https://geopark.ncaa.go.tz/cultures/" target="_blank" rel="noopener">
+        Ngorongoro Lengai Geopark - Cultures
+    </a>
+
+    <a href="https://www.unesco.org/en/iggp/ngorongoro-lengai-unesco-global-geopark" target="_blank" rel="noopener">
+        UNESCO - Ngorongoro Lengai Global Geopark
+    </a>
+
+    <a href="https://www.iwgia.org/joomlatools-files/docman-files/documents/indigenous-world/english/IWGIA_The%20Indigenous%20World%202025_ENG_online_final.pdf" target="_blank" rel="noopener">
+        IWGIA - The Indigenous World 2025
+    </a>
+
+    <a href="https://commons.wikimedia.org/wiki/Category:Hadza_people" target="_blank" rel="noopener">
+        Wikimedia Commons - Hadza Photos
+    </a>
+
+    <a href="https://commons.wikimedia.org/wiki/Category:Datoga" target="_blank" rel="noopener">
+        Wikimedia Commons - Datoga Photos
+    </a>
+
+    <a href="https://commons.wikimedia.org/wiki/Category:Gogo_people" target="_blank" rel="noopener">
+        Wikimedia Commons - Gogo Photos
+    </a>
+
+    <a href="https://commons.wikimedia.org/wiki/Category:Nyamwezi_people" target="_blank" rel="noopener">
+        Wikimedia Commons - Nyamwezi Photos
+    </a>
+</section>
+
+</main>
+
+<!-- IMAGE VIEWER -->
+<div class="viewer" id="viewer" onclick="closeViewer()">
+    <button type="button" aria-label="Funga picha">&times;</button>
+    <img id="viewerImage" src="" alt="Picha kubwa">
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <h2>MAKABILA YA TANZANIA</h2>
+    <p>UTAMADUNI WETU, URITHI WETU.</p>
+    <p>Historia • Lugha • Mila • Desturi • Urithi</p>
+
+    <p>
+        <a href="index.html">HOME</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
+    </p>
+
+    <p>© 2026 MAKABILA YA TANZANIA | HAKI ZOTE ZIMEHIFADHIWA</p>
+</footer>
+
+<a href="#" class="back-top">↑</a>
+
+<script>
+/* IMAGE VIEWER */
+function viewImage(image){
+
+    const viewer = document.getElementById("viewer");
+    const viewerImage = document.getElementById("viewerImage");
+
+    viewerImage.src = image.src;
+    viewerImage.alt = image.alt;
+
+    viewer.classList.add("show");
+}
+
+function closeViewer(){
+
+    document.getElementById("viewer").classList.remove("show");
+    document.getElementById("viewerImage").src = "";
+
+}
+
+document.addEventListener("keydown",function(event){
+
+    if(event.key === "Escape"){
+        closeViewer();
+    }
+
+});
+
+/* BROKEN IMAGE HANDLING */
+document.querySelectorAll(".photo-card img").forEach(function(image){
+
+    image.addEventListener("error",function(){
+
+        this.alt = "Picha haipatikani - tembelea chanzo cha picha";
+
+        this.style.objectFit = "contain";
+        this.style.background = "#e8eee9";
+
+    });
+
+});
+</script>
 
 </body>
 </html>

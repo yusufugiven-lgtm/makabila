@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<title>Wamakonde</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f4f4;
+    line-height:1.8;
+}
+
+header{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+/* NAV */
+nav{
+    background:#222;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    display:inline-block;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#006400;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:250px;
+    background:green;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    position:sticky;
+    top:20px;
+    height:fit-content;
+}
+
+.sidebar h2{
+    text-align:center;
+    color:white;
+    margin-bottom:15px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin:8px 0;
+}
+
+.sidebar ul li a{
+    display:block;
+    padding:10px;
+    text-decoration:none;
+    color:white;
+    border-radius:5px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.sidebar ul li a:hover{
+    background:#006400;
+}
+
+/* MAIN CONTENT */
+.main-content{
+    flex:1;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.main-content img{
+    width:70%;
+    max-width:500px;
+    height:300px;
+    object-fit:cover;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.main-content img:hover{
+    transform:scale(1.05);
+}
+
+h2{
+    color:#006400;
+    text-align:center;
+    margin-top:20px;
+}
+
+p{
+    text-align:center;
+    margin-top:10px;
+}
+
+/* BUTTONS */
+.buttons{
+    text-align:center;
+    margin:30px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#006400;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#004d00;
+}
+
+footer{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .container{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+        position:static;
+    }
+
+    nav a{
+        display:block;
+        border-bottom:1px solid #444;
+    }
+
+    .main-content img{
+        width:100%;
+        height:auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>KABILA LA WAMAKONDE</h1>
+<p>Mila na Desturi za Wamakonde</p>
+</header>
+
+<nav>
+    <a href="HOME.html">HOME</a>
+    <a href="makabila.html">MAKABILA</a>
+     <a href="historia.html">OTHER</a>
+</nav>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+<h2><u>MAKABILA</u></h2>
+<ul>
+    <li><a href="wachaga.html">Wachaga</a></li>
+    <li><a href="wahaya.html">Wahaya</a></li>
+    <li><a href="wahehe.html">Wahehe</a></li>
+    <li><a href="wasukuma.html">Wasukuma</a></li>
+    <li><a href="wamakonde.html">Wamakonde</a></li>
+    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+    <li><a href="wasafwa.html">Wasafwa</a></li>
+    <li><a href="wakinga.html">Wakinga</a></li>
+    <li><a href="wazaramo.html">Wazaramo</a></li>
+    <li><a href="wangoni.html">Wangoni</a></li>
+</ul>
+</aside>
+<div class="main-content">
+<h2>Historia</h2>
+<p><img src="wamakondeee.jpg">
+Wamakonde ni mojawapo ya makabila maarufu nchini Tanzania, wanaojulikana kwa ustadi wao mkubwa wa uchongaji wa vinyago na sanaa za asili. Wanaishi hasa katika Mkoa wa Mtwara, hususan Wilaya za Newala, Masasi na maeneo mengine ya kusini mwa Tanzania. Pia wako katika kaskazini mwa Msumbiji, ambako wana historia ya muda mrefu.
+
+Kwa mujibu wa historia simulizi, Wamakonde waliishi kwa muda mrefu katika Uwanda wa Makonde (Makonde Plateau), eneo lenye miamba na misitu mingi. Walichagua eneo hilo kwa sababu lilikuwa rahisi kujilinda dhidi ya maadui na wafanyabiashara wa watumwa waliokuwa wakivamia vijiji vyao katika karne ya 18 na 19. Mazingira hayo yaliwasaidia kuhifadhi uhuru wao na utamaduni wao.
+
+Katika kipindi cha biashara ya watumwa, Wamakonde walijulikana kwa kupinga utumwa kwa nguvu. Walijenga vijiji katika maeneo magumu kufikika na walitumia ujuzi wao wa mazingira kujilinda dhidi ya wavamizi. Kutokana na hali hiyo, wengi wao waliendelea kuishi kwa uhuru kuliko jamii nyingine zilizokuwa karibu nao.
+
+Baada ya ukoloni kuanza, Wamakonde walishiriki katika harakati za kudai uhuru. Walikuwa miongoni mwa makabila yaliyotoa mchango mkubwa katika harakati za ukombozi wa Msumbiji dhidi ya utawala wa kikoloni wa Ureno kupitia ushirikiano na harakati za ukombozi.
+
+Leo hii, Wamakonde wanajulikana duniani kote kutokana na sanaa yao ya uchongaji wa vinyago vinavyotengenezwa kwa mbao ngumu kama mpingo (African Blackwood). Kazi zao zimeoneshwa katika maonyesho ya kimataifa na zinathaminiwa sana kama urithi wa kitamaduni wa Afrika.
+</p>
+
+<h2>Mila na Desturi</h2>
+
+<img src="wamakond.jpg">
+<p>
+Jamii ya Wamakonde huheshimu sana mila na desturi zao. Watoto hufundishwa maadili, heshima na wajibu wa kifamilia tangu wakiwa wadogo.
+
+Katika jamii yao, tohara kwa wavulana na wasichana (kwa kuzingatia mila za zamani katika baadhi ya maeneo) ilikuwa sehemu ya kuwafundisha vijana kuhusu majukumu ya utu uzima. Sherehe hizi ziliambatana na nyimbo, ngoma na mafundisho ya wazee.
+
+Ndoa ilikuwa taasisi muhimu. Mahari ilitolewa kwa makubaliano ya familia zote mbili, na harusi zilifanyika kwa sherehe kubwa zilizohusisha ukoo na wanakijiji.
+</p>
+
+<h2>Makazi</h2>
+<p><img src="wamakonde2.jpg" alt="Wamakonde">
+Wamakonde wanaishi hasa katika Mkoa wa Mtwara, hususan Wilaya za Newala, Tandahimba, Masasi na sehemu nyingine za kusini mwa Tanzania. Wengine wanaishi katika Mkoa wa Lindi na kaskazini mwa Msumbiji.
+
+Nyumba zao za jadi zilijengwa kwa fito, udongo na kuezekwa kwa nyasi. Vijiji vilipangwa kwa kuzingatia usalama na ukaribu wa mashamba.
+</p>
+
+<h2>Zana za Kilimo</h2>
+<img src="wamakonde1.jpg" alt="Wamakonde">
+<p>
+Shughuli kuu za Wamakonde ni:
+
+Kilimo cha korosho.
+Kilimo cha muhogo.
+Kilimo cha mahindi.
+Kilimo cha ufuta.
+Kilimo cha mbaazi.
+Uchongaji wa vinyago na sanamu.
+Ufundi wa mikono.
+Biashara.
+Uvuvi katika baadhi ya maeneo ya pwani.
+
+Uchongaji wa vinyago umeifanya jamii ya Wamakonde ijulikane duniani, na bidhaa zao huuzwa ndani na nje ya Tanzania.
+</p>
+
+<h2>VYAKULA VYA WAMAKONDE</h2>
+<p>Wamakonde ni jamii inayotegemea zaidi kilimo cha kujikimu, hivyo vyakula vyao vya jadi vinatokana moja kwa moja na mazao wanayolima katika maeneo yao ya Mtwara na kaskazini mwa Msumbiji. Mazingira yao yenye rutuba ya wastani na mvua za msimu yamekuwa na mchango mkubwa katika kuunda aina ya chakula wanachokula hadi leo.
+<img src="wamakonde21.jpg">
+Kihistoria, Wamakonde walikuwa wakilima mazao kama muhogo, mahindi, mtama, viazi vitamu, na maharage. Mazao haya yalikuwa msingi wa chakula cha kila siku, hasa muhogo ambao ulikuwa chakula muhimu sana nyakati za ukame kwa sababu hustahimili hali ngumu ya hewa.</p>
+
+<h2>Dini na Imani</h2>
+<p>Kabla ya kuenea kwa Ukristo na Uislamu, Wamakonde waliamini katika Mungu pamoja na mizimu ya mababu. Walifanya tambiko kwa ajili ya kuomba mvua, mavuno mazuri na ulinzi wa jamii.
+<img src="wamakondee.jpg">
+Siku hizi wengi ni Wakristo au Waislamu, ingawa baadhi ya desturi za jadi bado zinaendelea kuhifadhiwa kama sehemu ya utamaduni wao.</p>
+
+<h2>Hitimisho</h2>
+<img src="wamakonde7.jpg">
+<p>Wamakonde ni jamii yenye historia ya kupenda uhuru, ubunifu na kazi za mikono. Wamechangia kwa kiasi kikubwa katika utamaduni wa Tanzania kupitia sanaa ya uchongaji wa vinyago, ngoma za jadi, kilimo na uhifadhi wa mila zao. Hadi leo, sanaa ya Kimakonde inaendelea kutambulika duniani kama moja ya alama muhimu za urithi wa kitamaduni wa Tanzania na Afrika.</p>
+</div>
+</div>
+<div class="buttons">
+<a href="wanyakyusa.html" class="btn">⬅ BACK</a>
+
+<a href="wandali.html" class="btn">NEXT ➡</a>
+
+</div>
+<footer>
+<p>&copy; 2026 Makabila ya Tanzania</p>
+</footer>
+
+</body>
+</html>

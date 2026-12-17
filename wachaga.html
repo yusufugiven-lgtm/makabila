@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wachaga - Makabila ya Tanzania</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    line-height:1.8;
+}
+
+/* HEADER */
+header{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+/* NAVIGATION */
+nav{
+    background:#222;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    display:inline-block;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#006400;
+}
+
+/* PAGE LAYOUT */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+    display:flex;
+    gap:20px;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:250px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    height:fit-content;
+}
+
+.sidebar h2{
+    text-align:center;
+    color:white;
+    margin-bottom:15px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin:10px 0;
+}
+
+.sidebar ul li a{
+    display:block;
+    text-decoration:none;
+    color:white;
+    padding:10px;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.sidebar ul li a:hover{
+    background:#006400;
+    color:white;
+}
+.sidebar{
+    width:260px;
+    background: green;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    padding:20px;
+    height:fit-content;
+
+    position: sticky;
+    top: 20px;
+}
+
+/* MAIN CONTENT */
+.main-content{
+    flex:1;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+/* IMAGES */
+.main-content img{
+    width:70%;
+    max-width:500px;
+    height:300px;
+    object-fit:cover;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.main-content img:hover{
+    transform:scale(1.05);
+}
+
+h2{
+    color:#006400;
+    text-align:center;
+    margin-top:20px;
+}
+
+p{
+    margin-top:10px;
+    text-align:center;
+}
+
+/* BUTTONS */
+.buttons{
+    text-align:center;
+    margin:30px 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#006400;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+    margin:10px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#004d00;
+}
+
+/* FOOTER */
+footer{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.container{
+    flex-direction:column;
+}
+
+.sidebar{
+    width:100%;
+}
+
+.main-content img{
+    width:100%;
+    height:auto;
+}
+
+nav a{
+    display:block;
+    border-bottom:1px solid #444;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>KABILA LA WACHAGA</h1>
+    <p>Mila na Desturi za Wachaga</p>
+</header>
+
+<nav>
+    <a href="HOME.html">HOME</a>
+    <a href="tribes.html">TRIBES</a>
+    <a href="contact.html">CONTACT</a>
+     <a href="historia.html">OTHER</a>
+</nav>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+<h2><u>MAKABILA</u></h2>
+
+<ul>
+    <li><a href="wasukuma.html">Wasukuma</a></li>
+    <li><a href="wahaya.html">Wahaya</a></li>
+    <li><a href="wamaasai.html">Wamaasai</a></li>
+    <li><a href="wamakonde.html">Wamakonde</a></li>
+    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+    <li><a href="wasafwa.html">Wasafwa</a></li>
+    <li><a href="wandali.html">Wandali</a></li>
+    <li><a href="wakinga.html">Wakinga</a></li>
+    <li><a href="wangoni.html">Wangoni</a></li>
+    <li><a href="wazaramo.html">Wazaramo</a></li>
+    <li><a href="wahehe.html">wahehe</a></li>
+</ul>
+
+</aside>
+
+<div class="main-content">
+</ul><h2>Historia</h2>
+
+<img src="sa.jpg" alt="Kabila la Wachaga">
+
+<p>
+Wachaga ni miongoni mwa makabila maarufu nchini Tanzania. Wanaishi hasa katika Mkoa wa Kilimanjaro kwenye miteremko ya Mlima Kilimanjaro, mlima mrefu zaidi barani Afrika. Mazingira ya mlima huo yana ardhi yenye rutuba na maji ya kutosha, hali iliyowafanya kustawi katika kilimo, ufugaji na biashara kwa karne nyingi.
+</p>
+
+<p>
+Inaaminika kuwa Wachaga walihamia maeneo ya Mlima Kilimanjaro kwa nyakati tofauti kutoka sehemu mbalimbali za Afrika Mashariki. Walijenga makazi yao katika maeneo yenye rutuba na kuanzisha koo mbalimbali. Kila koo lilikuwa na kiongozi aliyesimamia ulinzi, ugawaji wa ardhi, sheria na utatuzi wa migogoro.
+</p>
+
+<p>
+Katika karne ya 19 Wachaga walifanya biashara na makabila jirani kama Wapare, Wamaasai na Wakamba. Baadaye walikutana na wamisionari na wafanyabiashara kutoka Ulaya, jambo lililosababisha kuanzishwa kwa shule, hospitali na makanisa. Elimu ilikua kwa kasi na kufanya Wachaga kuwa miongoni mwa jamii zilizochangia maendeleo makubwa ya elimu, biashara na uchumi nchini Tanzania.
+</p>
+
+<!-- MILA NA DESTURI -->
+<h2>Mila na Desturi</h2>
+
+<p><img src="sa1.jpg">
+Jamii ya Wachaga huheshimu sana familia, wazazi na wazee. Wazee walikuwa washauri wakuu wa jamii na walisimamia maamuzi muhimu pamoja na kutatua migogoro.
+</p>
+
+<p>
+Katika ndoa, familia ya mwanaume ilitoa mahari kwa familia ya binti. Sherehe za harusi zilifanyika kwa nyimbo, ngoma za asili na karamu kubwa. Wageni walikaribishwa kwa ukarimu na jamii nzima ilishiriki katika sherehe hizo.
+</p>
+
+<p>
+Watoto walifundishwa maadili, kazi za nyumbani, kilimo, ufugaji na kuheshimu watu wazima tangu wakiwa wadogo. Elimu ya jadi ilitolewa kupitia wazazi na wazee wa koo.
+</p>
+
+<p>
+Katika nyakati za zamani Wachaga walifanya tambiko na ibada za jadi kwa ajili ya kuomba mvua, mavuno mazuri, afya njema na ulinzi wa jamii. Ingawa wengi wao leo ni Wakristo au Waislamu, baadhi ya mila hizi bado huheshimiwa kama sehemu ya urithi wa kitamaduni.
+</p>
+
+<!-- VYAKULA -->
+<h2>Vyakula vya Jadi</h2>
+<img src="sa2.jpg">
+<p>
+Baadhi ya vyakula maarufu vya Wachaga ni:
+</p>
+
+<ul>
+<li>Ndizi za kupika</li>
+<li>Machalari (mchanganyiko wa ndizi na nyama)</li>
+<li>Kitawa</li>
+<li>Kisusio</li>
+<li>Maharage</li>
+<li>Viazi vikuu</li>
+<li>Mihogo</li>
+<li>Mbege (kinywaji cha asili kinachotengenezwa kwa ndizi na mtama)</li>
+</ul>
+<h2>Ngoma za Jadi</h2>
+
+<p><img src="sa3.jpg">
+Ngoma za jadi za Wachaga huchezwa wakati wa harusi, sherehe za mavuno,
+mapokezi ya wageni na shughuli mbalimbali za kijamii. Ngoma hizi
+huambatana na nyimbo za asili, filimbi, pembe za wanyama na ngoma za ngozi
+zinazoonyesha mshikamano na furaha ya jamii.
+</p>
+
+<p>
+Ngoma maarufu za Wachaga ni pamoja na <strong>Ingiri</strong>,
+<strong>Kiracha</strong> na <strong>Mfoo</strong>. Wachezaji huvaa
+mavazi ya asili na kucheza kwa mtindo wa kuzunguka huku wakiimba nyimbo
+zinazosimulia historia, maisha na tamaduni za jamii ya Wachaga.
+</p>
+
+<!-- SHUGHULI ZA KIUCHUMI -->
+<h2>Shughuli za Kiuchumi</h2>
+
+<img src="wachaga11.jpg" alt="Shughuli za Kiuchumi za Wachaga">
+
+<p>
+Wachaga ni miongoni mwa jamii zinazojulikana kwa uchapakazi na mafanikio
+katika shughuli za kiuchumi. Ardhi yenye rutuba ya Mlima Kilimanjaro
+imewawezesha kuzalisha mazao mengi ya chakula na biashara.
+</p>
+
+<p><img src="sa4.jpg">
+Mazao makuu ya biashara ni:
+</p>
+
+<ul>
+<li>Kahawa</li>
+<li>Ndizi</li>
+<li>Mahindi</li>
+<li>Maharage</li>
+<li>Mboga mbalimbali</li>
+<li>Matunda</li>
+</ul>
+
+<p>
+Mbali na kilimo, Wachaga hufuga ng'ombe wa maziwa, mbuzi, kondoo na kuku.
+Ufugaji huwapatia chakula, maziwa, mbolea na kipato cha ziada.
+</p>
+
+<p>
+Biashara pia ni sehemu muhimu ya maisha yao. Wengi wanamiliki maduka,
+hoteli, migahawa, kampuni za usafirishaji na biashara mbalimbali ndani na
+nje ya Tanzania. Wengine wameajiriwa serikalini, sekta binafsi na
+wanajihusisha na taaluma mbalimbali kama ualimu, udaktari, uhandisi,
+uhasibu na sheria.
+</p>
+
+<!-- DINI NA IMANI -->
+<h2>Dini na Imani</h2>
+
+<p>
+Kabla ya kuenea kwa dini za kisasa, Wachaga waliamini katika Mungu na
+mizimu ya mababu. Walifanya tambiko na ibada mbalimbali kwa ajili ya
+kuomba mvua, mavuno mazuri, afya njema na ulinzi wa jamii.
+</p>
+
+<p>
+Kwa sasa, idadi kubwa ya Wachaga ni Wakristo, huku wengine wakiwa
+Waislamu. Licha ya hivyo, baadhi ya mila na desturi za jadi bado
+zinaendelea kuheshimiwa kama sehemu ya utamaduni wao.
+</p>
+
+</div>
+</div>
+
+<!-- BUTTONS -->
+<div class="buttons">
+    <a href="index.html" class="btn">⬅ BACK</a>
+    <a href="wahaya.html" class="btn">NEXT ➡</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.</p>
+</footer>
+
+</body>
+</html>

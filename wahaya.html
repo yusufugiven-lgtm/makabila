@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wahaya - Makabila ya Tanzania</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    line-height:1.8;
+}
+
+/* HEADER */
+header{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+header p{
+    text-align: center;
+}
+nav{
+    background:#222;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    display:inline-block;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#006400;
+}
+
+/* PAGE LAYOUT */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+    display:flex;
+    gap:20px;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:250px;
+    background: green;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    height:fit-content;
+}
+
+.sidebar h2{
+    text-align:center;
+    color: white;
+    margin-bottom:px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin:10px 0;
+}
+
+.sidebar ul li a{
+    display: blue;
+    text-decoration:none;
+    color: white;
+    padding:10px;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.sidebar ul li a:hover{
+    background:#006400;
+    color: orange;
+}
+.sidebar{
+    width:260px;
+    background: green;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    padding:20px;
+    height:fit-content;
+
+    position: sticky;
+    top: 20px;
+}
+
+/* MAIN CONTENT */
+.main-content{
+    flex:1;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.main-content img{
+    width:70%;
+    max-width:500px;
+    height:300px;
+    object-fit:cover;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.main-content img:hover{
+    transform:scale(1.05);
+}
+
+h2{
+    color:#006400;
+    text-align:center;
+    margin-top:20px;
+}
+
+p{
+    margin-top:10px;
+    text-align:justify;
+}
+
+ul{
+    margin-top:10px;
+    padding-left:25px;
+}
+
+/* BUTTONS */
+.buttons{
+    text-align:center;
+    margin:30px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#006400;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:5px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#004d00;
+}
+
+/* FOOTER */
+footer{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+footer p{
+    text-align: center;
+}
+@media(max-width:768px){
+
+.container{
+    flex-direction:column;
+}
+
+.sidebar{
+    width:100%;
+}
+
+.main-content img{
+    width:100%;
+    height:auto;
+}
+
+nav a{
+    display:block;
+    border-bottom:1px solid #444;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>KABILA LA WAHAYA</h1>
+    <p>Mila, Desturi na Utamaduni wa Wahaya</p>
+</header>
+
+<nav>
+    <a href="HOME.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+    <a href="contact.html">CONTACT</a>
+     <a href="historia.html">OTHER</a>
+</nav>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+<h2><u>MAKABILA</u></h2>
+
+<ul>
+    <li><a href="wachaga.html">Wachaga</a></li>
+    <li><a href="wasukuma.html">Wasukuma</a></li>
+    <li><a href="wamaasai.html">Wamaasai</a></li>
+    <li><a href="wamakonde.html">Wamakonde</a></li>
+    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+    <li><a href="wasafwa.html">Wasafwa</a></li>
+    <li><a href="wandali.html">Wandali</a></li>
+    <li><a href="wakinga.html">Wakinga</a></li>
+    <li><a href="wazaramo.html">Wazaramo</a></li>
+    <li><a href="wahehe.html">Wahehe</a></li>
+</ul>
+
+</aside>
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+<h2>Historia ya Wahaya</h2>
+<img src="ha.jpg">
+<p>
+Wahaya ni moja ya makabila ya kale katika eneo la Kagera. Historia yao
+inaonyesha jamii iliyojengwa kwenye ufalme wa jadi, kilimo na mshikamano wa familia.
+Walikuwa na falme ndogo ndogo zilizoongozwa na Omukama (mfalme wa jadi),
+ambapo kila eneo lilikuwa na mfumo wake wa uongozi.
+</p>
+
+<p>
+Kabla ya ukoloni, Wahaya walitegemea sana kilimo cha ndizi, maharage na ufugaji
+wa ng’ombe. Baada ya muda, kahawa ikawa zao kuu la biashara lililowaunganisha
+na masoko ya kimataifa.
+</p>
+
+<h2>Makazi ya Wahaya</h2>
+<p><img src="ha1.jpg">
+Wahaya huishi katika makazi ya vijijini yenye mashamba ya ndizi yaliyozunguka nyumba.
+Nyumba zao za jadi zilijengwa kwa udongo na nyasi, lakini leo nyingi ni za kisasa
+lakini bado zimezungukwa na bustani za ndizi.
+</p>
+
+<h2>Vyakula vya Wahaya</h2>
+<img src="ha2.jpg">
+<ul>
+    <li>Ndizi za kupikwa (matoke) – chakula kikuu</li>
+    <li>Ugali wa mahindi</li>
+    <li>Maharage</li>
+    <li>Mchuzi wa nyama na samaki wa Ziwa Victoria</li>
+    <li>Maziwa na bidhaa zake</li>
+</ul>
+
+<h2>Lugha ya Wahaya</h2>
+<p>
+Wahaya huzungumza lugha ya Kihaya, ambayo ni moja ya lugha za Kibantu.
+Lugha hii hutumika katika mawasiliano ya kila siku pamoja na Kiswahili ambacho
+ndicho lugha ya taifa.
+</p>
+
+<h2>Ngoma na Utamaduni</h2>
+<p><img src="ha4.jpg">
+Ngoma za Wahaya hutumika kwenye sherehe kama harusi, mavuno na matambiko.
+Ngoma hizi huambatana na nyimbo za jadi zinazofundisha maadili na historia ya jamii.
+</p>
+
+<h2>Mavazi ya Wahaya</h2>
+<p><img src="ha5.jpg">
+Kihistoria Wahaya walivaa ngozi na vitambaa vya asili. Leo wanavaa mavazi ya kisasa,
+lakini kwenye sherehe hutumia kitenge na mavazi ya kitamaduni yenye mapambo.
+</p>
+
+<h2>Dini na Imani</h2>
+
+<p>
+Kabla ya kuenea kwa Ukristo na Uislamu, Wahaya waliamini katika Mungu pamoja
+na mizimu ya mababu. Walifanya ibada na tambiko mbalimbali kwa ajili ya
+kuomba mvua, mavuno mazuri, afya njema na ulinzi wa familia na jamii.
+</p>
+
+<p>
+Siku hizi, Wahaya wengi ni Wakristo, huku wengine wakiwa Waislamu.
+Hata hivyo, baadhi ya mila na desturi za jadi bado zinaendelea kuheshimiwa
+kama sehemu ya urithi wao wa kitamaduni.
+</p>
+
+</div>
+
+</div>
+
+<!-- BUTTONS -->
+<div class="buttons">
+    <a href="wachaga.html" class="btn">⬅ BACK</a>
+    <a href="wasukuma.html" class="btn">NEXT ➡</a>
+</div>
+
+<footer>
+    <p>&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.</p>
+</footer>
+
+</body>
+</html>

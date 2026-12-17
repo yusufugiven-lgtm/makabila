@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wakinga - Makabila ya Tanzania</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    line-height:1.8;
+}
+
+/* HEADER */
+header{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+/* NAVIGATION */
+nav{
+    background:#222;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    display:inline-block;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#006400;
+}
+
+/* PAGE LAYOUT */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+    display:flex;
+    gap:20px;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:250px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    height:fit-content;
+}
+
+.sidebar h2{
+    text-align:center;
+    color:white;
+    margin-bottom:15px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin:10px 0;
+}
+
+.sidebar ul li a{
+    display:block;
+    text-decoration:none;
+    color:white;
+    padding:10px;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.sidebar ul li a:hover{
+    background:#006400;
+    color:white;
+}
+.sidebar{
+    width:260px;
+    background: green;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    padding:20px;
+    height:fit-content;
+
+    position: sticky;
+    top: 20px;
+}
+
+/* MAIN CONTENT */
+.main-content{
+    flex:1;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.main-content img{
+    width:70%;
+    max-width:500px;
+    height:300px;
+    object-fit:cover;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.main-content img:hover{
+    transform:scale(1.05);
+}
+
+h2{
+    color:#006400;
+    text-align:center;
+    margin-top:20px;
+}
+
+p{
+    text-align:center;
+    margin-top:10px;
+}
+
+ul{
+    margin-top:10px;
+    padding-left:25px;
+}
+
+/* BUTTONS */
+.buttons{
+    text-align:center;
+    margin:30px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#006400;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:5px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#004d00;
+}
+
+/* FOOTER */
+footer{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.container{
+    flex-direction:column;
+}
+
+.sidebar{
+    width:100%;
+}
+
+.main-content img{
+    width:100%;
+    height:auto;
+}
+
+nav a{
+    display:block;
+    border-bottom:1px solid #444;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>KABILA LA WAKINGA</h1>
+    <p>Mila na Desturi za Wakinga</p>
+</header>
+
+<nav>
+    <a href="HOME.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+    <a href="contact.html">CONTACT</a>
+     <a href="historia.html">OTHER</a>
+</nav>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+<h2><u>MAKABILA</u></h2>
+
+<ul>
+    <li><a href="wachaga.html">Wachaga</a></li>
+    <li><a href="wahaya.html">Wahaya</a></li>
+    <li><a href="wasukuma.html">Wasukuma</a></li>
+    <li><a href="wamaasai.html">Wamaasai</a></li>
+    <li><a href="wamakonde.html">Wamakonde</a></li>
+    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+    <li><a href="wasafwa.html">Wasafwa</a></li>
+    <li><a href="wandali.html">Wandali</a></li>
+    <li><a href="wakinga.html">Wakinga</a></li>
+    <li><a href="wazaramo.html">Wazaramo</a></li>
+    <li><a href="wangoni.html">Wangoni</a></li>
+     <li><a href="wahehe.html">wahehe</a></li>
+</ul>
+
+</aside>
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+    <h2>Historia ya Wakinga</h2>
+
+<img src="wakinga11.jpg" alt="Wakinga">
+
+<p>
+Wakinga ni kabila linalopatikana zaidi katika Mkoa wa Njombe, hasa Wilaya ya Makete na maeneo ya milimani yenye hali ya hewa ya baridi. Jamii hii inajulikana kwa bidii kubwa katika kazi, mshikamano wa kijamii na ustaarabu wa maisha ya milimani.
+</p>
+
+<p>
+Kwa historia ya mdomo, Wakinga walihamia maeneo ya milima ya Kusini mwa Tanzania kwa makundi mbalimbali wakitafuta ardhi yenye rutuba na usalama. Baada ya muda walijenga jamii imara zilizoongozwa na viongozi wa mila na koo.
+</p>
+<img src="wakinga12.jpg" alt="Wakinga">
+<p>
+Kwa karne nyingi, Wakinga wamekuwa wakijulikana kwa kilimo cha mazao ya milimani, ufugaji wa mifugo midogo na biashara kati yao na jamii jirani kama Wasafwa na Wanyakyusa. Leo hii, wengi wao wanaendelea kuishi maeneo ya asili huku wengine wakihamia mijini kwa elimu na kazi.
+</p>
+
+<!-- MILA NA DESTURI -->
+<h2>Mila na Desturi</h2>
+<img src="wakinga13.jpg" alt="Wakinga">
+<p>
+Jamii ya Wakinga huheshimu sana wazee na viongozi wa ukoo. Wazee walikuwa washauri wakuu katika familia na jamii, wakisimamia maadili na utatuzi wa migogoro.
+</p>
+
+<p>
+Katika ndoa, mahari ilitolewa kwa familia ya binti kama ishara ya heshima na kuimarisha uhusiano wa koo mbili. Harusi zilifanyika kwa sherehe, nyimbo na ngoma za jadi.
+</p>
+
+<p>
+Watoto walifundishwa kazi za kilimo, ufugaji, heshima na uwajibikaji tangu wakiwa wadogo. Mila hizi zimeendelea kurithishwa hadi leo.
+</p>
+
+<!-- MAVAZI YA JADI -->
+<h2>Mavazi ya Jadi</h2>
+
+<img src="wakinga1.jpg" alt="Mavazi ya Wakinga">
+
+<p>
+Hapo zamani Wakinga walivaa mavazi ya ngozi za wanyama na baadaye vitambaa vya asili. Leo hii, katika sherehe za kitamaduni huvaa mavazi maalumu yanayoonyesha utambulisho wao wa kitamaduni.
+</p>
+<h2>Ngoma za Jadi</h2>
+
+<img src="wakinga14.jpg" alt="Ngoma za Wakinga">
+
+<p>
+Ngoma za jadi za Wakinga huchezwa wakati wa harusi, sherehe za mavuno, mapokezi ya wageni na matukio ya kijamii. Ngoma hizi huambatana na nyimbo za asili, vigelegele na midundo ya ngoma za ngozi.
+</p>
+
+<!-- VYAKULA VYA JADI -->
+<h2>Vyakula vya Jadi</h2>
+
+<img src="wakinga15.jpg" alt="Vyakula vya Wakinga">
+
+<p>
+Vyakula vya Wakinga hutokana na mazao ya milimani wanayolima. Baadhi ya vyakula maarufu ni:
+</p>
+
+<ul>
+    <li>Ugali wa mahindi</li>
+    <li>Viazi mviringo na viazi vitamu</li>
+    <li>Maharage</li>
+    <li>Mboga za majani</li>
+    <li>Mahindi ya kuchoma au kuchemsha</li>
+</ul>
+
+<!-- SHUGHULI ZA KIUCHUMI -->
+<h2>Shughuli za Kiuchumi</h2>
+
+<img src="wakinga17.jpg" alt="Kilimo cha Wakinga">
+
+<p>
+Wakinga hujishughulisha zaidi na kilimo na ufugaji. Mazao makuu ni mahindi, viazi, ngano na maharage. Pia hufuga ng'ombe, mbuzi na kuku kwa ajili ya chakula na biashara.
+</p>
+
+<!-- MAKAZI YA JADI -->
+<h2>Makazi ya Jadi</h2>
+
+<img src="wakinga.jpg" alt="Makazi ya Wakinga">
+
+<p>
+Zamani Wakinga walijenga nyumba za udongo na nyasi kutokana na hali ya baridi ya milimani. Siku hizi wengi hutumia nyumba za kisasa za bati na matofali.
+</p>
+
+<!-- ZANA ZA KILIMO -->
+<h2>Zana za Kilimo</h2>
+
+<img src="wakinga6.jpg" alt="Zana za kilimo">
+
+<p>
+Wakinga hutumia zana za kilimo kama jembe, panga, shoka na mundu katika shughuli zao za kilimo na ufugaji.
+</p>
+<h2>Dini na Imani</h2>
+
+<img src="wakinga.jpg" alt="Wakinga">
+
+<p>
+Kabla ya kuenea kwa Ukristo na Uislamu, Wakinga waliamini katika Mungu pamoja na mizimu ya mababu. Walifanya tambiko na ibada mbalimbali kwa ajili ya kuomba mvua, mavuno mazuri, afya njema na ulinzi wa jamii.
+</p>
+
+<p>
+Kwa sasa, Wakinga wengi ni Wakristo, huku wengine wakiwa Waislamu. Hata hivyo, baadhi ya mila na desturi za jadi bado zinaendelea kuheshimiwa kama sehemu ya urithi wao wa kitamaduni.
+</p>
+
+</div>
+<!-- MWISHO WA MAIN CONTENT -->
+
+</div>
+<!-- MWISHO WA CONTAINER -->
+
+<!-- BUTTONS -->
+<div class="buttons">
+    <a href="wasafwa.html" class="btn">⬅ BACK</a>
+    <a href="HOME.html" class="btn">NEXT ➡</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.</p>
+</footer>
+
+</body>
+</html>

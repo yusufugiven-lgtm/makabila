@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+
+<title>About - Makabila ya Tanzania</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    line-height:1.8;
+}
+
+
+header{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:35px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* TOP NAVIGATION */
+.top-nav{
+    background:#222;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.top-nav a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.top-nav a:hover{
+    background:#006400;
+}
+
+/* CONTAINER */
+.container{
+    display:flex;
+    width:95%;
+    margin:20px auto;
+    gap:20px;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:260px;
+    background: green;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    padding:20px;
+    height:fit-content;
+}
+
+.sidebar h2{
+    text-align:center;
+    color: white;
+    margin-bottom:15px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin:10px 0;
+}
+
+.sidebar ul li a{
+    display:block;
+    text-decoration:none;
+    color: white;
+    padding:10px;
+    border-radius:5px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.sidebar ul li a:hover{
+    background:#006400;
+    color:white;
+}
+.sidebar{
+    width:260px;
+    background: green;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    padding:20px;
+    height:fit-content;
+
+    position: sticky;
+    top: 20px;
+}
+
+/* MAIN CONTENT */
+
+.main-content{
+    flex:1;
+    background:white;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    padding:30px;
+}
+
+.main-content h2{
+    color:#006400;
+    margin-top:20px;
+    text-align:center;
+}
+
+.main-content p{
+    text-align:justify;
+    margin-top:10px;
+}
+
+.main-content img{
+    width:100%;
+    max-width:700px;
+    height:350px;
+    object-fit:cover;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.main-content img:hover{
+    transform:scale(1.03);
+}
+
+/* BUTTON */
+
+.btn{
+    display:inline-block;
+    background:#006400;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:5px;
+    margin-top:20px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#004d00;
+}
+
+/* FOOTER */
+
+footer{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.container{
+    flex-direction:column;
+}
+
+.sidebar{
+    width:100%;
+}
+
+.top-nav{
+    flex-direction:column;
+}
+
+.top-nav a{
+    border-bottom:1px solid #444;
+}
+
+.main-content img{
+    width:100%;
+    height:auto;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>ABOUT US</h1>
+
+<p>
+Karibu kwenye mfumo wa Makabila ya Tanzania unaotoa taarifa kuhusu historia,
+utamaduni, makumbusho na vivutio vya kitamaduni nchini Tanzania.
+</p>
+
+</header>
+
+<!-- TOP NAVIGATION -->
+
+<nav class="top-nav">
+
+<a href="HOME.html">HOME</a>
+
+<a href="about.html">ABOUT</a>
+
+<a href="gallery.html">GALLERY</a>
+
+<a href="contact.html">CONTACT</a>
+ <a href="historia.html">OTHER</a>
+</nav>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<h2><u>MAKABILA</u></h2>
+
+<ul>
+    <li><a href="wachaga.html">Wachaga</a></li>
+    <li><a href="wahaya.html">Wahaya</a></li>
+    <li><a href="wasukuma.html">Wasukuma</a></li>
+    <li><a href="wahehe.html">Wahehe</a></li>
+    <li><a href="wangoni.html">Wangoni</a></li>
+    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+    <li><a href="wamakonde.html">Wamakonde</a></li>
+    <li><a href="wandali.html">Wandali</a></li>
+    <li><a href="wasafwa.html">Wasafwa</a></li>
+    <li><a href="wakinga.html">Wakinga</a></li>
+    <li><a href="wazaramo.html">Wazaramo</a></li>
+</ul>
+
+</aside>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+
+<h2 id="history">Karibu Makabila ya Tanzania</h2>
+
+<p>
+
+Makabila ya Tanzania ni tovuti inayolenga kutangaza urithi wa kitamaduni wa
+Tanzania. Kupitia tovuti hii utaweza kujifunza historia ya makabila mbalimbali,
+lugha zao, vyakula vya asili, mavazi, ngoma za jadi pamoja na maeneo muhimu ya
+makumbusho yanayohifadhi historia ya taifa letu.
+
+</p>
+<h2 id="museum">Makumbusho ya Taifa na Nyumba ya Utamaduni</h2>
+
+<img src="98.jpg" alt="Makumbusho ya Taifa">
+
+<p>
+Makumbusho ya Taifa la Tanzania yapo katikati ya Jiji la Dar es Salaam.
+Makumbusho haya yanatunza historia ya Tanzania kuanzia enzi za kale hadi
+kipindi cha uhuru. Wageni wanaweza kuona mabaki ya kale, silaha za jadi,
+vifaa vya uwindaji, mavazi ya makabila mbalimbali, ramani za kihistoria,
+pamoja na sanaa za kitamaduni.
+</p>
+
+<p>
+Ndani ya makumbusho haya pia kuna maktaba, ukumbi wa maonesho, sehemu za
+kujifunzia historia pamoja na duka la kuuza zawadi mbalimbali za
+kitamaduni.
+</p>
+
+<hr><br>
+
+<h2>Village Museum (Kijiji cha Makumbusho)</h2>
+
+<img src="99.jpg" alt="Village Museum">
+
+<p>
+Kijiji cha Makumbusho kilichopo Bagamoyo Road, Dar es Salaam kina nyumba za
+jadi zinazowakilisha makabila mbalimbali ya Tanzania. Wageni wanaweza
+kutembelea nyumba hizo na kujifunza namna watu walivyoishi zamani.
+</p>
+
+<p>
+Pia huandaliwa maonesho ya ngoma za asili, utengenezaji wa vikapu,
+uchongaji wa vinyago na shughuli nyingine za kitamaduni kila wiki.
+</p>
+
+<hr><br>
+
+<h2>Olduvai Gorge Museum</h2>
+
+<img src="od.jpg" alt="Olduvai Gorge">
+
+<p>
+Makumbusho ya Olduvai Gorge yaliyopo Ngorongoro yanajulikana duniani kwa
+historia ya mabaki ya mwanadamu wa kale yaliyogunduliwa na watafiti.
+Makumbusho haya yanaonesha historia ya mwanadamu, visukuku na zana za mawe
+zilizotumiwa maelfu ya miaka iliyopita.
+</p>
+
+<hr><br>
+
+<h2 id="gift">Zawadi za Kitamaduni</h2>
+
+<img src="08.jpg" alt="Zawadi za Kitamaduni">
+
+<p>
+Baada ya kutembelea makumbusho unaweza kununua zawadi mbalimbali kama
+kumbukumbu za safari yako.
+</p>
+
+<ul>
+
+<li>🪵 Vinyago vya mbao</li>
+
+<li>🧺 Vikapu vya asili</li>
+
+<li>📿 Shanga za Kimaasai</li>
+
+<li>👕 Vitenge na Khanga</li>
+
+<li>🎨 Michoro ya Tingatinga</li>
+
+<li>☕ Kahawa ya Tanzania</li>
+
+<li>🍃 Chai ya Tanzania</li>
+
+<li>📚 Vitabu vya Historia</li>
+
+<li>🧲 Fridge Magnets</li>
+
+<li>👜 Mikoba ya kitamaduni</li>
+
+<li>🎁 Sanamu za asili</li>
+
+</ul>
+
+<hr><br>
+
+<h2 id="location">Mahali zilipo Makumbusho</h2>
+<h3>📍 Mahali Ilipo</h3>
+
+<iframe
+src="https://maps.google.com/maps?q=National%20Museum%20and%20House%20of%20Culture%20Dar%20es%20Salaam&t=&z=15&ie=UTF8&iwloc=&output=embed"
+width="100%"
+height="350"
+style="border:0;border-radius:10px;"
+allowfullscreen=""
+loading="lazy">
+</iframe>
+
+
+<hr><br>
+
+<h2 id="transport">Jinsi ya Kufika</h2>
+
+<img src="usa.png" alt="Usafiri">
+
+<p>
+
+Unaweza kufika kwenye makumbusho kwa kutumia:
+
+</p>
+
+<ul>
+
+<li>🚗 Gari binafsi</li>
+
+<li>🚕 Taxi</li>
+
+<li>🚌 Daladala</li>
+
+<li>🏍 Bajaji au Bodaboda</li>
+
+<li>🚌 Mabasi ya mikoani (kwa wanaotoka nje ya mkoa)</li>
+
+</ul>
+
+<p>
+
+Makumbusho mengi yana mabango yanayoonyesha njia ya kuingia pamoja na sehemu
+maalumu za maegesho ya magari.
+
+</p>
+
+<br><br>
+
+<h2 id="contact">Mawasiliano</h2>
+
+<p>
+Kwa maelezo zaidi kuhusu makumbusho na utalii wa kitamaduni nchini Tanzania,
+unaweza kuwasiliana nasi kupitia taarifa zifuatazo:
+</p>
+
+<ul>
+
+<li><strong>📧 Email:</strong> yusufugiven@gmail.com</li>
+
+<li><strong>📞 Simu:</strong> +255 753 389 563</li>
+
+<li><strong>🌐 Website:</strong> www.makabilayatanzania.co.tz</li>
+
+<li><strong>📍 Ofisi:</strong> Dar es Salaam, Tanzania</li>
+
+</ul>
+
+<br>
+
+<h2>Dhamira Yetu</h2>
+
+<p>
+Tunajitahidi kuhifadhi na kueneza historia, mila, desturi na utamaduni wa
+makabila mbalimbali ya Tanzania kwa kutumia teknolojia ya kisasa.
+Tovuti hii imeandaliwa ili kuwasaidia wanafunzi, watafiti, watalii na jamii
+kwa ujumla kupata taarifa sahihi kuhusu urithi wa kitamaduni wa Tanzania.
+</p>
+
+<br>
+
+<div style="text-align:center;">
+
+<a href="HOME.html" class="btn">🏠 HOME</a>
+
+<a href="gallery.html" class="btn">🖼 GALLERY</a>
+
+<a href="contact.html" class="btn">📞 CONTACT</a>
+
+</div>
+
+</div>
+
+
+
+</div>
+
+
+<footer>
+
+<p>&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.</p>
+
+<p>
+Imeandaliwa kwa ajili ya kujifunza historia, mila na desturi za makabila ya
+Tanzania pamoja na kutangaza urithi wa utamaduni wa Taifa.
+</p>
+
+</footer>
+
+</body>
+</html>

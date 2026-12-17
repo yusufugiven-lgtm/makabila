@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+
+/* HEADER */
+header{
+    background:green;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
+nav{
+background:green;
+position:sticky;
+top:0;
+
+}
+
+nav ul{
+list-style:none;
+display:flex;
+justify-content:center;
+}
+
+nav ul li{
+position:relative;
+}
+
+nav ul li a{
+display:block;
+padding:18px 22px;
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav ul li a:hover{
+background:#006400;
+}
+.dropdown-content{
+display:none;
+position:absolute;
+background:white;
+min-width:220px;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+.dropdown-content li{
+display:block;
+}
+
+.dropdown-content li a{
+color:black;
+padding:10px;
+}
+
+.dropdown-content li a:hover{
+background:green;
+color:white;
+}
+
+.dropdown:hover .dropdown-content{
+display:block;
+}
+/* GALLERY GRID */
+.gallery{
+     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:25px;
+    padding:30px;
+    
+}
+
+.gallery img{
+    width:400px;
+    height:350px;
+    object-fit:cover;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+
+footer{
+background:#006400;
+color:white;
+text-align:center;
+padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>IMAGE GALLERY</h1>
+    <p>Mkusanyiko wa picha mbalimbali</p>
+</header>
+<nav>
+
+<ul>
+
+<li><a href="HOME.html">HOME</a></li>
+
+<li><a href="about.html">ABOUT</a></li>
+<li><a href="historia.html">OTHER</li>   
+<li class="dropdown">
+<a href="#">TRIBES ▼</a>
+
+<ul class="dropdown-content">
+
+<li><a href="wasukuma.html">Wasukuma</a></li>
+
+<li><a href="wachaga.html">Wachaga</a></li>
+
+<li><a href="wahaya.html">Wahaya</a></li>
+
+<li><a href="wamaasai.html">Wamaasai</a></li>
+
+<li><a href="wamakonde.html">Wamakonde</a></li>
+
+<li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+
+<li><a href="wasafwa.html">Wasafwa</a></li>
+
+<li><a href="wandali.html">Wandali</a></li>
+
+<li><a href="wakinga.html">Wakinga</a></li>
+
+<li><a href="wazaramo.html">Wazaramo</a></li>
+<li><a href="wangoni.html">Wangoni</a></li>
+<li><a href="wahehe.html">wahehe</a></li>
+</ul>
+
+</li>
+
+<li><a href="contact.html">CONTACT</a></li>
+
+</nav>
+
+<div class="gallery">
+    <img src="od1.jpg">
+    <img src="v1.jpg">
+    <img src="od3.jpg">
+    <img src="v8.jpg">
+    <img src="07.jpg">
+    <img src="8.jpg">
+    <img src="9.jpg">
+    <img src="95.jpg">
+    <img src="3.jpg">
+   <img src="5.jpg">
+   <img src="4.jpg">
+    <img src="2.jpg">
+   <img src="1.jpg">
+   <img src="back5.jpg">
+    <img src="wamaaasai.jpg">
+    <img src="wanda12.jpg">
+     <img src="wanda13.jpg">
+     <img src="wanda18.jpg">
+     <img src="wany12.jpg">
+     <img src="mig.jpg">
+     <img src="mp.jpg">
+     <img src="h.jpg">
+     <img src="kaw.jpg">
+     <img src="cha.jpg">
+     <img src="k.jpg">
+     <img src="k1.jpg">
+     <img src="k2.jpg">
+     <img src="wahaya22.jpg">
+     <img src="wahehe.jpg">
+     <img src="wachag.jpg">
+     <img src="wahaya44.jpg">
+     <img src="wahehe2.jpg">
+     <img src="wakinga5.jpg">
+     <img src="wamakonde6.jpg">
+     <img src="wamko.jpg">
+     <img src="wamasaai44.jpg">
+     <img src="wasafwa6.jpg">
+     <img src="wasukuma.jpg">
+     <img src="wasukuma10.jpg">
+     <img src="wazaramo4.jpg">
+     <img src="wasukuma16.jpg">
+     <img src="wazaramo3.jpg">
+     <img src="wazaramo5.jpg">
+     <img src="wazaramo6.jpg">
+     <img src="wazaramo7.jpg">
+     <img src="wazaramo8.jpg">
+     <img src="wazaramo9.jpg">
+</div>
+<footer>
+
+<p>
+© 2026 MAKABILA YA TANZANIA |
+HAKI ZOTE ZIMEHIFADHIWA
+</p>
+</footer>
+</body>
+</html>

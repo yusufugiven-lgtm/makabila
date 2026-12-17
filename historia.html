@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <title>Historical Sites</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f6f9;
+            color: #333;
+            padding: 20px;
+        }
+
+        /* MAIN WRAPPER */
+        .wrapper{
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: green;
+            color: #fff;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        nav{
+            background:#222;
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            padding:15px 20px;
+            display:inline-block;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            background:#006400;
+        }
+
+        /* LAYOUT */
+        .layout{
+            display:flex;
+            gap:20px;
+        }
+
+        .sidebar{
+            width:260px;
+            background:green;
+            border-radius:10px;
+            padding:20px;
+            position: sticky;
+            top: 20px;
+            height: fit-content;
+        }
+
+        .sidebar h2{
+            color:white;
+            text-align:center;
+            margin-bottom:15px;
+        }
+
+        .sidebar ul{
+            list-style:none;
+        }
+
+        .sidebar ul li a{
+            display:block;
+            padding:10px;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        .sidebar ul li a:hover{
+            background:#004d00;
+        }
+
+        /* CONTENT */
+        .content{
+            flex:1;
+        }
+
+        .category-title {
+            font-size: 1.8rem;
+            color: #1e3c72;
+            margin: 30px 0 15px;
+            border-bottom: 3px solid #2a5298;
+            padding-bottom: 8px;
+        }
+
+        .grid {
+            display: table;
+            width: 100%;
+            table-layout: fixed;
+            border-spacing: 20px;
+        }
+
+        .row {
+            display: table-row;
+        }
+
+        .card {
+            display: table-cell;
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .card-img-container img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .location {
+            background: #e1e7f5;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+
+        footer{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+
+        /* RESPONSIVE */
+        @media(max-width:768px){
+            .layout{
+                flex-direction:column;
+            }
+            .sidebar{
+                width:100%;
+                position:static;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <header>
+        <h1>Maeneo ya Kihistoria Tanzania</h1>
+        <p>Urithi wa Taifa</p>
+    </header>
+
+    <nav>
+        <a href="HOME.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="tribes.html">TRIBES</a>
+        <a href="contact.html">CONTACT</a>
+        <a href="gallery.html">GALLERY</a>
+    </nav>
+
+    <div class="layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h2>MAKABILA</h2>
+            <ul>
+                <li><a href="wachaga.html">Wachaga</a></li>
+                <li><a href="wahaya.html">Wahaya</a></li>
+                <li><a href="wasukuma.html">Wasukuma</a></li>
+                <li><a href="wahehe.html">Wahehe</a></li>
+                <li><a href="wangoni.html">Wangoni</a></li>
+                <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+                <li><a href="wahehe.html">wahehe</a></li>
+                <li><a href="wamakonde.html">Wamakonde</a></li>
+                <li><a href="wandali.html">Wandali</a></li>
+                <li><a href="wasafwa.html">Wasafwa</a></li>
+                <li><a href="wakinga.html">Wakinga</a></li>
+                <li><a href="wazaramo.html">Wazaramo</a></li>
+            </ul>
+        </aside>
+        <div class="content">
+    <div class="category-title"> Chimbuko la Binadamu & Akiolojia</div>
+    <div class="grid">
+        <div class="row">
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="old23.jpg">
+                </div>
+                <div class="card-content">
+                    <span class="location">Arusha</span>
+                    <h3>Bonde la Olduvai</h3>
+                    <p>Moja kati ya maeneo muhimu zaidi ya kiakiolojia duniani. Hapa ndipo Dkt. Louis na Mary Leakey walipogundua fuvu la binadamu wa kale (Zinjanthropus) aliyeyoishi mamilioni ya miaka iliyopita.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="isimi2.jpg">
+                </div>
+                <div class="card-content">
+                    <span class="location">Iringa</span>
+                    <h3>Isimila Stone Age Site</h3>
+                    <p>Eneo maarufu lenye zana nyingi za mawe kutoka zama za kale. Linalovutia zaidi ni uwepo wa nguo na nguzo kubwa za asili za udongo zilizosimama zilizotengenezwa kwa mmomonyoko wa udongo.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="micho2.jpg">
+                </div>
+                <div class="card-content">
+                    <span class="location">Dodoma</span>
+                    <h3>Michoro ya Kondoa Irangi</h3>
+                    <p>Mapango yaliyopo kwenye miamba yenye michoro ya kale ya miambani iliyochorwa kwa rangi nyekundu na nyeupe na wawindaji wa zamani, ikionesha maisha yao na wanyama wa kale.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="category-title">Magofu ya Pwani & Miji ya Kale</div>
+    <div class="grid">
+        <div class="row">
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="kilwa2.jpg" alt="Kilwa Kisiwani">
+                </div>
+                <div class="card-content">
+                    <span class="location">Lindi</span>
+                    <h3>Kilwa Kisiwani & Songo Mnara</h3>
+                    <p>Mji mkuu wa kibiashara wa kale wa Waswahili uliokuwa na nguvu kubwa ya kiuchumi Bahari ya Hindi. Unajumuisha magofu ya Msikiti Mkuu na Ikulu ya kifahari ya Husuni Kubwa.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="bagamoy.jpg" alt="Bagamoyo">
+                </div>
+                <div class="card-content">
+                    <span class="location">Pwani</span>
+                    <h3>Mji Mkongwe wa Bagamoyo</h3>
+                    <p>Kituo kikuu cha biashara ya watumwa na pembe za ndovu katika karne ya 18 na 19. Pia ni lango kuu la kihistoria walilopita wamisionari na wagunduzi wa kwanza wa Kizungu kuelekea bara.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="ston.jpg" alt="Stone Town">
+                </div>
+                <div class="card-content">
+                    <span class="location">Zanzibar</span>
+                    <h3>Mji Mkongwe (Stone Town)</h3>
+                    <p>Mji wa kihistoria ulio hai wenye usanifu wa kipekee unaochanganya tamaduni za Kiarabu, Kihindi, Kiafrika na Kizungu. Maarufu kwa majengo kama House of Wonders na soko la kale la watumwa.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="category-title"> Utawala wa Ndani & Urithi Mwengine</div>
+    <div class="grid">
+        <div class="row">
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="chief.jpg" alt="Kalenga">
+                </div>
+                <div class="card-content">
+                    <span class="location">Iringa</span>
+                    <h3>Kalenga (Ngome ya Mkwawa)</h3>
+                    <p>Makao makuu ya Chifu Mkwawa wa Wahehe, ambapo aliongoza mapambano ya kihistoria na ya kijasiri dhidi ya utawala wa kikoloni wa Wajerumani mwishoni mwa karne ya 19.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="kigom.jpg" alt="Ujiji">
+                </div>
+                <div class="card-content">
+                    <span class="location">Kigoma</span>
+                    <h3>Ujiji (Livingstone Site)</h3>
+                    <p>Mji mkongwe kwenye kingo za Ziwa Tanganyika. Ni mahali pa kihistoria ambapo mtafiti Dkt. David Livingstone alikutana na Henry Morton Stanley mwaka 1871 baada ya kupotea kwa muda mrefu.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="makumb1.jpg" alt="Kimondo cha Mbozi">
+                </div>
+                <div class="card-content">
+                    <span class="location">Mbeya</span>
+                    <h3>Kimondo cha Mbozi</h3>
+                    <p>Kituo cha kipekee cha urithi wa asili na anga. Ni moja kati ya vimondo vikubwa zaidi vya chuma vilivyowahi kuanguka duniani kutoka angani, kikiwa na uzito wa takriban tani 12.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   <footer>
+    &copy; 2026 Makabila ya Tanzania 
+</footer>
+</div>
+
+</body>
+</html>

@@ -1,8 +1,17 @@
+
 <!DOCTYPE html>
 <html lang="sw">
 <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>About - Makabila ya Tanzania</title>
+<title>About Us | Makabila ya Tanzania</title>
+
+<meta name="description" content="Jifunze historia, mila, desturi na utamaduni wa makabila mbalimbali ya Tanzania.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 
@@ -11,73 +20,112 @@
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+    scroll-padding-top:100px;
 }
 
 body{
-    background:#f5f5f5;
+    font-family:'Poppins',sans-serif;
+    background:#f4f7f4;
+    color:#333;
     line-height:1.8;
 }
 
-
+/* HEADER */
 header{
-    background:#006400;
+    background:linear-gradient(135deg,#003d20,#008037,#14532d);
     color:white;
     text-align:center;
-    padding:25px;
+    padding:65px 20px;
+    position:relative;
+    overflow:hidden;
+}
+
+header:before{
+    content:"";
+    position:absolute;
+    width:300px;
+    height:300px;
+    border:2px solid rgba(255,255,255,.12);
+    border-radius:50%;
+    top:-150px;
+    right:-50px;
 }
 
 header h1{
-    font-size:35px;
+    font-size:42px;
+    font-weight:800;
+    letter-spacing:2px;
+    position:relative;
 }
 
 header p{
-    margin-top:10px;
-    font-size:18px;
+    max-width:850px;
+    margin:15px auto 0;
+    font-size:16px;
+    color:#e5ffe9;
+    position:relative;
 }
 
-/* TOP NAVIGATION */
+/* NAVBAR */
 .top-nav{
-    background:#222;
+    background:#101c16;
     display:flex;
     justify-content:center;
     flex-wrap:wrap;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
 }
 
 .top-nav a{
     color:white;
     text-decoration:none;
-    padding:15px 20px;
+    padding:17px 22px;
+    font-size:14px;
+    font-weight:600;
     transition:.3s;
-    font-weight:bold;
 }
 
-.top-nav a:hover{
-    background:#006400;
+.top-nav a:hover,
+.top-nav a.active{
+    background:#008037;
+    color:#fff;
 }
 
-/* CONTAINER */
+/* PAGE CONTAINER */
 .container{
     display:flex;
     width:95%;
-    margin:20px auto;
-    gap:20px;
+    max-width:1450px;
+    margin:35px auto;
+    gap:25px;
+    align-items:flex-start;
 }
 
 /* SIDEBAR */
 .sidebar{
-    width:260px;
-    background: green;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
-    padding:20px;
-    height:fit-content;
+    width:265px;
+    min-width:265px;
+    background:linear-gradient(160deg,#064e2b,#08763c);
+    border-radius:15px;
+    padding:23px 18px;
+    box-shadow:0 8px 25px rgba(0,0,0,.12);
+    position:sticky;
+    top:85px;
 }
 
 .sidebar h2{
+    color:#ffd700;
     text-align:center;
-    color: white;
-    margin-bottom:15px;
+    font-size:20px;
+    margin-bottom:20px;
+    padding-bottom:12px;
+    border-bottom:2px solid rgba(255,255,255,.2);
 }
 
 .sidebar ul{
@@ -85,198 +133,378 @@ header p{
 }
 
 .sidebar ul li{
-    margin:10px 0;
+    margin:7px 0;
 }
 
 .sidebar ul li a{
     display:block;
+    color:white;
     text-decoration:none;
-    color: white;
-    padding:10px;
-    border-radius:5px;
+    padding:11px 13px;
+    border-radius:8px;
+    font-size:14px;
+    font-weight:500;
     transition:.3s;
-    font-weight:bold;
 }
 
 .sidebar ul li a:hover{
-    background:#006400;
-    color:white;
-}
-.sidebar{
-    width:260px;
-    background: green;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
-    padding:20px;
-    height:fit-content;
-
-    position: sticky;
-    top: 20px;
+    background:#ffd700;
+    color:#064e2b;
+    padding-left:22px;
 }
 
 /* MAIN CONTENT */
-
 .main-content{
     flex:1;
+    min-width:0;
     background:white;
-    border-radius:10px;
-    box-shadow:0 0 10px rgba(0,0,0,.2);
-    padding:30px;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 8px 30px rgba(0,0,0,.07);
 }
 
 .main-content h2{
-    color:#006400;
-    margin-top:20px;
+    color:#006b35;
+    font-size:25px;
     text-align:center;
+    margin:25px 0 15px;
+    font-weight:700;
+}
+
+.main-content h2:first-child{
+    margin-top:0;
+}
+
+.main-content h3{
+    color:#08763c;
+    margin:15px 0;
 }
 
 .main-content p{
     text-align:justify;
-    margin-top:10px;
+    margin:12px 0;
+    font-size:15px;
 }
 
 .main-content img{
     width:100%;
-    max-width:700px;
+    max-width:750px;
     height:350px;
     object-fit:cover;
     display:block;
-    margin:20px auto;
-    border-radius:10px;
-    box-shadow:0 4px 8px rgba(0,0,0,.3);
+    margin:22px auto;
+    border-radius:13px;
+    box-shadow:0 7px 20px rgba(0,0,0,.16);
     transition:.4s;
 }
 
 .main-content img:hover{
-    transform:scale(1.03);
+    transform:scale(1.015);
 }
 
-/* BUTTON */
+/* SECTION */
+.section{
+    padding:20px 0;
+    border-bottom:1px solid #e5e5e5;
+}
+
+/* CULTURAL LIST */
+.main-content ul{
+    padding-left:25px;
+    margin:15px 0;
+}
+
+.main-content ul li{
+    margin:8px 0;
+}
+
+/* MAP */
+.map-container{
+    overflow:hidden;
+    border-radius:14px;
+    box-shadow:0 5px 18px rgba(0,0,0,.12);
+    margin:20px 0;
+}
+
+.map-container iframe{
+    width:100%;
+    height:380px;
+    border:0;
+    display:block;
+}
+
+/* CONTACT CARD */
+.contact-card{
+    background:#f0f8f2;
+    border-left:5px solid #008037;
+    border-radius:10px;
+    padding:20px;
+    margin-top:20px;
+}
+
+.contact-card ul{
+    list-style:none;
+    padding:0;
+}
+
+.contact-card li{
+    margin:12px 0;
+    overflow-wrap:anywhere;
+}
+
+.contact-card a{
+    color:#006b35;
+    text-decoration:none;
+}
+
+.contact-card a:hover{
+    text-decoration:underline;
+}
+
+/* BUTTONS */
+.buttons{
+    text-align:center;
+    margin:35px 0 10px;
+}
 
 .btn{
     display:inline-block;
-    background:#006400;
+    background:#008037;
     color:white;
     text-decoration:none;
-    padding:12px 25px;
-    border-radius:5px;
-    margin-top:20px;
+    padding:12px 23px;
+    border-radius:8px;
+    margin:6px;
+    font-weight:600;
+    font-size:14px;
     transition:.3s;
 }
 
 .btn:hover{
-    background:#004d00;
+    background:#004d26;
+    transform:translateY(-3px);
 }
 
 /* FOOTER */
-
 footer{
-    background:#006400;
+    background:#101c16;
     color:white;
     text-align:center;
-    padding:20px;
-    margin-top:30px;
+    padding:35px 20px;
+    margin-top:40px;
+}
+
+footer h3{
+    color:#ffd700;
+    margin-bottom:10px;
+}
+
+footer p{
+    font-size:13px;
+    margin:7px 0;
+    color:#ddd;
+}
+
+/* BACK TO TOP */
+.back-top{
+    position:fixed;
+    bottom:22px;
+    right:22px;
+    background:#008037;
+    color:white;
+    text-decoration:none;
+    padding:12px 16px;
+    border-radius:50%;
+    font-size:20px;
+    box-shadow:0 4px 12px rgba(0,0,0,.2);
+    z-index:999;
+    transition:.3s;
+}
+
+.back-top:hover{
+    background:#004d26;
+    transform:translateY(-4px);
 }
 
 /* RESPONSIVE */
+@media(max-width:900px){
 
-@media(max-width:768px){
+    .container{
+        width:94%;
+    }
 
-.container{
-    flex-direction:column;
+    .sidebar{
+        width:230px;
+        min-width:230px;
+    }
+
+    .main-content{
+        padding:23px;
+    }
+
 }
 
-.sidebar{
-    width:100%;
+@media(max-width:700px){
+
+    header{
+        padding:45px 15px;
+    }
+
+    header h1{
+        font-size:29px;
+    }
+
+    header p{
+        font-size:14px;
+    }
+
+    .top-nav{
+        position:relative;
+    }
+
+    .top-nav a{
+        padding:12px 14px;
+        font-size:12px;
+    }
+
+    .container{
+        flex-direction:column;
+        width:94%;
+        margin:20px auto;
+    }
+
+    .sidebar{
+        width:100%;
+        min-width:0;
+        position:static;
+    }
+
+    .sidebar ul{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        gap:5px;
+    }
+
+    .sidebar ul li{
+        margin:2px 0;
+    }
+
+    .main-content{
+        width:100%;
+        padding:18px;
+    }
+
+    .main-content h2{
+        font-size:21px;
+    }
+
+    .main-content p{
+        font-size:14px;
+    }
+
+    .main-content img{
+        height:230px;
+    }
+
+    .map-container iframe{
+        height:280px;
+    }
+
 }
 
-.top-nav{
-    flex-direction:column;
-}
+@media(max-width:380px){
 
-.top-nav a{
-    border-bottom:1px solid #444;
-}
+    .sidebar ul{
+        grid-template-columns:1fr;
+    }
 
-.main-content img{
-    width:100%;
-    height:auto;
-}
+    .top-nav a{
+        padding:10px;
+        font-size:11px;
+    }
 
 }
 
 </style>
-
 </head>
 
-<body>
+<body id="top">
 
+<!-- HEADER -->
 <header>
 
 <h1>ABOUT US</h1>
 
 <p>
-Karibu kwenye mfumo wa Makabila ya Tanzania unaotoa taarifa kuhusu historia,
-utamaduni, makumbusho na vivutio vya kitamaduni nchini Tanzania.
+Karibu kwenye mfumo wa Makabila ya Tanzania.
+Jifunze historia, mila, desturi, lugha na utamaduni
+wa makabila mbalimbali nchini Tanzania.
 </p>
 
 </header>
 
-<!-- TOP NAVIGATION -->
-
+<!-- NAVIGATION -->
 <nav class="top-nav">
 
 <a href="index.html">HOME</a>
 
-<a href="about.html">ABOUT</a>
+<a href="about.html" class="active">ABOUT</a>
 
 <a href="gallery.html">GALLERY</a>
 
 <a href="contact.html">CONTACT</a>
- <a href="historia.html">OTHER</a>
+
+<a href="historia.html">OTHER</a>
+
 </nav>
 
+<!-- MAIN CONTAINER -->
 <div class="container">
 
 <!-- SIDEBAR -->
-
 <aside class="sidebar">
 
-<h2><u>MAKABILA</u></h2>
+<h2>MAKABILA</h2>
 
 <ul>
-    <li><a href="wachaga.html">Wachaga</a></li>
-    <li><a href="wahaya.html">Wahaya</a></li>
-    <li><a href="wasukuma.html">Wasukuma</a></li>
-    <li><a href="wahehe.html">Wahehe</a></li>
-    <li><a href="wangoni.html">Wangoni</a></li>
-    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
-    <li><a href="wamakonde.html">Wamakonde</a></li>
-    <li><a href="wandali.html">Wandali</a></li>
-    <li><a href="wasafwa.html">Wasafwa</a></li>
-    <li><a href="wakinga.html">Wakinga</a></li>
-    <li><a href="wazaramo.html">Wazaramo</a></li>
+
+<li><a href="wachaga.html">Wachaga</a></li>
+<li><a href="wahaya.html">Wahaya</a></li>
+<li><a href="wasukuma.html">Wasukuma</a></li>
+<li><a href="wahehe.html">Wahehe</a></li>
+<li><a href="wangoni.html">Wangoni</a></li>
+<li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+<li><a href="wamakonde.html">Wamakonde</a></li>
+<li><a href="wandali.html">Wandali</a></li>
+<li><a href="wasafwa.html">Wasafwa</a></li>
+<li><a href="wakinga.html">Wakinga</a></li>
+<li><a href="wazaramo.html">Wazaramo</a></li>
+
 </ul>
 
 </aside>
 
-<!-- MAIN CONTENT -->
+<!-- CONTENT -->
+<main class="main-content">
 
-<div class="main-content">
+<section class="section">
 
 <h2 id="history">Karibu Makabila ya Tanzania</h2>
 
 <p>
-
 Makabila ya Tanzania ni tovuti inayolenga kutangaza urithi wa kitamaduni wa
 Tanzania. Kupitia tovuti hii utaweza kujifunza historia ya makabila mbalimbali,
 lugha zao, vyakula vya asili, mavazi, ngoma za jadi pamoja na maeneo muhimu ya
 makumbusho yanayohifadhi historia ya taifa letu.
-
 </p>
+
+</section>
+
+<section class="section">
+
 <h2 id="museum">Makumbusho ya Taifa na Nyumba ya Utamaduni</h2>
 
-<img src="98.jpg" alt="Makumbusho ya Taifa">
+<img src="98.jpg" alt="Makumbusho ya Taifa la Tanzania" loading="lazy">
 
 <p>
 Makumbusho ya Taifa la Tanzania yapo katikati ya Jiji la Dar es Salaam.
@@ -288,15 +516,16 @@ pamoja na sanaa za kitamaduni.
 
 <p>
 Ndani ya makumbusho haya pia kuna maktaba, ukumbi wa maonesho, sehemu za
-kujifunzia historia pamoja na duka la kuuza zawadi mbalimbali za
-kitamaduni.
+kujifunzia historia pamoja na duka la kuuza zawadi mbalimbali za kitamaduni.
 </p>
 
-<hr><br>
+</section>
+
+<section class="section">
 
 <h2>Village Museum (Kijiji cha Makumbusho)</h2>
 
-<img src="99.jpg" alt="Village Museum">
+<img src="99.jpg" alt="Kijiji cha Makumbusho" loading="lazy">
 
 <p>
 Kijiji cha Makumbusho kilichopo Bagamoyo Road, Dar es Salaam kina nyumba za
@@ -306,14 +535,16 @@ kutembelea nyumba hizo na kujifunza namna watu walivyoishi zamani.
 
 <p>
 Pia huandaliwa maonesho ya ngoma za asili, utengenezaji wa vikapu,
-uchongaji wa vinyago na shughuli nyingine za kitamaduni kila wiki.
+uchongaji wa vinyago na shughuli nyingine za kitamaduni.
 </p>
 
-<hr><br>
+</section>
+
+<section class="section">
 
 <h2>Olduvai Gorge Museum</h2>
 
-<img src="od.jpg" alt="Olduvai Gorge">
+<img src="od.jpg" alt="Olduvai Gorge Museum" loading="lazy">
 
 <p>
 Makumbusho ya Olduvai Gorge yaliyopo Ngorongoro yanajulikana duniani kwa
@@ -322,11 +553,13 @@ Makumbusho haya yanaonesha historia ya mwanadamu, visukuku na zana za mawe
 zilizotumiwa maelfu ya miaka iliyopita.
 </p>
 
-<hr><br>
+</section>
+
+<section class="section">
 
 <h2 id="gift">Zawadi za Kitamaduni</h2>
 
-<img src="08.jpg" alt="Zawadi za Kitamaduni">
+<img src="08.jpg" alt="Zawadi za kitamaduni Tanzania" loading="lazy">
 
 <p>
 Baada ya kutembelea makumbusho unaweza kununua zawadi mbalimbali kama
@@ -336,78 +569,68 @@ kumbukumbu za safari yako.
 <ul>
 
 <li>🪵 Vinyago vya mbao</li>
-
 <li>🧺 Vikapu vya asili</li>
-
 <li>📿 Shanga za Kimaasai</li>
-
 <li>👕 Vitenge na Khanga</li>
-
 <li>🎨 Michoro ya Tingatinga</li>
-
 <li>☕ Kahawa ya Tanzania</li>
-
 <li>🍃 Chai ya Tanzania</li>
-
 <li>📚 Vitabu vya Historia</li>
-
 <li>🧲 Fridge Magnets</li>
-
 <li>👜 Mikoba ya kitamaduni</li>
-
 <li>🎁 Sanamu za asili</li>
 
 </ul>
 
-<hr><br>
+</section>
+
+<section class="section">
 
 <h2 id="location">Mahali zilipo Makumbusho</h2>
-<h3>📍 Mahali Ilipo</h3>
+
+<h3>📍 National Museum - Dar es Salaam</h3>
+
+<div class="map-container">
 
 <iframe
 src="https://maps.google.com/maps?q=National%20Museum%20and%20House%20of%20Culture%20Dar%20es%20Salaam&t=&z=15&ie=UTF8&iwloc=&output=embed"
-width="100%"
-height="350"
-style="border:0;border-radius:10px;"
-allowfullscreen=""
-loading="lazy">
+allowfullscreen
+loading="lazy"
+referrerpolicy="no-referrer-when-downgrade">
 </iframe>
 
+</div>
 
-<hr><br>
+</section>
+
+<section class="section">
 
 <h2 id="transport">Jinsi ya Kufika</h2>
 
-<img src="usa.png" alt="Usafiri">
+<img src="usa.png" alt="Usafiri wa kufika makumbusho" loading="lazy">
 
 <p>
-
 Unaweza kufika kwenye makumbusho kwa kutumia:
-
 </p>
 
 <ul>
 
 <li>🚗 Gari binafsi</li>
-
 <li>🚕 Taxi</li>
-
 <li>🚌 Daladala</li>
-
 <li>🏍 Bajaji au Bodaboda</li>
-
-<li>🚌 Mabasi ya mikoani (kwa wanaotoka nje ya mkoa)</li>
+<li>🚌 Mabasi ya mikoani</li>
 
 </ul>
 
 <p>
-
 Makumbusho mengi yana mabango yanayoonyesha njia ya kuingia pamoja na sehemu
 maalumu za maegesho ya magari.
-
 </p>
 
-<br><br>
+</section>
+
+<section class="section">
 
 <h2 id="contact">Mawasiliano</h2>
 
@@ -416,19 +639,33 @@ Kwa maelezo zaidi kuhusu makumbusho na utalii wa kitamaduni nchini Tanzania,
 unaweza kuwasiliana nasi kupitia taarifa zifuatazo:
 </p>
 
+<div class="contact-card">
+
 <ul>
 
-<li><strong>📧 Email:</strong> yusufugiven@gmail.com</li>
+<li>📧 <strong>Email:</strong>
+<a href="mailto:yusufugiven@gmail.com">yusufugiven@gmail.com</a>
+</li>
 
-<li><strong>📞 Simu:</strong> +255 753 389 563</li>
+<li>📞 <strong>Simu:</strong>
+<a href="tel:+255753389563">+255 753 389 563</a>
+</li>
 
-<li><strong>🌐 Website:</strong> www.makabilayatanzania.co.tz</li>
+<li>🌐 <strong>Website:</strong>
+www.makabilayatanzania.co.tz
+</li>
 
-<li><strong>📍 Ofisi:</strong> Dar es Salaam, Tanzania</li>
+<li>📍 <strong>Ofisi:</strong>
+Dar es Salaam, Tanzania
+</li>
 
 </ul>
 
-<br>
+</div>
+
+</section>
+
+<section class="section">
 
 <h2>Dhamira Yetu</h2>
 
@@ -436,14 +673,15 @@ unaweza kuwasiliana nasi kupitia taarifa zifuatazo:
 Tunajitahidi kuhifadhi na kueneza historia, mila, desturi na utamaduni wa
 makabila mbalimbali ya Tanzania kwa kutumia teknolojia ya kisasa.
 Tovuti hii imeandaliwa ili kuwasaidia wanafunzi, watafiti, watalii na jamii
-kwa ujumla kupata taarifa sahihi kuhusu urithi wa kitamaduni wa Tanzania.
+kwa ujumla kupata taarifa kuhusu urithi wa kitamaduni wa Tanzania.
 </p>
 
-<br>
+</section>
 
-<div style="text-align:center;">
+<!-- BUTTONS -->
+<div class="buttons">
 
-<a href="HOME.html" class="btn">🏠 HOME</a>
+<a href="index.html" class="btn">🏠 HOME</a>
 
 <a href="gallery.html" class="btn">🖼 GALLERY</a>
 
@@ -451,23 +689,31 @@ kwa ujumla kupata taarifa sahihi kuhusu urithi wa kitamaduni wa Tanzania.
 
 </div>
 
-</div>
-
-
+</main>
 
 </div>
 
-
+<!-- FOOTER -->
 <footer>
 
-<p>&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.</p>
+<h3>MAKABILA YA TANZANIA</h3>
 
 <p>
-Imeandaliwa kwa ajili ya kujifunza historia, mila na desturi za makabila ya
-Tanzania pamoja na kutangaza urithi wa utamaduni wa Taifa.
+Kuhifadhi Historia, Mila, Desturi na Utamaduni wa Taifa Letu.
+</p>
+
+<p>
+&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.
+</p>
+
+<p>
+Imeandaliwa kwa ajili ya kujifunza historia na kutangaza
+urithi wa kitamaduni wa Tanzania.
 </p>
 
 </footer>
+
+<a href="#top" class="back-top" title="Rudi juu">↑</a>
 
 </body>
 </html>

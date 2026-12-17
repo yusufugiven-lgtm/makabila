@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wanyakyusa - Makabila ya Tanzania</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    line-height:1.8;
+    color:#333;
+}
+
+/* HEADER (IMEBAKI KAMA ILIVYO) */
+header{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+/* MENU YA JUU */
+nav{
+    background:#222;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    display:inline-block;
+    padding:15px 20px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#006400;
+}
+
+/* LAYOUT */
+.container{
+    width:90%;
+    max-width:1250px;
+    margin:30px auto;
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+}
+
+/* MENU YA KUSHOTO */
+.sidebar{
+    width:260px;
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    position:sticky;
+    top:20px;
+}
+
+.sidebar h2{
+    color:white;
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin:8px 0;
+}
+
+.sidebar ul li a{
+    display:block;
+    text-decoration:none;
+    color:white;
+    padding:10px;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.sidebar ul li a:hover{
+    background:#006400;
+    color:white;
+}
+.sidebar{
+    width:260px;
+    background: green;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    padding:20px;
+    height:fit-content;
+
+    position: sticky;
+    top: 20px;
+}
+
+/* MAIN CONTENT */
+.main-content{
+    flex:1;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.main-content img{
+    width:70%;
+    max-width:500px;
+    height:280px;
+    object-fit:cover;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.main-content img:hover{
+    transform:scale(1.05);
+}
+
+.main-content h2{
+    color:#006400;
+    text-align:center;
+    margin:25px 0 15px;
+}
+
+.main-content p{
+    text-align:justify;
+    margin-bottom:15px;
+}
+
+.main-content ul{
+    margin-left:30px;
+    margin-top:10px;
+}
+
+.buttons{
+    text-align:center;
+    margin:30px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#006400;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#004d00;
+}
+
+footer{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+@media(max-width:900px){
+
+.container{
+    flex-direction:column;
+}
+
+.sidebar{
+    width:100%;
+    position:static;
+}
+
+.main-content img{
+    width:100%;
+    height:auto;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>KABILA LA WANYAKYUSA</h1>
+<p>Mila na Desturi za Wanyakyusa</p>
+</header>
+
+<nav>
+<a href="HOME.html">HOME</a>
+<a href="makabila.html">MAKABILA</a>
+<a href="contact.html">CONTACT</a>
+ <a href="historia.html">OTHER</a>
+</nav>
+
+<div class="container">
+
+<!-- MENU YA KUSHOTO -->
+<aside class="sidebar">
+
+<h2><u>MAKABILA</u></h2>
+
+<ul>
+<li><a href="wachaga.html">Wachaga</a></li>
+<li><a href="wahaya.html">Wahaya</a></li>
+<li><a href="wahehe.html">Wahehe</a></li>
+<li><a href="wangoni.html">Wangoni</a></li>
+<li><a href="wamaasai.html">Wamaasai</a></li>
+<li><a href="wamakonde.html">Wamakonde</a></li>
+<li><a href="wandali.html">Wandali</a></li>
+<li><a href="wasafwa.html">Wasafwa</a></li>
+<li><a href="wakinga.html">Wakinga</a></li>
+<li><a href="wazaramo.html">Wazaramo</a></li>
+<li><a href="wasukuma.html">Wasukuma</a></li>
+</ul>
+
+</aside>
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+    <h2>Historia ya Wanyakyusa</h2>
+
+
+<p>
+Wanyakyusa ni mojawapo ya makabila makubwa ya jamii za Kibantu nchini Tanzania. Wanaishi hasa katika Mkoa wa Mbeya, hususan Wilaya za Kyela, Rungwe na Busokelo, pamoja na baadhi ya maeneo ya Mkoa wa Songwe. Makazi yao yapo katika maeneo yenye rutuba karibu na Ziwa Nyasa na Safu za Milima ya Livingstone, ambako kuna mvua nyingi na hali nzuri ya kilimo.
+</p>
+
+<p>
+Kwa mujibu wa historia simulizi, mababu wa Wanyakyusa walihamia kusini-magharibi mwa Tanzania mamia ya miaka iliyopita wakitokea maeneo mengine ya Afrika ya Kati na Mashariki. Walivutiwa na ardhi yenye rutuba, maji ya kutosha na hali nzuri ya hewa. Walijenga vijiji vyao karibu na mito na mashamba ili kurahisisha shughuli za kilimo na ufugaji.
+</p>
+
+<p>
+Jamii ya Wanyakyusa ilikuwa na mfumo madhubuti wa uongozi uliokuwa chini ya machifu na wazee wa koo. Machifu walisimamia sheria, usalama wa jamii, ugawaji wa ardhi na utatuzi wa migogoro. Wazee walikuwa washauri wakuu na waliheshimiwa sana kutokana na hekima na uzoefu wao.
+</p>
+
+<p>
+Moja ya mambo yaliyowatofautisha Wanyakyusa na makabila mengi ya Tanzania ni mfumo wao wa kupanga vijiji kulingana na umri wa vijana. Vijana waliokuwa wamefikia utu uzima walihamasishwa kuanzisha makazi mapya chini ya uongozi wa viongozi walioteuliwa. Mfumo huu uliimarisha mshikamano, uwajibikaji na maendeleo ya jamii.
+</p>
+
+<img src="wanya13.jpg" alt="Wanyakyusa">
+<p>
+Kwa karne nyingi Wanyakyusa walifanya biashara na makabila jirani kama Wakinga, Wasafwa, Wandali na Wangonde. Walibadilishana mazao ya kilimo, mifugo, vyombo vya nyumbani na bidhaa nyingine. Kutokana na uzalishaji mkubwa wa mazao, waliweza kujenga uchumi imara uliowasaidia kujitegemea.
+</p>
+
+<p>
+Wakati wa ukoloni wa Wajerumani na baadaye Waingereza, Wanyakyusa waliendelea kujishughulisha na kilimo huku elimu na dini za kisasa zikianza kuenea. Shule, hospitali na makanisa vilianzishwa katika maeneo yao na kuchangia maendeleo ya kijamii na kiuchumi.
+</p>
+
+<p>
+Leo hii Wanyakyusa ni miongoni mwa makabila yanayojulikana kwa juhudi katika kilimo cha biashara na chakula, biashara ndogo ndogo, elimu na uhifadhi wa mila zao. Wengi wanaishi Tanzania, huku wengine wakipatikana pia katika nchi jirani ya Malawi.
+</p>
+
+<!-- MILA NA DESTURI -->
+
+<h2>Mila na Desturi</h2>
+
+<img src="wanya13.jpg" alt="Mila za Wanyakyusa">
+
+<p>
+Jamii ya Wanyakyusa huheshimu sana wazee, viongozi wa kimila na taasisi ya familia. Wazee walikuwa washauri wa jamii na waliongoza shughuli muhimu kama utatuzi wa migogoro, ndoa na malezi ya watoto.
+</p>
+
+<p>
+Ndoa ilikuwa taasisi muhimu sana. Mahari ilitolewa kwa makubaliano ya familia mbili, na harusi zilifanyika kwa nyimbo, ngoma za asili na karamu za kijamii. Watoto walifundishwa maadili, heshima na uwajibikaji tangu utotoni.
+</p>
+
+<p>
+Katika nyakati za zamani Wanyakyusa waliamini katika Mungu pamoja na mizimu ya mababu. Tambiko zilifanywa wakati wa kuomba mvua, mavuno mazuri, afya njema na amani ya jamii. Baadhi ya mila hizo bado zinaheshimiwa kama sehemu ya urithi wa kitamaduni.
+</p>
+
+<!-- MAKAZI -->
+
+<h2>Makazi ya Jadi</h2>
+
+<img src="wanyak11.jpg" alt="Makazi ya Wanyakyusa">
+
+<p>
+Makazi ya jadi ya Wanyakyusa yalikuwa nyumba zilizojengwa kwa fito, udongo, mianzi na nyasi. Nyumba hizo zilijengwa karibu na mashamba, mito na chemchemi ili kurahisisha shughuli za kila siku.
+</p>
+
+<p>
+Kwa sasa wengi wanaishi katika nyumba za kisasa zilizojengwa kwa matofali, saruji na mabati, ingawa baadhi ya vijiji bado vina nyumba za jadi zinazotumika kama sehemu ya kuhifadhi utamaduni wao.
+</p>
+<h2>Shughuli za Kiuchumi</h2>
+
+<img src="wanyak12.jpg" alt="Shughuli za Kiuchumi za Wanyakyusa">
+
+<p>
+Wanyakyusa ni miongoni mwa makabila yanayojulikana kwa bidii katika uzalishaji wa mazao ya kilimo. Ardhi yao yenye rutuba, mvua za kutosha na hali nzuri ya hewa imewawezesha kulima mazao ya chakula na biashara kwa mafanikio makubwa. Kilimo ndicho uti wa mgongo wa uchumi wao, huku baadhi yao wakijishughulisha na ufugaji, uvuvi, biashara na ufundi wa mikono.
+</p>
+
+<ul>
+<li>Kilimo cha ndizi</li>
+<li>Kilimo cha mahindi</li>
+<li>Kilimo cha mpunga</li>
+<li>Kilimo cha kahawa</li>
+<li>Kilimo cha kakao</li>
+<li>Kilimo cha maharage</li>
+<li>Kilimo cha viazi vitamu</li>
+<li>Ufugaji wa ng'ombe, mbuzi, kondoo na kuku</li>
+<li>Uvuvi katika Ziwa Nyasa</li>
+<li>Biashara ndogo ndogo na ufundi wa mikono</li>
+</ul>
+
+<p>
+Mbali na kilimo, Wanyakyusa hushiriki katika biashara za mazao, usafirishaji wa bidhaa na shughuli nyingine zinazowaongezea kipato. Vijana wengi pia wameingia katika sekta za elimu, biashara na ajira mbalimbali nchini.
+</p>
+
+<!-- VYAKULA -->
+
+<h2>Vyakula vya Jadi</h2>
+
+<img src="wahaya59.jpg" alt="Vyakula vya Wanyakyusa">
+
+<p>
+Kutokana na uzalishaji mkubwa wa kilimo, Wanyakyusa wana aina mbalimbali za vyakula vya asili vinavyotokana na mazao wanayolima pamoja na mifugo wanaowafuga.
+</p>
+
+<ul>
+<li>Ugali wa mahindi</li>
+<li>Ndizi za kupika</li>
+<li>Mpunga (wali)</li>
+<li>Maharage</li>
+<li>Viazi vitamu</li>
+<li>Mihogo</li>
+<li>Mboga za majani</li>
+<li>Samaki kutoka Ziwa Nyasa</li>
+<li>Nyama ya ng'ombe, mbuzi na kuku</li>
+<li>Maziwa na bidhaa nyingine za mifugo</li>
+</ul>
+
+<!-- MAVAZI -->
+
+<h2>Mavazi ya Jadi</h2>
+
+<img src="wanyak14.jpg" alt="Mavazi ya Wanyakyusa">
+
+<p>
+Hapo zamani wanaume wa Kinyakyusa walivaa ngozi za wanyama na baadaye vitambaa vya pamba. Wanawake walivaa mavazi ya kitamaduni yaliyopambwa kwa shanga, vikuku, hereni na mapambo mengine ya asili.
+</p>
+
+<p>
+Katika harusi, sherehe za mavuno na hafla nyingine muhimu, walivaa mavazi maalumu yaliyokuwa ishara ya heshima, utambulisho na hadhi ya familia au ukoo. Siku hizi wengi huvaa mavazi ya kisasa lakini bado mavazi ya jadi hutumika katika sherehe za kitamaduni.
+</p>
+
+<!-- NGOMA -->
+
+<h2>Ngoma za Jadi</h2>
+
+<img src="wanyak16.jpg" alt="Ngoma za Wanyakyusa">
+
+<p>
+Ngoma ni sehemu muhimu ya maisha ya Wanyakyusa. Huchezwa wakati wa harusi, sherehe za mavuno, jando, unyago, mapokezi ya wageni na hafla nyingine za kijamii. Ngoma hizi huambatana na nyimbo za asili, filimbi, ngoma za ngozi na ala nyingine za muziki wa jadi.
+</p>
+
+<p>
+Kupitia ngoma hizo, jamii huonyesha furaha, mshikamano, uzalendo na kuhifadhi historia pamoja na utamaduni wao kutoka kizazi kimoja hadi kingine.
+</p>
+<h2>Dini na Imani</h2>
+
+<img src="wahaya56.jpg" alt="Dini na Imani za Wanyakyusa">
+
+<p>
+Kabla ya kuenea kwa dini za kisasa, Wanyakyusa waliamini kuwepo kwa Mungu Mkuu pamoja na mizimu ya mababu waliodhaniwa kuwa walinzi wa familia na jamii. Waliamini kuwa mababu waliweza kuwaletea baraka, afya njema, amani na mavuno mazuri ikiwa wangeheshimiwa ipasavyo.
+</p>
+
+<p>
+Tambiko na ibada za jadi zilifanywa wakati wa kuomba mvua, mavuno mazuri, uponyaji wa wagonjwa na kuondoa mikosi. Viongozi wa kimila na wazee wa koo waliongoza ibada hizo kwa niaba ya jamii.
+</p>
+
+<p><img src="wahaya55.jpg" alt="Dini na Imani za Wanyakyusa">
+Baada ya kuwasili kwa wamisionari, Ukristo ulienea kwa kasi katika maeneo ya Wanyakyusa. Pia Uislamu ulifika katika baadhi ya maeneo kupitia wafanyabiashara. Leo hii wengi ni Wakristo, wengine ni Waislamu, huku baadhi ya mila za jadi zikiendelea kuhifadhiwa kama sehemu ya urithi wa kitamaduni.
+</p>
+
+<!-- HITIMISHO -->
+
+<h2>Hitimisho</h2>
+
+<p>
+Wanyakyusa ni mojawapo ya makabila yenye historia ndefu na utamaduni tajiri nchini Tanzania. Wamejijengea sifa kwa bidii katika kilimo, ufugaji, biashara na mshikamano wa kijamii. Mila, desturi, lugha, ngoma, mavazi na vyakula vyao vinaendelea kuwa sehemu muhimu ya urithi wa taifa.
+</p>
+
+<p>
+Licha ya maendeleo ya kisasa, Wanyakyusa wameendelea kuhifadhi utambulisho wao wa kitamaduni huku wakichangia maendeleo ya Tanzania kupitia elimu, biashara, kilimo na taaluma mbalimbali. Historia yao inaonyesha umuhimu wa umoja, heshima kwa wazee, bidii katika kazi na kuhifadhi mila kwa ajili ya vizazi vijavyo.
+</p>
+
+</div>
+</div>
+
+<!-- BUTTONS -->
+
+<div class="buttons">
+    <a href="wangoni.html" class="btn">⬅ BACK</a>
+    <a href="wamakonde.html" class="btn">NEXT ➡</a>
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.</p>
+</footer>
+
+</body>
+</html>

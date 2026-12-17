@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="sw">
+
+<head>
+
+<title>Wazaramo - Makabila ya Tanzania</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+    line-height:1.8;
+}
+
+/* HEADER */
+header{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* TOP MENU */
+nav{
+    background:#222;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    display:inline-block;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#006400;
+}
+
+/* PAGE LAYOUT */
+.container{
+    width:90%;
+    max-width:1300px;
+    margin:30px auto;
+    display:flex;
+    gap:20px;
+}
+
+/* LEFT MENU */
+.sidebar{
+    width:250px;
+    background:green;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    height:fit-content;
+    position:sticky;
+    top:20px;
+}
+
+.sidebar h2{
+    color:white;
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin:8px 0;
+}
+
+.sidebar ul li a{
+    display:block;
+    padding:10px;
+    text-decoration:none;
+    color:white;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.sidebar ul li a:hover{
+    background:orange;
+    color:white;
+}
+
+/* MAIN CONTENT */
+.main-content{
+    flex:1;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.main-content section{
+    margin-bottom:35px;
+}
+
+.main-content h2{
+    color:#006400;
+    margin-bottom:15px;
+    padding-left:10px;
+}
+
+.main-content img{
+    width:70%;
+    max-width:550px;
+    height:300px;
+    object-fit:cover;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.main-content img:hover{
+    transform:scale(1.05);
+}
+
+.main-content p{
+    text-align:justify;
+    margin-top:10px;
+}
+
+.main-content ul{
+    margin-top:10px;
+    padding-left:25px;
+}
+
+.buttons{
+    text-align:center;
+    margin:30px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#006400;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#004d00;
+}
+
+footer{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+
+.container{
+    flex-direction:column;
+}
+
+.sidebar{
+    width:100%;
+    position:static;
+}
+
+.main-content img{
+    width:100%;
+    height:auto;
+}
+
+nav a{
+    display:block;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>KABILA LA WAZARAMO</h1>
+    <p>Historia, Mila, Desturi na Utamaduni wa Wazaramo</p>
+</header>
+
+<nav>
+    <a href="HOME.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+    <a href="contact.html">CONTACT</a>
+    <a href="historia.html">OTHER</a>
+</nav>
+
+<div class="container">
+
+<!-- MENU YA KUSHOTO -->
+<aside class="sidebar">
+
+<h2>MAKABILA</h2>
+
+<ul>
+    <li><a href="wachaga.html">Wachaga</a></li>
+    <li><a href="wahaya.html">Wahaya</a></li>
+    <li><a href="wasukuma.html">Wasukuma</a></li>
+    <li><a href="wahehe.html">Wahehe</a></li>
+    <li><a href="wangoni.html">Wangoni</a></li>
+    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+    <li><a href="wamakonde.html">Wamakonde</a></li>
+    <li><a href="wandali.html">Wandali</a></li>
+    <li><a href="wasafwa.html">Wasafwa</a></li>
+    <li><a href="wakinga.html">Wakinga</a></li>
+    <li><a href="wazaramo.html">Wazaramo</a></li>
+</ul>
+
+</aside>
+
+<!-- MAUDHUI -->
+<div class="main-content">
+
+<section>
+
+<h2>Historia ya Wazaramo</h2>
+
+<img src="wazaramo.jpg" alt="Kabila la Wazaramo">
+
+<p>
+
+Wazaramo ni miongoni mwa makabila ya asili ya Tanzania yanayoishi zaidi katika Mkoa wa Dar es Salaam na Mkoa wa Pwani. Pia wanapatikana katika Wilaya za Bagamoyo, Kibaha, Kisarawe, Mkuranga, Rufiji na Mafia. Ni moja ya makabila ya jamii ya Kibantu waliowasili katika maeneo ya pwani ya Afrika Mashariki mamia ya miaka iliyopita.
+
+</p>
+
+<p>
+
+Historia inaonyesha kuwa Wazaramo walihamia katika maeneo ya pwani wakitafuta ardhi yenye rutuba, maji ya kutosha na mazingira mazuri kwa kilimo na biashara. Kutokana na kuishi karibu na Bahari ya Hindi waliweza kujenga uhusiano mkubwa wa kibiashara na Waarabu, Waajemi, Wahindi pamoja na makabila mengine ya ndani ya Tanzania.
+
+</p>
+
+<p>
+
+Katika kipindi cha biashara ya pembe za ndovu na watumwa, maeneo ya Wazaramo yalikuwa njia muhimu ya misafara iliyotoka bara kuelekea pwani. Hali hiyo ilifanya jamii yao kupata uzoefu mkubwa katika biashara, usafirishaji na mawasiliano na watu wa tamaduni mbalimbali.
+
+</p>
+
+<p>
+
+Baada ya kuingia kwa ukoloni wa Wajerumani na baadaye Waingereza, Wazaramo waliendelea kujishughulisha na kilimo, uvuvi na biashara huku wakipokea elimu ya kisasa na dini mbalimbali. Pamoja na mabadiliko hayo waliendelea kuhifadhi mila na desturi zao ambazo bado zinaonekana hadi leo.
+
+</p>
+
+</section>
+
+<section>
+
+<h2>Makazi</h2>
+
+<img src="wazaramo2.jpg" alt="Makazi ya Wazaramo">
+
+<ul>
+<li>Dar es Salaam</li>
+<li>Pwani</li>
+<li>Bagamoyo</li>
+<li>Kibaha</li>
+<li>Kisarawe</li>
+<li>Mkuranga</li>
+<li>Rufiji</li>
+<li>Mafia</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>Lugha</h2>
+<img src="wazaramo3.jpg" alt="Makazi ya Wazaramo">
+<p>
+
+Lugha ya asili ya Wazaramo ni <b>Kizaramo</b>, ambayo ni mojawapo ya lugha za Kibantu. Lugha hii hutumika katika mawasiliano ya kifamilia, nyimbo za jadi na shughuli mbalimbali za kitamaduni. Kiswahili pia huzungumzwa na karibu kila Mzaramo.
+
+</p>
+
+</section>
+<section>
+
+<h2>Shughuli za Kiuchumi</h2>
+<img src="wazaramo4.jpg" alt="Makazi ya Wazaramo">
+<ul>
+<li>Kilimo cha muhogo</li>
+<li>Kilimo cha mpunga</li>
+<li>Kilimo cha mahindi</li>
+<li>Kilimo cha nazi</li>
+<li>Kilimo cha korosho</li>
+<li>Uvuvi</li>
+<li>Ufugaji</li>
+<li>Biashara</li>
+<li>Ufugaji wa kuku</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>Vyakula vya Asili</h2>
+<img src="wazaramo5.jpg" alt="Makazi ya Wazaramo">
+<ul>
+<li>Ugali wa muhogo</li>
+<li>Wali wa nazi</li>
+<li>Samaki</li>
+<li>Maharage</li>
+<li>Ndizi</li>
+<li>Viazi vitamu</li>
+<li>Kisamvu</li>
+<li>Matembele</li>
+<li>Matunda mbalimbali</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>Mavazi ya Asili</h2>
+<img src="wazaramo6.jpg" alt="Makazi ya Wazaramo">
+<ul>
+<li>Kanga</li>
+<li>Kitenge</li>
+<li>Kanzu</li>
+<li>Kofia</li>
+<li>Mapambo ya shanga</li>
+<li>Mavazi ya sherehe</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>Mila na Desturi</h2>
+<img src="wazaramo9.jpg" alt="Makazi ya Wazaramo">
+<ul>
+<li>Jando kwa wavulana</li>
+<li>Unyago kwa wasichana</li>
+<li>Harusi za kimila</li>
+<li>Kuheshimu wazee</li>
+<li>Majina ya ukoo</li>
+<li>Sherehe za kuzaliwa mtoto</li>
+<li>Tambiko katika baadhi ya maeneo</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>Ngoma za Asili</h2>
+<img src="wazaramo8.jpg" alt="Makazi ya Wazaramo">
+<ul>
+<li>Mdundiko</li>
+<li>Sindimba</li>
+<li>Vigodoro</li>
+<li>Kisasa</li>
+<li>Ngoma za harusi</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>Dini</h2>
+<img src="wazaramo7.jpg" alt="Makazi ya Wazaramo">
+<p>
+Wazaramo wengi ni Waislamu, wengine ni Wakristo, huku baadhi wakiendelea kuhifadhi mila na desturi za jadi.
+</p>
+
+</section>
+
+<section>
+
+<h2>Sifa za Wazaramo</h2>
+
+<ul>
+<li>Ni wakarimu.</li>
+<li>Wanapenda biashara.</li>
+<li>Ni wavumilivu.</li>
+<li>Wanathamini familia.</li>
+<li>Wanahifadhi mila na desturi zao.</li>
+<li>Ni wachapakazi.</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>Hitimisho</h2>
+
+<p>
+Kabila la Wazaramo ni kati ya makabila muhimu katika historia ya Tanzania. Limechangia sana maendeleo ya biashara, uvuvi, kilimo na utamaduni wa Kiswahili. Licha ya mabadiliko ya kisasa, Wazaramo bado wanaendelea kuhifadhi lugha yao, mila, desturi na urithi wao wa kitamaduni kwa vizazi vijavyo.
+</p>
+
+</section>
+
+</div> <!-- end main-content -->
+
+</div> <!-- end container -->
+
+<div class="buttons">
+    <a href="index.html" class="btn">⬅ BACK</a>
+    <a href="HOME.html" class="btn">NEXT ➡</a>
+</div>
+
+<footer>
+    &copy; 2026 Makabila ya Tanzania | Ukurasa wa Wazaramo
+</footer>
+
+</body>
+</html>

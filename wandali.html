@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wandali - Makabila ya Tanzania</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f4f4;
+    line-height:1.8;
+}
+
+header{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+nav{
+    background:#222;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    display:inline-block;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#006400;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+    display:flex;
+    gap:20px;
+    align-items:flex-start;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:250px;
+    background:green;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    position:sticky;
+    top:20px;
+    height:fit-content;
+}
+
+.sidebar h2{
+    text-align:center;
+    color:white;
+    margin-bottom:15px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin:8px 0;
+}
+
+.sidebar ul li a{
+    display:block;
+    padding:10px;
+    text-decoration:none;
+    color:white;
+    border-radius:5px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.sidebar ul li a:hover{
+    background:#006400;
+    color:white;
+}
+
+/* MAIN CONTENT */
+
+.main-content{
+    flex:1;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.main-content img{
+    width:70%;
+    max-width:500px;
+    height:300px;
+    object-fit:cover;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.main-content img:hover{
+    transform:scale(1.05);
+}
+
+h2{
+    color:#006400;
+    text-align:center;
+    margin-top:20px;
+}
+
+p{
+    text-align:center;
+    margin-top:10px;
+}
+
+.buttons{
+    text-align:center;
+    margin:30px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#006400;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#004d00;
+}
+
+footer{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.container{
+    flex-direction:column;
+}
+
+.sidebar{
+    width:100%;
+    position:static;
+}
+
+nav a{
+    display:block;
+    border-bottom:1px solid #444;
+}
+
+.main-content img{
+    width:100%;
+    height:auto;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>KABILA LA WANDALI</h1>
+    <p>Mila, Desturi na Utamaduni wa Wandali</p>
+</header>
+
+<nav>
+    <a href="HOME.html">HOME</a>
+    <a href="gallery.html">GALLERY</a>
+    <a href="contact.html">CONTACT</a>
+     <a href="historia.html">OTHER</a>
+</nav>
+
+<div class="container">
+
+<aside class="sidebar">
+
+<h2><u>MAKABILA</u></h2>
+
+<ul>
+    <li><a href="wachaga.html">Wachaga</a></li>
+    <li><a href="wahaya.html">Wahaya</a></li>
+    <li><a href="wahehe.html">Wahehe</a></li>
+    <li><a href="wasukuma.html">Wasukuma</a></li>
+    <li><a href="wamakonde.html">Wamakonde</a></li>
+    <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+    <li><a href="wasafwa.html">Wasafwa</a></li>
+    <li><a href="wandali.html">Wandali</a></li>
+    <li><a href="wakinga.html">Wakinga</a></li>
+    <li><a href="wazaramo.html">Wazaramo</a></li>
+    <li><a href="wangoni.html">Wangoni</a></li>
+</ul>
+
+</aside>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+<h2 id="historia">Historia ya Wandali</h2>
+
+<img src="wanda12.jpg" alt="Wandali">
+
+<p>
+Wandali ni mojawapo ya makabila ya Kibantu yanayopatikana zaidi katika Wilaya ya Ileje, Mkoa wa Songwe, kusini-magharibi mwa Tanzania, karibu kabisa na mipaka ya Zambia na Malawi. Jamii hii ina historia ndefu inayohusiana na uhamaji wa makundi ya Kibantu yaliyosambaa katika Afrika ya Kusini na Mashariki kwa karne nyingi zilizopita.
+
+ Asili ya kihistoria
+
+Kwa mujibu wa historia simulizi na tafiti za jamii za Kibantu, Wandali wanaaminika kuwa walihamia maeneo ya milimani ya Ileje kutoka maeneo ya Afrika ya Kati (huenda eneo la Congo au Zambia ya sasa). Walihamia wakitafuta:
+
+Ardhi yenye rutuba kwa kilimo
+Usalama dhidi ya vita za kikabila
+Mazingira yenye maji na misitu
+</p>
+
+<h2 id="kijamii">Mfumo wa kijamii wa jadi</h2>
+
+<img src="wanda1.jpg"alt="Mfumo wa kijamii">
+
+<p>
+Jamii ya Wandali imejengwa juu ya mfumo imara wa ukoo (clan system) unaoleta mshikamano mkubwa wa kijamii.
+
+ Muundo wa jamii
+
+Kila jamii ya Wandali ina:
+
+Ukoo mkuu (lineage)
+Mzee wa ukoo (kiongozi wa jadi)
+Baraza la wazee (watoa maamuzi)
+ Majukumu ya wazee
+
+Wazee wana nafasi kubwa sana katika jamii ambapo:
+
+Hutatua migogoro ya kifamilia na kijamii
+Hugawa ardhi ya kilimo
+Husimamia ndoa na mahari
+Hutoa maamuzi ya mila na desturi
+ Nafasi ya vijana
+
+Vijana wana majukumu kama:
+
+Kilimo na ufugaji
+Ulinzi wa jamii
+Kujifunza mila kupitia wazee
+ Nafasi ya wanawake
+
+Wanawake ni msingi wa familia ambapo:
+
+Huhakikisha chakula kinapatikana
+Hufundisha watoto maadili
+Hushiriki katika kilimo cha mazao ya chakula
+ Maadili ya jamii
+
+Jamii ya Wandali inasisitiza:
+
+Heshima kwa wazee
+Ushirikiano wa kijamii (umoja)
+Uaminifu na uadilifu
+Kazi kwa bidii
+</p>
+
+<h2 id="makazi">Makazi</h2>
+
+<img src="wanda1.jpg" alt="Makazi ya Wandali">
+
+<p>
+Wandali wanaishi zaidi katika maeneo ya milimani yenye rutuba na mvua za wastani hadi nyingi, jambo linalofanya kilimo kuwa rahisi.
+
+ Nyumba za jadi
+
+Nyumba za zamani zilijengwa kwa:
+
+Udongo uliokandikwa na kufanywa kuta
+Miti na fito kwa ujenzi wa fremu
+Nyasi ndefu kwa kuezekea paa
+
+Nyumba hizi zilikuwa:
+
+Zenye joto wakati wa baridi
+Zenye ubaridi wakati wa joto
+Rahisi kujenga kwa vifaa vya asili
+ Mpangilio wa kijiji
+
+Vijiji vya Wandali vilipangwa kwa:
+
+Nyumba za ukoo moja kuwa karibu
+Mashamba kuzunguka makazi
+Njia ndogo za kijiji kwa mawasiliano
+ Maisha ya kijamii
+
+Jamii ilikuwa ya kusaidiana:
+
+Kujenga nyumba pamoja
+Kuvuna mazao kwa zamu
+Kushirikiana kwenye misiba na sherehe
+ Mabadiliko ya kisasa
+
+Leo hii:
+
+Nyumba za matofali na mabati zimeenea
+Barabara na shule zimeboresha maisha
+Lakini mshikamano wa kijadi bado upo
+</p>
+
+<h2 id="zana">Zana za Kilimo</h2>
+
+<img src="wanda13.jpg" alt="Zana za Kilimo">
+
+<p>
+Kilimo ni msingi wa maisha ya Wandali.
+
+ Zana za jadi
+
+Zana kuu zilikuwa:
+
+Jembe la mkono (kwa kulima)
+Panga (kwa kufyeka na kuvuna)
+Shoka (kwa kukata miti)
+Fyekeo (kwa kusafisha mashamba)
+Vikapu (kubebea mazao)
+ Namna zilivyotumika
+Kulima mashamba ya mahindi na maharage
+Kusafisha maeneo mapya ya kilimo
+Kuvuna na kusafirisha mazao
+ Umuhimu
+
+Zana hizi:
+
+Zilisaidia kujitegemea kiuchumi
+Zilirithishwa kizazi hadi kizazi
+Ziliimarisha ushirikiano wa kijamii
+ Leo
+Matrekta yanatumika baadhi ya maeneo
+Lakini jembe la mkono bado ni muhimu sana
+
+
+</p>
+
+<h2 id="uchumi">Shughuli za Kiuchumi</h2>
+
+<img src="wanda15.jpg" alt="Shughuli za Kiuchumi">
+
+<p>
+Uchumi wa Wandali unategemea kilimo cha kujikimu.
+
+ Kilimo
+
+Mazao makuu:
+
+Mahindi (chakula kikuu)
+Maharage (chanzo cha protini)
+Mihogo (chakula cha ziada)
+Viazi vitamu
+Ndizi
+  Ufugaji
+Kuku kwa nyama na mayai
+Mbuzi kwa chakula na biashara
+Ng’ombe wachache kwa maziwa na mahari
+ Ushirikiano wa kazi
+
+Jamii hutumia mfumo wa:
+
+Kusaidiana mashambani
+Kujenga nyumba pamoja
+Kuvuna kwa pamoja
+  
+</p>
+
+<h2 id="vyakula">Vyakula vya Wandali</h2>
+
+<img src="sa2.jpg" alt="Vyakula">
+
+<p>
+
+Chakula cha Wandali ni cha asili na cha lishe.
+
+ Chakula cha kila siku
+Ugali wa mahindi
+Maharage ya mchuzi
+Mboga za majani (mchicha, kunde)
+Mihogo ya kuchemsha au kukaanga
+ Vyakula vya ziada
+Viazi vitamu
+Uji wa ulezi au mahindi
+Matunda ya msimu
+ Vyakula vya sherehe
+Nyama ya mbuzi au ng’ombe
+Vinywaji vya asili
+Chakula cha pamoja kwa jamii nzima
+ 
+</p>
+
+<h2 id="ngoma">Ngoma za Wandali</h2>
+
+<img src="wanda16.jpg" alt="Ngoma za Wandali">
+
+<p>
+
+Ngoma ni sehemu muhimu ya maisha ya Wandali.
+
+ Aina za ngoma
+Ngoma za mavuno (kushukuru mavuno)
+Ngoma za harusi
+Ngoma za vijana
+Nyimbo za historia na simulizi
+ Vifaa
+Ngoma za ngozi
+Filimbi
+Makofi na vigelegele
+ Umuhimu
+Kufundisha maadili
+Kusherehekea maisha
+Kuimarisha umoja
+
+</p>
+
+<h2 id="mavazi">Historia ya Mavazi ya Wandali</h2>
+
+<img src="wanda18.jpg" alt="Mavazi ya Wandali">
+
+<p>
+
+ Zamani
+Ngozi za wanyama
+Vitambaa vya asili
+Mavazi rahisi ya kujisitiri
+ Wanawake
+Kanga na vitenge
+Mapambo ya shanga
+Mtandio kichwani
+ Wanaume
+Shuka au kanzu rahisi
+Mavazi ya kazi shambani
+ Leo
+Mavazi ya kisasa yametawala
+Lakini kitenge bado ni muhimu sana kwenye sherehe
+</p>
+
+<div class="buttons">
+
+    <a href="wamakonde.html" class="btn">⬅ BACK</a>
+    <a href="wasafwa.html" class="btn">NEXT ➡</a>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.</p>
+</footer>
+
+</body>
+</html>

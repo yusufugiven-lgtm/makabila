@@ -1,0 +1,419 @@
+
+    <!DOCTYPE html>
+<html lang="sw">
+<head>
+
+<title>Wangoni - Makabila ya Tanzania</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    line-height:1.8;
+}
+
+/* HEADER */
+header{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+/* NAVIGATION */
+nav{
+    background:#222;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    display:inline-block;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    background:#006400;
+}
+
+/* LAYOUT */
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:30px auto;
+    display:flex;
+    gap:20px;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:250px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    height:fit-content;
+}
+
+.sidebar h2{
+    color:white;
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    margin:8px 0;
+}
+
+.sidebar ul li a{
+    display:block;
+    padding:10px;
+    text-decoration:none;
+    color:white;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.sidebar ul li a:hover{
+    background:#006400;
+    color:white;
+}
+.sidebar{
+    width:260px;
+    background: green;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    padding:20px;
+    height:fit-content;
+
+    position: sticky;
+    top: 20px;
+}
+
+/* MAIN CONTENT */
+.main-content{
+    flex:1;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.main-content img{
+    width:70%;
+    max-width:500px;
+    height:auto;
+    object-fit:cover;
+    display:block;
+    margin:20px auto;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,.3);
+    transition:.4s;
+}
+
+.main-content img:hover{
+    transform:scale(1.05);
+}
+
+h2{
+    color:#006400;
+    text-align:center;
+    margin-top:20px;
+}
+
+p{
+    text-align:center;
+    margin-top:10px;
+}
+
+ul{
+    margin-top:10px;
+    padding-left:25px;
+}
+
+.buttons{
+    text-align:center;
+    margin:30px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:#006400;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    margin:10px;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#004d00;
+}
+
+footer{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* RESPONSIVE FIX (bila kubadilisha content) */
+@media (max-width: 768px){
+    .container{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+    }
+
+    header h1{
+        font-size:28px;
+    }
+
+    .main-content img{
+        width:100%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>KABILA LA WANGONI</h1>
+    <p>Historia, Mila na Desturi za Wangoni</p>
+</header>
+
+<nav>
+    <a href="HOME.html">HOME</a>
+    <a href="makabila.html">MAKABILA</a>
+    <a href="contact.html">CONTACT</a>
+     <a href="historia.html">OTHER</a>
+</nav>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+    <h2><u>MAKABILA</u></h2>
+    <ul>
+        <li><a href="wachaga.html">Wachaga</a></li>
+        <li><a href="wahaya.html">Wahaya</a></li>
+        <li><a href="wahehe.html">Wahehe</a></li>
+        <li><a href="wangoni.html">Wangoni</a></li>
+        <li><a href="wamaasai.html">Wamaasai</a></li>
+        <li><a href="wamakonde.html">Wamakonde</a></li>
+        <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+        <li><a href="wasafwa.html">Wasafwa</a></li>
+        <li><a href="wandali.html">Wandali</a></li>
+        <li><a href="wakinga.html">Wakinga</a></li>
+        <li><a href="wazaramo.html">Wazaramo</a></li>
+    </ul>
+</aside>
+
+<!-- MAIN CONTENT -->
+<div class="main-content">
+
+<h2>Historia ya Wangoni</h2>
+<img src="wangoni2.jpg" alt="Historia ya Wangoni">
+
+<p>
+Wangoni ni miongoni mwa makabila yenye historia ya kipekee zaidi nchini Tanzania na Afrika Mashariki na Afrika Mashariki...
+</p>
+
+<p>
+Kiongozi maarufu aliyeongoza kundi kubwa la Wangoni alikuwa Zwangendaba kaJele...
+</p>
+
+<p>
+Baada ya kuwasili kusini mwa Tanzania, Wangoni waliweka makazi yao katika maeneo ya Mkoa wa Ruvuma...
+</p>
+
+<p>
+Katika kipindi cha mwanzo wa makazi yao, Wangoni walijulikana kwa kuwa na jeshi lenye nidhamu kubwa...
+</p>
+
+<p>
+Mbali na ushujaa wao, Wangoni walikuwa wakulima na wafugaji hodari...
+</p>
+
+<p>
+Katika kipindi cha ukoloni wa Wajerumani, Wangoni walikuwa miongoni mwa jamii zilizopinga utawala wa kikoloni...
+</p>
+
+<p>
+Baada ya Tanzania kupata uhuru mwaka 1961, Wangoni waliendelea kushiriki katika maendeleo ya taifa...
+</p>
+
+<p>
+Leo hii, Wangoni ni miongoni mwa makabila yanayoheshimika nchini Tanzania...
+</p>
+
+<h2>Mila na Desturi</h2>
+<img src="wangoni1.jpg" alt="Mila na Desturi za Wangoni">
+
+<p>
+Jamii ya Wangoni inajulikana kwa kuheshimu mila na desturi zilizorithiwa kutoka kwa mababu zao...
+</p>
+
+<p>
+Katika jamii ya Wangoni, ndoa ilikuwa taasisi muhimu...
+</p>
+
+<p>
+Watoto walifundishwa kuwajibika tangu wakiwa wadogo...
+</p>
+
+<h2>Makazi ya Jadi</h2>
+<img src="wangoni3.jpg" alt="Makazi ya Wangoni">
+
+<p>
+Makazi ya jadi ya Wangoni yalikuwa nyumba za mviringo...
+</p>
+
+<h2>Mavazi ya Jadi</h2>
+<img src="wangoni4.jpg" alt="Mavazi ya Wangoni">
+
+<p>
+Hapo zamani wanaume wa Wangoni walivaa ngozi za wanyama...
+</p>
+
+<h2>Vyakula vya Jadi</h2>
+<img src="wangon5.jpg" alt="Vyakula vya Wangoni">
+
+<p>Vyakula vya Wangoni hutokana zaidi na mazao ya kilimo na ufugaji.</p>
+
+<ul>
+<li>Ugali wa mahindi</li>
+<li>Mtama na ulezi</li>
+<li>Maharage</li>
+<li>Mihogo</li>
+<li>Viazi vitamu</li>
+<li>Mboga za majani</li>
+<li>Nyama ya ng'ombe na mbuzi</li>
+<li>Maziwa na bidhaa za maziwa</li>
+</ul>
+
+<h2>Ngoma za Jadi</h2>
+<img src="wangoni6.jpg" alt="Ngoma za Wangoni">
+
+<p>Ngoma za jadi ni sehemu muhimu ya utamaduni wa Wandali. Hutumika katika sherehe mbalimbali za kijamii, kidini na kitamaduni, zikiambatana na nyimbo, vigelegele na ala za muziki wa asili. Kupitia ngoma hizi, jamii huonyesha furaha, huzuni, umoja na kuhifadhi historia yao kwa kizazi kipya.
+
+   Ngoma za Mavuno
+
+Baada ya kuvuna mazao kama mahindi, maharage na viazi, Wandali huandaa ngoma za kusherehekea mavuno mazuri. Wanaume, wanawake na vijana hushiriki kwa pamoja wakicheza huku wakiimba nyimbo za kumshukuru Mungu na mababu kwa mavuno. Ngoma hizi pia huimarisha mshikamano wa kijamii.
+
+  Ngoma za Harusi
+
+Katika sherehe za harusi, ngoma huchezwa ili kusherehekea mwanzo wa maisha ya wanandoa. Familia na marafiki huimba nyimbo za baraka, ushauri na maadili ya ndoa huku wakicheza kwa furaha.
+
+ Ngoma za Jando na Unyago
+
+Katika baadhi ya maeneo, ngoma zilikuwa sehemu ya sherehe za kuwafundisha vijana wanaoingia utu uzima. Nyimbo na ngoma hizo zilitumika kufundisha maadili, wajibu wa kifamilia na namna ya kuishi katika jamii.
+
+ Ngoma za Kijamii
+
+Ngoma hizi huchezwa wakati wa mikusanyiko ya kijiji, mapokezi ya wageni muhimu, sherehe za kijamii na matukio mengine ya kitamaduni. Lengo lake ni kuleta burudani na kuimarisha umoja wa jamii.
+
+Ala za Muziki Zinazotumika
+
+Katika ngoma za Wandali hutumika ala mbalimbali za asili, zikiwemo:
+
+Ngoma zilizotengenezwa kwa mbao na ngozi ya mnyama.
+Filimbi za mianzi au miti.
+Njuga zinazovaliwa miguuni.
+Makofi na vigelegele.
+Marimba au ala nyingine za asili kulingana na eneo.
+Umuhimu wa Ngoma za Jadi
+
+Ngoma za Wandali zina umuhimu mkubwa kwa sababu:
+
+Huhifadhi historia na utamaduni wa jamii.
+Hufundisha maadili na desturi kwa vijana.
+Huimarisha umoja na ushirikiano wa wanajamii.
+Hutoa burudani katika sherehe mbalimbali.
+Huwakaribisha wageni na kuonyesha utambulisho wa jamii ya Wandali.
+
+Ingawa vijana wengi siku hizi hutumia muziki wa kisasa, ngoma za jadi za Wandali bado zinaendelea kuchezwa katika sherehe za kitamaduni, maadhimisho ya kijiji na matukio ya urithi wa utamaduni, hivyo kusaidia kuhifadhi utambulisho wa jamii hiyo.</p>
+<h2>Shughuli za Kiuchumi</h2>
+<img src="h.jpg" alt="Shughuli za Kiuchumi za Wangoni">
+
+<p>Wangoni hujishughulisha na shughuli mbalimbali za kiuchumi...</p>
+
+<ul>
+<li>Kilimo</li>
+<li>Ufugaji</li>
+<li>Biashara</li>
+<li>Ufundi</li>
+<li>Ajira</li>
+</ul>
+
+<h2>Dini na Imani</h2>
+<img src="wangoni8.jpg" alt="Dini na Imani za Wangoni">
+
+<p>Jamii ya Wandali ina historia ndefu ya imani za jadi ambazo zilikuwa msingi wa maisha yao kabla ya kuenea kwa dini za kisasa. Imani hizo ziliongoza namna walivyoishi, walivyoshirikiana na jinsi walivyokabiliana na changamoto za kila siku kama ukame, magonjwa na mavuno. Kadiri muda ulivyopita, Ukristo na Uislamu vilienea katika maeneo yao, lakini baadhi ya mila na desturi za jadi bado zimeendelea kuhifadhiwa kama sehemu ya urithi wa kitamaduni.</p>
+
+<h2>Sifa za Wangoni</h2>
+
+<ul>
+<li>Jasiri</li>
+<li>Heshima kwa wazee</li>
+<li>Umoja</li>
+<li>Kilimo na ufugaji</li>
+<li>Bidii</li>
+</ul>
+
+<h2>Hitimisho</h2>
+
+<p>
+Mila na desturi za Wandali ni urithi muhimu unaoonyesha historia, utambulisho na maisha ya jamii hii kwa vizazi vingi. Tangu zamani, Wandali wamejulikana kwa kuishi kwa umoja, kuheshimu wazee, kushirikiana katika shughuli za kijamii na kuhifadhi maadili yaliyowawezesha kuendelea kuwa jamii yenye mshikamano. Mfumo wao wa maisha ulihusisha familia, ukoo na kijiji kwa ujumla, ambapo kila mwanajamii alikuwa na wajibu wa kuchangia maendeleo na ustawi wa jamii.
+
+Maisha ya Wandali yamejengwa zaidi katika shughuli za kilimo na ufugaji mdogo, jambo lililoathiri kwa kiasi kikubwa utamaduni wao. Vyakula vyao vya asili vinavyotokana na mazao ya shambani, makazi yaliyozungukwa na mashamba, pamoja na matumizi ya zana za jadi za kilimo, vinaonyesha jinsi walivyoweza kutumia rasilimali za mazingira yao kwa busara. Aidha, mavazi yao ya jadi, mapambo ya shanga, pamoja na ngoma na nyimbo za asili, vilitumika si kwa ajili ya kujisitiri au kuburudisha tu, bali pia kuonyesha utambulisho wao na kufundisha maadili kwa kizazi kipya.
+
+Kwa upande wa mila za kijamii, Wandali waliheshimu sana taasisi ya familia, ndoa na uongozi wa wazee. Wazee walikuwa washauri wakuu katika jamii na walihusika katika kutatua migogoro, kusimamia mila na kutoa maamuzi muhimu yaliyohusu familia na kijiji. Pia walifundisha vijana kuhusu heshima, uwajibikaji, bidii katika kazi na umuhimu wa kushirikiana. Mafunzo haya yaliwasaidia vijana kukua wakiwa raia wema na walinzi wa utamaduni wao.
+
+Katika masuala ya dini na imani, Wandali waliamini kuwepo kwa Mungu Muumba pamoja na kuheshimu mizimu ya mababu waliodhaniwa kuwa walikuwa walinzi wa familia na jamii. Baadaye, kuenea kwa Ukristo na Uislamu kulileta mabadiliko katika mfumo wa imani, lakini maadili mengi ya jadi kama kuheshimu wazee, kusaidiana na kudumisha umoja yameendelea kuhifadhiwa hadi leo.
+<img src="hit.jpg">
+Kutokana na maendeleo ya elimu, teknolojia na mabadiliko ya kijamii, baadhi ya mila na desturi za Wandali zimebadilika. Nyumba za kisasa zimechukua nafasi ya makazi ya jadi, mavazi ya kisasa yametawala maisha ya kila siku, na vijana wengi wameathiriwa na tamaduni za kisasa. Hata hivyo, katika sherehe za kitamaduni, harusi, maadhimisho ya mavuno na matukio mengine muhimu, bado huonekana matumizi ya mavazi ya jadi, ngoma za asili, nyimbo za kitamaduni na mila zinazodhihirisha utambulisho wa jamii ya Wandali.
+<img src="tii.jpg">
+Kwa ujumla, mila na desturi za Wandali ni sehemu muhimu ya urithi wa kitamaduni wa Tanzania. Zinabeba historia, maarifa na maadili yaliyowajenga kwa miaka mingi. Ni muhimu kwa kizazi cha sasa na kijacho kuendelea kujifunza, kuhifadhi na kuenzi utamaduni huu ili usipotee kutokana na mabadiliko ya dunia ya kisasa. Kwa kufanya hivyo, utamaduni wa Wandali utaendelea kuwa chanzo cha fahari, elimu na utambulisho wa taifa la Tanzania kwa vizazi vijavyo
+</p>
+
+</div>
+
+</div>
+
+<div class="buttons">
+    <a href="wahehe.html" class="btn">⬅ BACK</a>
+    <a href="wanyakyusa.html" class="btn">NEXT ➡</a>
+</div>
+
+<footer>
+    <p>&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.</p>
+</footer>
+
+</body>
+</html>

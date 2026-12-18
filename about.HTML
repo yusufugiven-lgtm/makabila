@@ -6,16 +6,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>About Us | Makabila ya Tanzania</title>
-
-<meta name="description" content="Jifunze historia, mila, desturi na utamaduni wa makabila mbalimbali ya Tanzania.">
+<meta name="description" content="Jifunze historia, mila, desturi, lugha na utamaduni wa makabila mbalimbali ya Tanzania.">
+<meta name="keywords" content="Makabila ya Tanzania, Historia, Utamaduni, Makumbusho, Tanzania">
+<meta name="author" content="Makabila ya Tanzania">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
+:root{
+    --green:#08763c;
+    --dark:#06351f;
+    --gold:#e9b923;
+    --light:#f3f8f4;
+    --white:#fff;
+    --text:#29352e;
+}
 
-/* RESET */
 *{
     margin:0;
     padding:0;
@@ -24,206 +32,321 @@
 
 html{
     scroll-behavior:smooth;
-    scroll-padding-top:100px;
+    scroll-padding-top:90px;
 }
 
 body{
     font-family:'Poppins',sans-serif;
-    background:#f4f7f4;
-    color:#333;
+    background:var(--light);
+    color:var(--text);
     line-height:1.8;
 }
 
-/* HEADER */
-header{
-    background:linear-gradient(135deg,#003d20,#008037,#14532d);
-    color:white;
-    text-align:center;
-    padding:65px 20px;
-    position:relative;
-    overflow:hidden;
+img{
+    max-width:100%;
 }
 
-header:before{
-    content:"";
-    position:absolute;
-    width:300px;
-    height:300px;
-    border:2px solid rgba(255,255,255,.12);
-    border-radius:50%;
-    top:-150px;
-    right:-50px;
+/* HEADER */
+
+header{
+    min-height:340px;
+    background:
+    linear-gradient(120deg,rgba(0,40,20,.92),rgba(0,110,55,.72)),
+    url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1800&q=85");
+    background-position:center;
+    background-size:cover;
+    color:white;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:65px 20px;
+}
+
+header .small-title{
+    color:var(--gold);
+    font-weight:700;
+    letter-spacing:4px;
+    margin-bottom:12px;
 }
 
 header h1{
-    font-size:42px;
+    font-size:clamp(32px,5vw,55px);
     font-weight:800;
     letter-spacing:2px;
-    position:relative;
 }
 
 header p{
     max-width:850px;
     margin:15px auto 0;
-    font-size:16px;
-    color:#e5ffe9;
-    position:relative;
+    color:#efffee;
+    font-size:15px;
 }
 
-/* NAVBAR */
+/* NAVIGATION */
+
 .top-nav{
-    background:#101c16;
+    background:#10251a;
     display:flex;
     justify-content:center;
+    align-items:center;
     flex-wrap:wrap;
     position:sticky;
     top:0;
     z-index:1000;
-    box-shadow:0 4px 15px rgba(0,0,0,.2);
+    box-shadow:0 4px 15px #0002;
 }
 
 .top-nav a{
     color:white;
     text-decoration:none;
-    padding:17px 22px;
-    font-size:14px;
+    padding:15px 19px;
+    font-size:13px;
     font-weight:600;
     transition:.3s;
 }
 
 .top-nav a:hover,
 .top-nav a.active{
-    background:#008037;
-    color:#fff;
+    background:var(--green);
+    color:white;
 }
 
-/* PAGE CONTAINER */
+/* LANGUAGE */
+
+.language-box{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    padding:8px;
+    background:#10251a;
+}
+
+.language-box select{
+    padding:9px 12px;
+    border:1px solid var(--gold);
+    border-radius:7px;
+    background:white;
+    color:var(--dark);
+    font-family:inherit;
+    font-weight:600;
+    outline:none;
+    cursor:pointer;
+}
+
+/* CONTAINER */
+
 .container{
     display:flex;
+    align-items:flex-start;
+    gap:25px;
     width:95%;
     max-width:1450px;
     margin:35px auto;
-    gap:25px;
-    align-items:flex-start;
 }
 
 /* SIDEBAR */
+
 .sidebar{
-    width:265px;
-    min-width:265px;
+    width:260px;
+    min-width:260px;
     background:linear-gradient(160deg,#064e2b,#08763c);
     border-radius:15px;
-    padding:23px 18px;
-    box-shadow:0 8px 25px rgba(0,0,0,.12);
+    padding:22px 17px;
     position:sticky;
     top:85px;
+    box-shadow:0 8px 25px #0002;
 }
 
 .sidebar h2{
-    color:#ffd700;
+    color:var(--gold);
+    font-size:19px;
     text-align:center;
-    font-size:20px;
-    margin-bottom:20px;
+    margin-bottom:17px;
+    border-bottom:1px solid #ffffff55;
     padding-bottom:12px;
-    border-bottom:2px solid rgba(255,255,255,.2);
 }
 
 .sidebar ul{
     list-style:none;
 }
 
-.sidebar ul li{
-    margin:7px 0;
+.sidebar li{
+    margin:6px 0;
 }
 
-.sidebar ul li a{
+.sidebar a{
     display:block;
     color:white;
     text-decoration:none;
-    padding:11px 13px;
-    border-radius:8px;
-    font-size:14px;
-    font-weight:500;
+    padding:10px 12px;
+    border-radius:7px;
+    font-size:13px;
     transition:.3s;
 }
 
-.sidebar ul li a:hover{
-    background:#ffd700;
-    color:#064e2b;
-    padding-left:22px;
+.sidebar a:hover{
+    background:var(--gold);
+    color:var(--dark);
+    padding-left:20px;
 }
 
-/* MAIN CONTENT */
+.sidebar .side-note{
+    margin-top:20px;
+    padding:12px;
+    background:#ffffff18;
+    color:white;
+    border-radius:8px;
+    font-size:12px;
+}
+
+/* MAIN */
+
 .main-content{
     flex:1;
     min-width:0;
     background:white;
-    padding:35px;
     border-radius:15px;
-    box-shadow:0 8px 30px rgba(0,0,0,.07);
+    padding:35px;
+    box-shadow:0 8px 30px #0000000c;
 }
 
-.main-content h2{
-    color:#006b35;
+.section{
+    padding:20px 0 30px;
+    border-bottom:1px solid #e8eee9;
+}
+
+.section:last-child{
+    border-bottom:none;
+}
+
+.section h2{
+    color:var(--green);
     font-size:25px;
     text-align:center;
-    margin:25px 0 15px;
+    margin-bottom:17px;
     font-weight:700;
 }
 
-.main-content h2:first-child{
-    margin-top:0;
+.section h3{
+    color:var(--dark);
+    margin:15px 0 8px;
+    font-size:18px;
 }
 
-.main-content h3{
-    color:#08763c;
-    margin:15px 0;
-}
-
-.main-content p{
+.section p{
     text-align:justify;
+    font-size:14px;
     margin:12px 0;
-    font-size:15px;
 }
 
-.main-content img{
-    width:100%;
-    max-width:750px;
-    height:350px;
-    object-fit:cover;
-    display:block;
-    margin:22px auto;
-    border-radius:13px;
-    box-shadow:0 7px 20px rgba(0,0,0,.16);
-    transition:.4s;
-}
-
-.main-content img:hover{
-    transform:scale(1.015);
-}
-
-/* SECTION */
-.section{
-    padding:20px 0;
-    border-bottom:1px solid #e5e5e5;
-}
-
-/* CULTURAL LIST */
-.main-content ul{
+.section ul{
     padding-left:25px;
     margin:15px 0;
 }
 
-.main-content ul li{
+.section li{
     margin:8px 0;
+    font-size:14px;
+}
+
+/* IMAGES */
+
+.section-image{
+    width:100%;
+    height:370px;
+    object-fit:cover;
+    display:block;
+    border-radius:13px;
+    margin:22px auto;
+    box-shadow:0 7px 20px #0002;
+    transition:.4s;
+}
+
+.section-image:hover{
+    transform:scale(1.015);
+}
+
+/* IMAGE GRID */
+
+.image-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+    margin:20px 0;
+}
+
+.image-card{
+    overflow:hidden;
+    background:#f4f8f4;
+    border-radius:12px;
+    box-shadow:0 4px 15px #00000010;
+}
+
+.image-card img{
+    width:100%;
+    height:210px;
+    object-fit:cover;
+    display:block;
+    transition:.4s;
+}
+
+.image-card:hover img{
+    transform:scale(1.06);
+}
+
+.image-card h3{
+    padding:10px 13px;
+    font-size:14px;
+    color:var(--green);
+    margin:0;
+}
+
+/* INFO CARDS */
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:17px;
+    margin:20px 0;
+}
+
+.info-card{
+    background:#f1f8f2;
+    border-left:4px solid var(--green);
+    border-radius:10px;
+    padding:18px;
+    transition:.3s;
+}
+
+.info-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 8px 20px #0001;
+}
+
+.info-card .emoji{
+    font-size:30px;
+}
+
+.info-card h3{
+    color:var(--green);
+    font-size:16px;
+    margin:7px 0;
+}
+
+.info-card p{
+    font-size:13px;
 }
 
 /* MAP */
+
 .map-container{
+    border-radius:13px;
     overflow:hidden;
-    border-radius:14px;
-    box-shadow:0 5px 18px rgba(0,0,0,.12);
     margin:20px 0;
+    box-shadow:0 5px 20px #0002;
 }
 
 .map-container iframe{
@@ -233,12 +356,13 @@ header p{
     display:block;
 }
 
-/* CONTACT CARD */
+/* CONTACT */
+
 .contact-card{
-    background:#f0f8f2;
-    border-left:5px solid #008037;
-    border-radius:10px;
-    padding:20px;
+    background:#eff8f1;
+    padding:22px;
+    border-radius:12px;
+    border-left:5px solid var(--green);
     margin-top:20px;
 }
 
@@ -250,127 +374,103 @@ header p{
 .contact-card li{
     margin:12px 0;
     overflow-wrap:anywhere;
+    font-size:14px;
 }
 
 .contact-card a{
-    color:#006b35;
+    color:var(--green);
     text-decoration:none;
 }
 
-.contact-card a:hover{
-    text-decoration:underline;
-}
-
 /* BUTTONS */
+
 .buttons{
     text-align:center;
-    margin:35px 0 10px;
+    padding:25px 0;
 }
 
 .btn{
     display:inline-block;
-    background:#008037;
+    background:var(--green);
     color:white;
-    text-decoration:none;
-    padding:12px 23px;
+    padding:12px 22px;
     border-radius:8px;
-    margin:6px;
+    text-decoration:none;
+    font-size:13px;
     font-weight:600;
-    font-size:14px;
+    margin:6px;
     transition:.3s;
 }
 
 .btn:hover{
-    background:#004d26;
+    background:var(--dark);
     transform:translateY(-3px);
 }
 
 /* FOOTER */
+
 footer{
-    background:#101c16;
+    background:#10251a;
     color:white;
     text-align:center;
-    padding:35px 20px;
+    padding:40px 20px;
     margin-top:40px;
 }
 
 footer h3{
-    color:#ffd700;
-    margin-bottom:10px;
+    color:var(--gold);
+    font-size:22px;
 }
 
 footer p{
     font-size:13px;
-    margin:7px 0;
     color:#ddd;
+    margin:8px 0;
 }
 
 /* BACK TO TOP */
+
 .back-top{
     position:fixed;
     bottom:22px;
     right:22px;
-    background:#008037;
+    background:var(--green);
     color:white;
     text-decoration:none;
-    padding:12px 16px;
+    padding:10px 16px;
     border-radius:50%;
-    font-size:20px;
-    box-shadow:0 4px 12px rgba(0,0,0,.2);
+    font-size:22px;
     z-index:999;
-    transition:.3s;
+    box-shadow:0 4px 15px #0003;
 }
 
 .back-top:hover{
-    background:#004d26;
-    transform:translateY(-4px);
+    background:var(--dark);
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.main-content{
+    animation:fadeUp .8s ease;
 }
 
 /* RESPONSIVE */
+
 @media(max-width:900px){
 
     .container{
-        width:94%;
-    }
-
-    .sidebar{
-        width:230px;
-        min-width:230px;
-    }
-
-    .main-content{
-        padding:23px;
-    }
-
-}
-
-@media(max-width:700px){
-
-    header{
-        padding:45px 15px;
-    }
-
-    header h1{
-        font-size:29px;
-    }
-
-    header p{
-        font-size:14px;
-    }
-
-    .top-nav{
-        position:relative;
-    }
-
-    .top-nav a{
-        padding:12px 14px;
-        font-size:12px;
-    }
-
-    .container{
         flex-direction:column;
-        width:94%;
-        margin:20px auto;
     }
 
     .sidebar{
@@ -381,48 +481,71 @@ footer p{
 
     .sidebar ul{
         display:grid;
-        grid-template-columns:repeat(2,1fr);
+        grid-template-columns:repeat(3,1fr);
         gap:5px;
-    }
-
-    .sidebar ul li{
-        margin:2px 0;
     }
 
     .main-content{
         width:100%;
-        padding:18px;
+        padding:24px;
+    }
+}
+
+@media(max-width:600px){
+
+    header{
+        min-height:280px;
+        padding:40px 15px;
     }
 
-    .main-content h2{
+    .top-nav{
+        position:relative;
+    }
+
+    .top-nav a{
+        padding:11px 12px;
+        font-size:11px;
+    }
+
+    .language-box{
+        width:100%;
+    }
+
+    .container{
+        width:94%;
+        margin:20px auto;
+    }
+
+    .sidebar ul{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .main-content{
+        padding:17px;
+    }
+
+    .section h2{
         font-size:21px;
     }
 
-    .main-content p{
-        font-size:14px;
+    .section-image{
+        height:230px;
     }
 
-    .main-content img{
-        height:230px;
+    .image-grid,
+    .info-grid{
+        grid-template-columns:1fr;
     }
 
     .map-container iframe{
         height:280px;
     }
-
 }
 
-@media(max-width:380px){
-
+@media(max-width:360px){
     .sidebar ul{
         grid-template-columns:1fr;
     }
-
-    .top-nav a{
-        padding:10px;
-        font-size:11px;
-    }
-
 }
 
 </style>
@@ -431,289 +554,805 @@ footer p{
 <body id="top">
 
 <!-- HEADER -->
+
 <header>
+    <div class="small-title">TANZANIA CULTURAL HERITAGE</div>
 
-<h1>ABOUT US</h1>
+    <h1 data-i18n="headerTitle">ABOUT US</h1>
 
-<p>
-Karibu kwenye mfumo wa Makabila ya Tanzania.
-Jifunze historia, mila, desturi, lugha na utamaduni
-wa makabila mbalimbali nchini Tanzania.
-</p>
-
+    <p data-i18n="headerDesc">
+        Karibu kwenye mfumo wa Makabila ya Tanzania.
+        Jifunze historia, mila, desturi, lugha na utamaduni
+        wa makabila mbalimbali nchini Tanzania.
+    </p>
 </header>
 
 <!-- NAVIGATION -->
+
 <nav class="top-nav">
 
-<a href="index.html">HOME</a>
+    <a href="index.html" data-i18n="home">HOME</a>
 
-<a href="about.html" class="active">ABOUT</a>
+    <a href="about.html" class="active" data-i18n="about">ABOUT</a>
 
-<a href="gallery.html">GALLERY</a>
+    <a href="gallery.html" data-i18n="gallery">GALLERY</a>
 
-<a href="contact.html">CONTACT</a>
+    <a href="contact.html" data-i18n="contact">CONTACT</a>
 
-<a href="historia.html">OTHER</a>
+    <a href="historia.html" data-i18n="other">OTHER</a>
+
+    <div class="language-box">
+        <select id="languageSelect" aria-label="Select language">
+            <option value="sw">🇹🇿 Kiswahili</option>
+            <option value="en">🇬🇧 English</option>
+            <option value="fr">🇫🇷 Français</option>
+            <option value="zh">🇨🇳 中文</option>
+        </select>
+    </div>
 
 </nav>
 
 <!-- MAIN CONTAINER -->
+
 <div class="container">
 
 <!-- SIDEBAR -->
+
 <aside class="sidebar">
 
-<h2>MAKABILA</h2>
+    <h2 data-i18n="tribes">MAKABILA</h2>
 
-<ul>
+    <ul>
+        <li><a href="wachaga.html">Wachaga</a></li>
+        <li><a href="wahaya.html">Wahaya</a></li>
+        <li><a href="wasukuma.html">Wasukuma</a></li>
+        <li><a href="wahehe.html">Wahehe</a></li>
+        <li><a href="wangoni.html">Wangoni</a></li>
+        <li><a href="wanyakyusa.html">Wanyakyusa</a></li>
+        <li><a href="wamakonde.html">Wamakonde</a></li>
+        <li><a href="wandali.html">Wandali</a></li>
+        <li><a href="wasafwa.html">Wasafwa</a></li>
+        <li><a href="wakinga.html">Wakinga</a></li>
+        <li><a href="wazaramo.html">Wazaramo</a></li>
+    </ul>
 
-<li><a href="wachaga.html">Wachaga</a></li>
-<li><a href="wahaya.html">Wahaya</a></li>
-<li><a href="wasukuma.html">Wasukuma</a></li>
-<li><a href="wahehe.html">Wahehe</a></li>
-<li><a href="wangoni.html">Wangoni</a></li>
-<li><a href="wanyakyusa.html">Wanyakyusa</a></li>
-<li><a href="wamakonde.html">Wamakonde</a></li>
-<li><a href="wandali.html">Wandali</a></li>
-<li><a href="wasafwa.html">Wasafwa</a></li>
-<li><a href="wakinga.html">Wakinga</a></li>
-<li><a href="wazaramo.html">Wazaramo</a></li>
-
-</ul>
+    <div class="side-note" data-i18n="sideNote">
+        Gundua historia na urithi wa makabila ya Tanzania.
+    </div>
 
 </aside>
 
-<!-- CONTENT -->
+<!-- MAIN CONTENT -->
+
 <main class="main-content">
 
+<!-- WELCOME -->
+
 <section class="section">
 
-<h2 id="history">Karibu Makabila ya Tanzania</h2>
+    <h2 data-i18n="welcomeTitle">Karibu Makabila ya Tanzania</h2>
 
-<p>
-Makabila ya Tanzania ni tovuti inayolenga kutangaza urithi wa kitamaduni wa
-Tanzania. Kupitia tovuti hii utaweza kujifunza historia ya makabila mbalimbali,
-lugha zao, vyakula vya asili, mavazi, ngoma za jadi pamoja na maeneo muhimu ya
-makumbusho yanayohifadhi historia ya taifa letu.
-</p>
+    <img
+    class="section-image"
+    src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=85"
+    alt="Mandhari ya asili ya Afrika"
+    loading="lazy">
+
+    <p data-i18n="welcomeText">
+        Makabila ya Tanzania ni tovuti inayolenga kutangaza na
+        kuhifadhi urithi wa kitamaduni wa Tanzania. Kupitia tovuti
+        hii utaweza kujifunza historia ya makabila mbalimbali,
+        lugha zao, vyakula vya asili, mavazi, ngoma za jadi na
+        maeneo muhimu ya kihistoria.
+    </p>
+
+    <p data-i18n="welcomeText2">
+        Tunatumia teknolojia ya kisasa kuunganisha kizazi cha sasa
+        na historia ya mababu zetu. Tovuti hii ni sehemu ya kujifunza,
+        kutafiti na kutangaza utajiri wa utamaduni wa taifa letu.
+    </p>
 
 </section>
 
+<!-- MUSEUM -->
+
 <section class="section">
 
-<h2 id="museum">Makumbusho ya Taifa na Nyumba ya Utamaduni</h2>
+    <h2 data-i18n="museumTitle">
+        Makumbusho ya Taifa na Nyumba ya Utamaduni
+    </h2>
 
-<img src="98.jpg" alt="Makumbusho ya Taifa la Tanzania" loading="lazy">
+    <img
+    class="section-image"
+    src="https://images.unsplash.com/photo-1564399579883-451a5d44ec08?auto=format&fit=crop&w=1200&q=85"
+    alt="Jengo la kihistoria"
+    loading="lazy">
 
-<p>
-Makumbusho ya Taifa la Tanzania yapo katikati ya Jiji la Dar es Salaam.
-Makumbusho haya yanatunza historia ya Tanzania kuanzia enzi za kale hadi
-kipindi cha uhuru. Wageni wanaweza kuona mabaki ya kale, silaha za jadi,
-vifaa vya uwindaji, mavazi ya makabila mbalimbali, ramani za kihistoria,
-pamoja na sanaa za kitamaduni.
-</p>
+    <p data-i18n="museumText">
+        Makumbusho ya Taifa na Nyumba ya Utamaduni ni sehemu muhimu
+        ya kuhifadhi na kuonesha historia ya Tanzania. Yapo Dar es
+        Salaam na yanaonesha historia ya nchi kuanzia enzi za kale
+        hadi vipindi vya kisasa.
+    </p>
 
-<p>
-Ndani ya makumbusho haya pia kuna maktaba, ukumbi wa maonesho, sehemu za
-kujifunzia historia pamoja na duka la kuuza zawadi mbalimbali za kitamaduni.
-</p>
+    <p data-i18n="museumText2">
+        Wageni wanaweza kujifunza kuhusu akiolojia, historia ya
+        mwanadamu, sanaa, utamaduni, mapambano ya uhuru na urithi
+        wa jamii mbalimbali za Tanzania.
+    </p>
 
 </section>
 
+<!-- VILLAGE MUSEUM -->
+
 <section class="section">
 
-<h2>Village Museum (Kijiji cha Makumbusho)</h2>
+    <h2 data-i18n="villageTitle">Village Museum - Kijiji cha Makumbusho</h2>
 
-<img src="99.jpg" alt="Kijiji cha Makumbusho" loading="lazy">
+    <img
+    class="section-image"
+    src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1200&q=85"
+    alt="Utamaduni wa Afrika"
+    loading="lazy">
 
-<p>
-Kijiji cha Makumbusho kilichopo Bagamoyo Road, Dar es Salaam kina nyumba za
-jadi zinazowakilisha makabila mbalimbali ya Tanzania. Wageni wanaweza
-kutembelea nyumba hizo na kujifunza namna watu walivyoishi zamani.
-</p>
+    <p data-i18n="villageText">
+        Kijiji cha Makumbusho kilichopo Dar es Salaam kinaonesha
+        nyumba za jadi zinazowakilisha mitindo mbalimbali ya maisha
+        ya jamii za Tanzania. Wageni wanaweza kujifunza namna
+        watu walivyojenga nyumba, kupika, kulima na kuishi zamani.
+    </p>
 
-<p>
-Pia huandaliwa maonesho ya ngoma za asili, utengenezaji wa vikapu,
-uchongaji wa vinyago na shughuli nyingine za kitamaduni.
-</p>
+    <p data-i18n="villageText2">
+        Pia kuna maonesho ya ngoma za asili, ufundi wa mikono,
+        uchongaji wa vinyago na shughuli nyingine zinazohusiana
+        na utamaduni wa jamii mbalimbali.
+    </p>
 
 </section>
 
+<!-- OLDUVAI -->
+
 <section class="section">
 
-<h2>Olduvai Gorge Museum</h2>
+    <h2 data-i18n="olduvaiTitle">Olduvai Gorge - Historia ya Mwanadamu</h2>
 
-<img src="od.jpg" alt="Olduvai Gorge Museum" loading="lazy">
+    <img
+    class="section-image"
+    src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1200&q=85"
+    alt="Mandhari ya hifadhi za Tanzania"
+    loading="lazy">
 
-<p>
-Makumbusho ya Olduvai Gorge yaliyopo Ngorongoro yanajulikana duniani kwa
-historia ya mabaki ya mwanadamu wa kale yaliyogunduliwa na watafiti.
-Makumbusho haya yanaonesha historia ya mwanadamu, visukuku na zana za mawe
-zilizotumiwa maelfu ya miaka iliyopita.
-</p>
+    <p data-i18n="olduvaiText">
+        Olduvai Gorge iliyopo katika eneo la Ngorongoro ni mojawapo
+        ya maeneo muhimu duniani katika utafiti wa historia ya
+        mwanadamu. Eneo hili linajulikana kwa mabaki ya kale ya
+        viumbe na zana za mawe zilizogunduliwa na watafiti.
+    </p>
+
+    <p data-i18n="olduvaiText2">
+        Tafiti zilizofanyika hapa zimechangia sana kuelewa maendeleo
+        ya mwanadamu wa kale na maisha yake katika kipindi cha
+        maelfu na mamilioni ya miaka iliyopita.
+    </p>
 
 </section>
 
+<!-- CULTURE -->
+
 <section class="section">
 
-<h2 id="gift">Zawadi za Kitamaduni</h2>
+    <h2 data-i18n="cultureTitle">Utajiri wa Utamaduni wa Tanzania</h2>
 
-<img src="08.jpg" alt="Zawadi za kitamaduni Tanzania" loading="lazy">
+    <div class="image-grid">
 
-<p>
-Baada ya kutembelea makumbusho unaweza kununua zawadi mbalimbali kama
-kumbukumbu za safari yako.
-</p>
+        <div class="image-card">
+            <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=700&q=80"
+            alt="Sherehe za kitamaduni" loading="lazy">
+            <h3 data-i18n="culture1">Sherehe na Ngoma za Jadi</h3>
+        </div>
 
-<ul>
+        <div class="image-card">
+            <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=700&q=80"
+            alt="Sanaa na utamaduni" loading="lazy">
+            <h3 data-i18n="culture2">Sanaa za Kitamaduni</h3>
+        </div>
 
-<li>🪵 Vinyago vya mbao</li>
-<li>🧺 Vikapu vya asili</li>
-<li>📿 Shanga za Kimaasai</li>
-<li>👕 Vitenge na Khanga</li>
-<li>🎨 Michoro ya Tingatinga</li>
-<li>☕ Kahawa ya Tanzania</li>
-<li>🍃 Chai ya Tanzania</li>
-<li>📚 Vitabu vya Historia</li>
-<li>🧲 Fridge Magnets</li>
-<li>👜 Mikoba ya kitamaduni</li>
-<li>🎁 Sanamu za asili</li>
+        <div class="image-card">
+            <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=700&q=80"
+            alt="Chakula" loading="lazy">
+            <h3 data-i18n="culture3">Vyakula vya Asili</h3>
+        </div>
 
-</ul>
+        <div class="image-card">
+            <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=700&q=80"
+            alt="Sanaa za Afrika" loading="lazy">
+            <h3 data-i18n="culture4">Urithi wa Sanaa</h3>
+        </div>
+
+    </div>
+
+    <p data-i18n="cultureText">
+        Tanzania ina utajiri mkubwa wa tamaduni. Kila jamii ina
+        historia yake, lugha, vyakula, mavazi, nyimbo na desturi
+        zinazochangia utambulisho wa taifa.
+    </p>
 
 </section>
 
+<!-- GIFTS -->
+
 <section class="section">
 
-<h2 id="location">Mahali zilipo Makumbusho</h2>
+    <h2 data-i18n="giftTitle">Zawadi za Kitamaduni</h2>
 
-<h3>📍 National Museum - Dar es Salaam</h3>
+    <img
+    class="section-image"
+    src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1200&q=85"
+    alt="Sanaa na bidhaa za mikono"
+    loading="lazy">
 
-<div class="map-container">
+    <p data-i18n="giftText">
+        Tanzania ina bidhaa nyingi za kitamaduni zinazotengenezwa
+        kwa kutumia ujuzi wa jadi. Bidhaa hizi zinawakilisha
+        ubunifu na urithi wa jamii mbalimbali.
+    </p>
 
-<iframe
-src="https://maps.google.com/maps?q=National%20Museum%20and%20House%20of%20Culture%20Dar%20es%20Salaam&t=&z=15&ie=UTF8&iwloc=&output=embed"
-allowfullscreen
-loading="lazy"
-referrerpolicy="no-referrer-when-downgrade">
-</iframe>
-
-</div>
+    <ul>
+        <li data-i18n="gift1">Vinyago vya mbao</li>
+        <li data-i18n="gift2">Vikapu vya asili</li>
+        <li data-i18n="gift3">Shanga za Kimaasai</li>
+        <li data-i18n="gift4">Vitenge na Khanga</li>
+        <li data-i18n="gift5">Michoro ya Tingatinga</li>
+        <li data-i18n="gift6">Kahawa na chai ya Tanzania</li>
+        <li data-i18n="gift7">Vitabu vya historia</li>
+        <li data-i18n="gift8">Mikoba ya kitamaduni</li>
+    </ul>
 
 </section>
 
+<!-- IMPORTANCE -->
+
 <section class="section">
 
-<h2 id="transport">Jinsi ya Kufika</h2>
+    <h2 data-i18n="importanceTitle">Umuhimu wa Kuhifadhi Utamaduni</h2>
 
-<img src="usa.png" alt="Usafiri wa kufika makumbusho" loading="lazy">
+    <div class="info-grid">
 
-<p>
-Unaweza kufika kwenye makumbusho kwa kutumia:
-</p>
+        <div class="info-card">
+            <div class="emoji">📚</div>
+            <h3 data-i18n="info1Title">Elimu</h3>
+            <p data-i18n="info1Text">
+                Kusaidia wanafunzi na watafiti kujifunza historia.
+            </p>
+        </div>
 
-<ul>
+        <div class="info-card">
+            <div class="emoji">🌍</div>
+            <h3 data-i18n="info2Title">Utalii</h3>
+            <p data-i18n="info2Text">
+                Kutangaza urithi wa Tanzania kwa wageni.
+            </p>
+        </div>
 
-<li>🚗 Gari binafsi</li>
-<li>🚕 Taxi</li>
-<li>🚌 Daladala</li>
-<li>🏍 Bajaji au Bodaboda</li>
-<li>🚌 Mabasi ya mikoani</li>
+        <div class="info-card">
+            <div class="emoji">🎭</div>
+            <h3 data-i18n="info3Title">Utamaduni</h3>
+            <p data-i18n="info3Text">
+                Kuhifadhi mila, desturi na sanaa za jamii.
+            </p>
+        </div>
 
-</ul>
+        <div class="info-card">
+            <div class="emoji">🤝</div>
+            <h3 data-i18n="info4Title">Umoja</h3>
+            <p data-i18n="info4Text">
+                Kuhamasisha umoja na kuheshimiana katika jamii.
+            </p>
+        </div>
 
-<p>
-Makumbusho mengi yana mabango yanayoonyesha njia ya kuingia pamoja na sehemu
-maalumu za maegesho ya magari.
-</p>
+    </div>
 
 </section>
 
+<!-- LOCATION -->
+
 <section class="section">
 
-<h2 id="contact">Mawasiliano</h2>
+    <h2 data-i18n="locationTitle">Mahali zilipo Makumbusho</h2>
 
-<p>
-Kwa maelezo zaidi kuhusu makumbusho na utalii wa kitamaduni nchini Tanzania,
-unaweza kuwasiliana nasi kupitia taarifa zifuatazo:
-</p>
+    <h3 data-i18n="nationalMuseum">📍 National Museum - Dar es Salaam</h3>
 
-<div class="contact-card">
+    <p data-i18n="locationText">
+        Tumia ramani hapa chini kuona eneo la Makumbusho ya Taifa
+        na Nyumba ya Utamaduni jijini Dar es Salaam.
+    </p>
 
-<ul>
+    <div class="map-container">
 
-<li>📧 <strong>Email:</strong>
-<a href="mailto:yusufugiven@gmail.com">yusufugiven@gmail.com</a>
-</li>
+        <iframe
+        src="https://maps.google.com/maps?q=National%20Museum%20and%20House%20of%20Culture%20Dar%20es%20Salaam&t=&z=15&ie=UTF8&iwloc=&output=embed"
+        loading="lazy"
+        allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"
+        title="National Museum Dar es Salaam">
+        </iframe>
 
-<li>📞 <strong>Simu:</strong>
-<a href="tel:+255753389563">+255 753 389 563</a>
-</li>
-
-<li>🌐 <strong>Website:</strong>
-www.makabilayatanzania.co.tz
-</li>
-
-<li>📍 <strong>Ofisi:</strong>
-Dar es Salaam, Tanzania
-</li>
-
-</ul>
-
-</div>
+    </div>
 
 </section>
 
+<!-- TRANSPORT -->
+
 <section class="section">
 
-<h2>Dhamira Yetu</h2>
+    <h2 data-i18n="transportTitle">Jinsi ya Kufika</h2>
 
-<p>
-Tunajitahidi kuhifadhi na kueneza historia, mila, desturi na utamaduni wa
-makabila mbalimbali ya Tanzania kwa kutumia teknolojia ya kisasa.
-Tovuti hii imeandaliwa ili kuwasaidia wanafunzi, watafiti, watalii na jamii
-kwa ujumla kupata taarifa kuhusu urithi wa kitamaduni wa Tanzania.
-</p>
+    <p data-i18n="transportText">
+        Unaweza kutumia njia mbalimbali za usafiri kufika
+        kwenye maeneo ya makumbusho:
+    </p>
+
+    <ul>
+        <li data-i18n="transport1">Gari binafsi</li>
+        <li data-i18n="transport2">Taxi</li>
+        <li data-i18n="transport3">Daladala</li>
+        <li data-i18n="transport4">Bajaji au Bodaboda</li>
+        <li data-i18n="transport5">Usafiri wa umma</li>
+    </ul>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="section">
+
+    <h2 data-i18n="contactTitle">Mawasiliano</h2>
+
+    <p data-i18n="contactText">
+        Kwa maelezo zaidi kuhusu tovuti ya Makabila ya Tanzania,
+        tumia mawasiliano yafuatayo:
+    </p>
+
+    <div class="contact-card">
+
+        <ul>
+
+            <li>
+                📧 <strong>Email:</strong>
+                <a href="mailto:yusufugiven@gmail.com">
+                    yusufugiven@gmail.com
+                </a>
+            </li>
+
+            <li>
+                📞 <strong data-i18n="phoneLabel">Simu:</strong>
+                <a href="tel:+255753389563">
+                    +255 753 389 563
+                </a>
+            </li>
+
+            <li>
+                🌐 <strong>Website:</strong>
+                <a href="https://yusufugiven-lgtm.github.io/makabila-tz-king/">
+                    Makabila ya Tanzania
+                </a>
+            </li>
+
+            <li>
+                📍 <strong data-i18n="officeLabel">Ofisi:</strong>
+                Dar es Salaam, Tanzania
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<!-- MISSION -->
+
+<section class="section">
+
+    <h2 data-i18n="missionTitle">Dhamira Yetu</h2>
+
+    <p data-i18n="missionText">
+        Dhamira yetu ni kuhifadhi, kuendeleza na kueneza historia,
+        mila, desturi na utamaduni wa makabila mbalimbali ya
+        Tanzania kwa kutumia teknolojia ya kisasa.
+    </p>
+
+    <p data-i18n="missionText2">
+        Tunataka kuwa chanzo cha maarifa kwa wanafunzi,
+        walimu, watafiti, watalii na jamii kwa ujumla.
+        Tunathamini urithi wetu na tunahamasisha kizazi kijacho
+        kuujua na kuuhifadhi.
+    </p>
 
 </section>
 
 <!-- BUTTONS -->
+
 <div class="buttons">
 
-<a href="index.html" class="btn">🏠 HOME</a>
+    <a href="index.html" class="btn" data-i18n="homeButton">🏠 HOME</a>
 
-<a href="gallery.html" class="btn">🖼 GALLERY</a>
+    <a href="gallery.html" class="btn" data-i18n="galleryButton">🖼 GALLERY</a>
 
-<a href="contact.html" class="btn">📞 CONTACT</a>
+    <a href="contact.html" class="btn" data-i18n="contactButton">📞 CONTACT</a>
 
 </div>
 
 </main>
-
 </div>
 
 <!-- FOOTER -->
+
 <footer>
 
-<h3>MAKABILA YA TANZANIA</h3>
+    <h3>MAKABILA YA TANZANIA</h3>
 
-<p>
-Kuhifadhi Historia, Mila, Desturi na Utamaduni wa Taifa Letu.
-</p>
+    <p data-i18n="footerText">
+        Kuhifadhi Historia, Mila, Desturi na Utamaduni wa Taifa Letu.
+    </p>
 
-<p>
-&copy; 2026 Makabila ya Tanzania. Haki zote zimehifadhiwa.
-</p>
+    <p>
+        © <span id="year"></span> Makabila ya Tanzania.
+        <span data-i18n="rights">Haki zote zimehifadhiwa.</span>
+    </p>
 
-<p>
-Imeandaliwa kwa ajili ya kujifunza historia na kutangaza
-urithi wa kitamaduni wa Tanzania.
-</p>
+    <p data-i18n="footerText2">
+        Imeandaliwa kwa ajili ya kujifunza historia na kutangaza
+        urithi wa kitamaduni wa Tanzania.
+    </p>
 
 </footer>
 
 <a href="#top" class="back-top" title="Rudi juu">↑</a>
+
+<script>
+
+/* CURRENT YEAR */
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+/* FOUR LANGUAGE TRANSLATIONS */
+
+const translations = {
+
+sw:{
+headerTitle:"KUHUSU SISI",
+headerDesc:"Karibu kwenye mfumo wa Makabila ya Tanzania. Jifunze historia, mila, desturi, lugha na utamaduni wa makabila mbalimbali nchini Tanzania.",
+home:"HOME",
+about:"KUHUSU SISI",
+gallery:"PICHA",
+contact:"MAWASILIANO",
+other:"NYINGINE",
+tribes:"MAKABILA",
+sideNote:"Gundua historia na urithi wa makabila ya Tanzania.",
+welcomeTitle:"Karibu Makabila ya Tanzania",
+welcomeText:"Makabila ya Tanzania ni tovuti inayolenga kutangaza na kuhifadhi urithi wa kitamaduni wa Tanzania. Kupitia tovuti hii utaweza kujifunza historia ya makabila mbalimbali, lugha zao, vyakula vya asili, mavazi, ngoma za jadi na maeneo muhimu ya kihistoria.",
+welcomeText2:"Tunatumia teknolojia ya kisasa kuunganisha kizazi cha sasa na historia ya mababu zetu. Tovuti hii ni sehemu ya kujifunza, kutafiti na kutangaza utajiri wa utamaduni wa taifa letu.",
+museumTitle:"Makumbusho ya Taifa na Nyumba ya Utamaduni",
+museumText:"Makumbusho ya Taifa na Nyumba ya Utamaduni ni sehemu muhimu ya kuhifadhi na kuonesha historia ya Tanzania. Yapo Dar es Salaam na yanaonesha historia ya nchi kuanzia enzi za kale hadi vipindi vya kisasa.",
+museumText2:"Wageni wanaweza kujifunza kuhusu akiolojia, historia ya mwanadamu, sanaa, utamaduni, mapambano ya uhuru na urithi wa jamii mbalimbali za Tanzania.",
+villageTitle:"Village Museum - Kijiji cha Makumbusho",
+villageText:"Kijiji cha Makumbusho kilichopo Dar es Salaam kinaonesha nyumba za jadi zinazowakilisha mitindo mbalimbali ya maisha ya jamii za Tanzania. Wageni wanaweza kujifunza namna watu walivyojenga nyumba, kupika, kulima na kuishi zamani.",
+villageText2:"Pia kuna maonesho ya ngoma za asili, ufundi wa mikono, uchongaji wa vinyago na shughuli nyingine zinazohusiana na utamaduni wa jamii mbalimbali.",
+olduvaiTitle:"Olduvai Gorge - Historia ya Mwanadamu",
+olduvaiText:"Olduvai Gorge iliyopo katika eneo la Ngorongoro ni mojawapo ya maeneo muhimu duniani katika utafiti wa historia ya mwanadamu. Eneo hili linajulikana kwa mabaki ya kale ya viumbe na zana za mawe zilizogunduliwa na watafiti.",
+olduvaiText2:"Tafiti zilizofanyika hapa zimechangia sana kuelewa maendeleo ya mwanadamu wa kale na maisha yake katika kipindi cha maelfu na mamilioni ya miaka iliyopita.",
+cultureTitle:"Utajiri wa Utamaduni wa Tanzania",
+culture1:"Sherehe na Ngoma za Jadi",
+culture2:"Sanaa za Kitamaduni",
+culture3:"Vyakula vya Asili",
+culture4:"Urithi wa Sanaa",
+cultureText:"Tanzania ina utajiri mkubwa wa tamaduni. Kila jamii ina historia yake, lugha, vyakula, mavazi, nyimbo na desturi zinazochangia utambulisho wa taifa.",
+giftTitle:"Zawadi za Kitamaduni",
+giftText:"Tanzania ina bidhaa nyingi za kitamaduni zinazotengenezwa kwa kutumia ujuzi wa jadi. Bidhaa hizi zinawakilisha ubunifu na urithi wa jamii mbalimbali.",
+gift1:"Vinyago vya mbao",
+gift2:"Vikapu vya asili",
+gift3:"Shanga za Kimaasai",
+gift4:"Vitenge na Khanga",
+gift5:"Michoro ya Tingatinga",
+gift6:"Kahawa na chai ya Tanzania",
+gift7:"Vitabu vya historia",
+gift8:"Mikoba ya kitamaduni",
+importanceTitle:"Umuhimu wa Kuhifadhi Utamaduni",
+info1Title:"Elimu",
+info1Text:"Kusaidia wanafunzi na watafiti kujifunza historia.",
+info2Title:"Utalii",
+info2Text:"Kutangaza urithi wa Tanzania kwa wageni.",
+info3Title:"Utamaduni",
+info3Text:"Kuhifadhi mila, desturi na sanaa za jamii.",
+info4Title:"Umoja",
+info4Text:"Kuhamasisha umoja na kuheshimiana katika jamii.",
+locationTitle:"Mahali zilipo Makumbusho",
+nationalMuseum:"📍 National Museum - Dar es Salaam",
+locationText:"Tumia ramani hapa chini kuona eneo la Makumbusho ya Taifa na Nyumba ya Utamaduni jijini Dar es Salaam.",
+transportTitle:"Jinsi ya Kufika",
+transportText:"Unaweza kutumia njia mbalimbali za usafiri kufika kwenye maeneo ya makumbusho:",
+transport1:"Gari binafsi",
+transport2:"Taxi",
+transport3:"Daladala",
+transport4:"Bajaji au Bodaboda",
+transport5:"Usafiri wa umma",
+contactTitle:"Mawasiliano",
+contactText:"Kwa maelezo zaidi kuhusu tovuti ya Makabila ya Tanzania, tumia mawasiliano yafuatayo:",
+phoneLabel:"Simu:",
+officeLabel:"Ofisi:",
+missionTitle:"Dhamira Yetu",
+missionText:"Dhamira yetu ni kuhifadhi, kuendeleza na kueneza historia, mila, desturi na utamaduni wa makabila mbalimbali ya Tanzania kwa kutumia teknolojia ya kisasa.",
+missionText2:"Tunataka kuwa chanzo cha maarifa kwa wanafunzi, walimu, watafiti, watalii na jamii kwa ujumla. Tunathamini urithi wetu na tunahamasisha kizazi kijacho kuujua na kuuhifadhi.",
+homeButton:"🏠 HOME",
+galleryButton:"🖼 GALLERY",
+contactButton:"📞 MAWASILIANO",
+footerText:"Kuhifadhi Historia, Mila, Desturi na Utamaduni wa Taifa Letu.",
+rights:"Haki zote zimehifadhiwa.",
+footerText2:"Imeandaliwa kwa ajili ya kujifunza historia na kutangaza urithi wa kitamaduni wa Tanzania."
+},
+
+en:{
+headerTitle:"ABOUT US",
+headerDesc:"Welcome to the Tanzania Tribes platform. Learn about the history, traditions, languages and cultures of different Tanzanian communities.",
+home:"HOME",
+about:"ABOUT",
+gallery:"GALLERY",
+contact:"CONTACT",
+other:"OTHER",
+tribes:"TRIBES",
+sideNote:"Discover the history and heritage of Tanzania's communities.",
+welcomeTitle:"Welcome to Tanzania Tribes",
+welcomeText:"Tanzania Tribes is a website dedicated to promoting and preserving Tanzania's cultural heritage. Through this website, you can learn about the history of different communities, their languages, traditional foods, clothing, dances and important historical sites.",
+welcomeText2:"We use modern technology to connect today's generation with the history of our ancestors. This website is a platform for learning, research and promoting our nation's cultural richness.",
+museumTitle:"National Museum and House of Culture",
+museumText:"The National Museum and House of Culture is an important institution for preserving and displaying Tanzania's history. Located in Dar es Salaam, it presents the country's history from ancient times to the modern era.",
+museumText2:"Visitors can learn about archaeology, human history, art, culture, the independence struggle and the heritage of different Tanzanian communities.",
+villageTitle:"Village Museum",
+villageText:"The Village Museum in Dar es Salaam displays traditional houses representing different lifestyles of Tanzanian communities. Visitors can learn how people built houses, cooked, farmed and lived in the past.",
+villageText2:"It also features traditional dance performances, handicrafts, wood carving and other cultural activities.",
+olduvaiTitle:"Olduvai Gorge - Human History",
+olduvaiText:"Olduvai Gorge in the Ngorongoro area is one of the world's important sites for the study of human history. It is known for ancient fossil remains and stone tools discovered by researchers.",
+olduvaiText2:"Research conducted here has contributed greatly to our understanding of early human development and life thousands and millions of years ago.",
+cultureTitle:"The Rich Culture of Tanzania",
+culture1:"Traditional Celebrations and Dances",
+culture2:"Cultural Arts",
+culture3:"Traditional Foods",
+culture4:"Artistic Heritage",
+cultureText:"Tanzania has a rich cultural heritage. Every community has its own history, language, food, clothing, songs and traditions that contribute to the identity of the nation.",
+giftTitle:"Cultural Souvenirs",
+giftText:"Tanzania has many cultural products made using traditional skills. These products represent the creativity and heritage of different communities.",
+gift1:"Wooden carvings",
+gift2:"Traditional baskets",
+gift3:"Maasai beads",
+gift4:"Kitenge and Khanga fabrics",
+gift5:"Tingatinga paintings",
+gift6:"Tanzanian coffee and tea",
+gift7:"History books",
+gift8:"Traditional bags",
+importanceTitle:"Importance of Preserving Culture",
+info1Title:"Education",
+info1Text:"Helping students and researchers learn history.",
+info2Title:"Tourism",
+info2Text:"Promoting Tanzania's heritage to visitors.",
+info3Title:"Culture",
+info3Text:"Preserving traditions, customs and community arts.",
+info4Title:"Unity",
+info4Text:"Promoting unity and mutual respect in society.",
+locationTitle:"Museum Locations",
+nationalMuseum:"📍 National Museum - Dar es Salaam",
+locationText:"Use the map below to find the National Museum and House of Culture in Dar es Salaam.",
+transportTitle:"How to Get There",
+transportText:"You can use different means of transport to reach the museums:",
+transport1:"Private car",
+transport2:"Taxi",
+transport3:"Public minibus",
+transport4:"Tuk-tuk or motorcycle",
+transport5:"Public transport",
+contactTitle:"Contact Information",
+contactText:"For more information about the Tanzania Tribes website, use the following contact details:",
+phoneLabel:"Phone:",
+officeLabel:"Office:",
+missionTitle:"Our Mission",
+missionText:"Our mission is to preserve, develop and share the history, traditions, customs and cultures of Tanzania's diverse communities through modern technology.",
+missionText2:"We aim to be a source of knowledge for students, teachers, researchers, tourists and the wider community. We value our heritage and encourage future generations to learn about and preserve it.",
+homeButton:"🏠 HOME",
+galleryButton:"🖼 GALLERY",
+contactButton:"📞 CONTACT",
+footerText:"Preserving the History, Traditions and Culture of Our Nation.",
+rights:"All rights reserved.",
+footerText2:"Created for learning history and promoting Tanzania's cultural heritage."
+},
+
+fr:{
+headerTitle:"À PROPOS DE NOUS",
+headerDesc:"Bienvenue sur la plateforme des tribus de Tanzanie. Découvrez l'histoire, les traditions, les langues et les cultures des différentes communautés tanzaniennes.",
+home:"ACCUEIL",
+about:"À PROPOS",
+gallery:"GALERIE",
+contact:"CONTACT",
+other:"AUTRES",
+tribes:"TRIBUS",
+sideNote:"Découvrez l'histoire et le patrimoine des communautés de Tanzanie.",
+welcomeTitle:"Bienvenue aux Tribus de Tanzanie",
+welcomeText:"Tribus de Tanzanie est un site consacré à la promotion et à la préservation du patrimoine culturel de la Tanzanie. Découvrez l'histoire des différentes communautés, leurs langues, leurs plats traditionnels, leurs vêtements, leurs danses et leurs sites historiques.",
+welcomeText2:"Nous utilisons la technologie moderne pour relier la génération actuelle à l'histoire de nos ancêtres. Ce site est une plateforme d'apprentissage, de recherche et de promotion de la richesse culturelle de notre nation.",
+museumTitle:"Musée National et Maison de la Culture",
+museumText:"Le Musée National et la Maison de la Culture sont des institutions importantes pour préserver et présenter l'histoire de la Tanzanie. Situés à Dar es Salaam, ils présentent l'histoire du pays depuis l'Antiquité jusqu'à l'époque moderne.",
+museumText2:"Les visiteurs peuvent découvrir l'archéologie, l'histoire humaine, l'art, la culture, la lutte pour l'indépendance et le patrimoine des différentes communautés tanzaniennes.",
+villageTitle:"Musée du Village",
+villageText:"Le Musée du Village de Dar es Salaam présente des maisons traditionnelles représentant les modes de vie des communautés tanzaniennes. Les visiteurs peuvent découvrir comment les gens construisaient leurs maisons, cuisinaient, cultivaient et vivaient autrefois.",
+villageText2:"Il propose également des danses traditionnelles, de l'artisanat, de la sculpture sur bois et d'autres activités culturelles.",
+olduvaiTitle:"Gorge d'Olduvai - Histoire de l'Humanité",
+olduvaiText:"La gorge d'Olduvai, située dans la région de Ngorongoro, est l'un des sites importants au monde pour l'étude de l'histoire humaine. Elle est connue pour ses fossiles anciens et ses outils en pierre découverts par les chercheurs.",
+olduvaiText2:"Les recherches menées ici ont largement contribué à notre compréhension du développement des premiers humains.",
+cultureTitle:"La Richesse Culturelle de la Tanzanie",
+culture1:"Célébrations et danses traditionnelles",
+culture2:"Arts culturels",
+culture3:"Cuisine traditionnelle",
+culture4:"Patrimoine artistique",
+cultureText:"La Tanzanie possède un riche patrimoine culturel. Chaque communauté a sa propre histoire, sa langue, sa cuisine, ses vêtements, ses chansons et ses traditions.",
+giftTitle:"Souvenirs Culturels",
+giftText:"La Tanzanie possède de nombreux produits culturels fabriqués grâce aux compétences traditionnelles.",
+gift1:"Sculptures en bois",
+gift2:"Paniers traditionnels",
+gift3:"Perles masaï",
+gift4:"Tissus Kitenge et Khanga",
+gift5:"Peintures Tingatinga",
+gift6:"Café et thé de Tanzanie",
+gift7:"Livres d'histoire",
+gift8:"Sacs traditionnels",
+importanceTitle:"Importance de la Préservation Culturelle",
+info1Title:"Éducation",
+info1Text:"Aider les étudiants et les chercheurs à apprendre l'histoire.",
+info2Title:"Tourisme",
+info2Text:"Promouvoir le patrimoine de la Tanzanie auprès des visiteurs.",
+info3Title:"Culture",
+info3Text:"Préserver les traditions, les coutumes et les arts.",
+info4Title:"Unité",
+info4Text:"Promouvoir l'unité et le respect mutuel.",
+locationTitle:"Emplacement des Musées",
+nationalMuseum:"📍 Musée National - Dar es Salaam",
+locationText:"Utilisez la carte ci-dessous pour trouver le Musée National et la Maison de la Culture à Dar es Salaam.",
+transportTitle:"Comment s'y Rendre",
+transportText:"Vous pouvez utiliser différents moyens de transport pour rejoindre les musées :",
+transport1:"Voiture privée",
+transport2:"Taxi",
+transport3:"Minibus public",
+transport4:"Tuk-tuk ou moto",
+transport5:"Transport public",
+contactTitle:"Coordonnées",
+contactText:"Pour plus d'informations sur le site des Tribus de Tanzanie, utilisez les coordonnées suivantes :",
+phoneLabel:"Téléphone :",
+officeLabel:"Bureau :",
+missionTitle:"Notre Mission",
+missionText:"Notre mission est de préserver, développer et partager l'histoire, les traditions, les coutumes et les cultures des diverses communautés de Tanzanie grâce à la technologie moderne.",
+missionText2:"Nous souhaitons être une source de connaissances pour les étudiants, les enseignants, les chercheurs, les touristes et toute la communauté.",
+homeButton:"🏠 ACCUEIL",
+galleryButton:"🖼 GALERIE",
+contactButton:"📞 CONTACT",
+footerText:"Préserver l'histoire, les traditions et la culture de notre nation.",
+rights:"Tous droits réservés.",
+footerText2:"Créé pour apprendre l'histoire et promouvoir le patrimoine culturel de la Tanzanie."
+},
+
+zh:{
+headerTitle:"关于我们",
+headerDesc:"欢迎来到坦桑尼亚部落文化平台。了解坦桑尼亚不同民族的历史、传统、语言和文化。",
+home:"首页",
+about:"关于我们",
+gallery:"图片库",
+contact:"联系我们",
+other:"其他",
+tribes:"各个部落",
+sideNote:"探索坦桑尼亚各民族的历史和文化遗产。",
+welcomeTitle:"欢迎来到坦桑尼亚部落文化",
+welcomeText:"坦桑尼亚部落文化网站致力于宣传和保护坦桑尼亚的文化遗产。通过本网站，您可以了解不同民族的历史、语言、传统食物、服饰、舞蹈和重要历史遗址。",
+welcomeText2:"我们利用现代科技，将当代年轻人与祖先的历史联系起来。本网站是学习、研究和宣传国家文化财富的平台。",
+museumTitle:"国家博物馆与文化之家",
+museumText:"国家博物馆与文化之家是保存和展示坦桑尼亚历史的重要机构。它们位于达累斯萨拉姆，展示从古代到现代的国家历史。",
+museumText2:"游客可以了解考古学、人类历史、艺术、文化、独立斗争以及坦桑尼亚不同民族的文化遗产。",
+villageTitle:"民族村博物馆",
+villageText:"位于达累斯萨拉姆的民族村博物馆展示了代表坦桑尼亚不同民族生活方式的传统房屋。游客可以了解过去人们如何建造房屋、烹饪、耕种和生活。",
+villageText2:"这里还举办传统舞蹈、手工艺、木雕和其他文化活动。",
+olduvaiTitle:"奥杜威峡谷——人类历史",
+olduvaiText:"位于恩戈罗恩戈罗地区的奥杜威峡谷是世界上研究人类历史的重要地点之一。这里以研究人员发现的古代化石和石器而闻名。",
+olduvaiText2:"这里的研究极大地促进了人们对早期人类发展和生活的了解。",
+cultureTitle:"坦桑尼亚丰富的文化",
+culture1:"传统庆典与舞蹈",
+culture2:"传统艺术",
+culture3:"传统美食",
+culture4:"艺术遗产",
+cultureText:"坦桑尼亚拥有丰富的文化遗产。每个民族都有自己的历史、语言、食物、服饰、歌曲和传统。",
+giftTitle:"文化纪念品",
+giftText:"坦桑尼亚有许多使用传统技艺制作的文化产品，体现了不同民族的创造力和文化遗产。",
+gift1:"木雕",
+gift2:"传统篮子",
+gift3:"马赛珠饰",
+gift4:"Kitenge和Khanga传统布料",
+gift5:"Tingatinga绘画",
+gift6:"坦桑尼亚咖啡和茶",
+gift7:"历史书籍",
+gift8:"传统手提包",
+importanceTitle:"保护文化的重要性",
+info1Title:"教育",
+info1Text:"帮助学生和研究人员学习历史。",
+info2Title:"旅游",
+info2Text:"向游客宣传坦桑尼亚的文化遗产。",
+info3Title:"文化",
+info3Text:"保护传统、习俗和民族艺术。",
+info4Title:"团结",
+info4Text:"促进社会团结与相互尊重。",
+locationTitle:"博物馆位置",
+nationalMuseum:"📍 国家博物馆 - 达累斯萨拉姆",
+locationText:"使用下面的地图查找达累斯萨拉姆国家博物馆和文化之家。",
+transportTitle:"如何到达",
+transportText:"您可以使用不同的交通方式前往博物馆：",
+transport1:"私家车",
+transport2:"出租车",
+transport3:"公共小巴",
+transport4:"三轮车或摩托车",
+transport5:"公共交通",
+contactTitle:"联系方式",
+contactText:"如需了解更多关于坦桑尼亚部落文化网站的信息，请使用以下联系方式：",
+phoneLabel:"电话：",
+officeLabel:"办公室：",
+missionTitle:"我们的使命",
+missionText:"我们的使命是利用现代科技保护、发展和传播坦桑尼亚不同民族的历史、传统、习俗和文化。",
+missionText2:"我们希望成为学生、教师、研究人员、游客和整个社会的知识来源。我们珍视文化遗产，并鼓励下一代了解和保护它。",
+homeButton:"🏠 首页",
+galleryButton:"🖼 图片库",
+contactButton:"📞 联系我们",
+footerText:"保护我们国家的历史、传统和文化。",
+rights:"版权所有。",
+footerText2:"本网站旨在学习历史并宣传坦桑尼亚文化遗产。"
+}
+
+};
+
+/* LANGUAGE SWITCHER */
+
+const languageSelect = document.getElementById("languageSelect");
+
+function changeLanguage(language){
+
+    const dictionary = translations[language];
+
+    if(!dictionary) return;
+
+    document.documentElement.lang = language;
+
+    document.querySelectorAll("[data-i18n]").forEach(element=>{
+
+        const key = element.getAttribute("data-i18n");
+
+        if(dictionary[key]){
+            element.textContent = dictionary[key];
+        }
+
+    });
+
+    localStorage.setItem("makabilaLanguage",language);
+
+}
+
+/* CHANGE LANGUAGE */
+
+languageSelect.addEventListener("change",function(){
+
+    changeLanguage(this.value);
+
+});
+
+/* REMEMBER SELECTED LANGUAGE */
+
+const savedLanguage = localStorage.getItem("makabilaLanguage") || "sw";
+
+languageSelect.value = savedLanguage;
+
+changeLanguage(savedLanguage);
+
+</script>
 
 </body>
 </html>
